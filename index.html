@@ -128,17 +128,6 @@ strong{font-weight:500}
 .hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:55% 40%}
 @media (min-width:861px){.hero{padding:96px 0 96px}.hero-grid{grid-template-columns:1fr 1.3fr;gap:56px}.hero-img{margin:0;order:0}}
 
-/* 2 Featured, in season */
-.feat{display:grid;gap:40px;margin-top:44px;align-items:center}
-.feat-cover{display:block;justify-self:start;width:62%;max-width:260px}
-.feat-cover img{width:100%;aspect-ratio:935/1210;object-fit:cover}
-.feat h3{font-size:20px}
-.meta{font-size:14px;color:var(--muted);margin-top:4px}
-.feat-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:28px}
-.note{margin-top:28px;font-size:14px;color:var(--muted);max-width:30rem}
-.lib-cta{margin-top:36px;padding-top:28px;border-top:1px solid #DAD5CA;max-width:32rem}
-.lib-cta .link{margin-top:6px}
-@media (min-width:861px){.feat{grid-template-columns:280px 1fr;gap:64px}.feat-cover{width:100%;max-width:none}}
 
 /* 3 Library: one book per row on phones, four across on big screens */
 .shelf{margin-top:48px;display:grid;gap:44px}
@@ -154,8 +143,11 @@ strong{font-weight:500}
 
 /* 4 Services */
 .cards{display:grid;gap:48px;margin-top:48px}
-@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}}
-.card{background:var(--band);display:flex;flex-direction:column}
+@media (min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
+.feat-img{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#E6ECF1;overflow:hidden}
+.feat-img .cover3d{width:32%}
+.card .feat-img img{width:100%;aspect-ratio:935/1210;object-fit:cover}
+.card{background:#fff;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card-body{padding:34px 30px 34px;display:flex;flex-direction:column;flex:1}
 .card h3{font-size:20px}
@@ -165,7 +157,7 @@ strong{font-weight:500}
 /* 5 How it works */
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:40px;counter-reset:s}
 @media (min-width:861px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
-.steps li{counter-increment:s;padding-top:20px;border-top:1px solid #DAD5CA}
+.steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--line)}
 .steps li::before{content:"0" counter(s);display:block;font-size:13px;letter-spacing:.12em;color:var(--gold);font-weight:400;margin-bottom:8px}
 .steps h3{font-size:18px}
 .steps p{margin-top:6px}
@@ -254,7 +246,7 @@ strong{font-weight:500}
       <p class="hero-text">I offer clear guides, step-by-step books and one-on-one help. Everything is done online, from wherever you are.</p>
       <div class="hero-actions">
         <a class="btn" href="/consultation">Send me a message</a>
-        <a class="link" href="#situations">Find your situation</a>
+        <a class="link" href="#start">Find where to start</a>
       </div>
     </div>
     <div class="hero-img">
@@ -263,40 +255,24 @@ strong{font-weight:500}
   </div>
 </section>
 
-<!-- 2. Featured, in season -->
-<section class="section band" id="situations" aria-labelledby="feat-title">
+
+
+<!-- 2. How I can help: Library, Documents, Portal Help -->
+<section class="section band" id="start" aria-labelledby="more-title">
   <div class="wrap">
-    <p class="eyebrow">In season now</p>
-    <h2 class="h2" id="feat-title">Are you going to the US on an H&#8209;2B work visa?</h2>
-    <p class="intro">Before you sign, pay or pack, understand how the process really works.</p>
-    <div class="feat">
-      <a class="feat-cover cover3d" href="/your-h2b-season">
-        <img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="Cover of Your H&#8209;2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke" loading="lazy" decoding="async">
-      </a>
-      <div>
-        <h3>Your H&#8209;2B Season</h3>
-        <p class="meta">Guidebook and seasonal planner · Second edition · Paperback, US$19.99</p>
-        <div class="feat-actions">
-          <a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Get the book</a>
-          <a class="link" href="/your-h2b-season#starter-guide">Free H&#8209;2B starter guide</a>
-        </div>
-        <p class="note">I am not a recruiter or employment agency. I don’t find jobs or place workers.</p>
-        <div class="lib-cta">
-          <p>This book is one of several in the Library. You will also find books on self-employed tax, plus free guides and checklists.</p>
+    <p class="eyebrow">How I can help</p>
+    <h2 class="h2" id="more-title">Where would you like to start?</h2>
+    <div class="cards">
+      <article class="card">
+        <a class="feat-img" href="/library" aria-hidden="true" tabindex="-1">
+          <span class="cover3d"><img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="" loading="lazy" decoding="async"></span>
+        </a>
+        <div class="card-body">
+          <h3>The Library</h3>
+          <p class="desc">Books, guides and free checklists that take you through the process step by step. Now featured: <em>Your H&#8209;2B Season</em>, for Jamaicans going to the US on seasonal work.</p>
           <a class="link" href="/library">Visit the Library</a>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<!-- 3. How I can help: Library, Documents, Portal Help -->
-<section class="section" aria-labelledby="more-title">
-  <div class="wrap">
-    <p class="eyebrow">Services</p>
-    <h2 class="h2" id="more-title">Would you like me to do it for you?</h2>
-    <div class="cards">
+      </article>
       <article class="card">
         <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:62% 45%">
         <div class="card-body">
@@ -318,7 +294,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 5. How it works -->
-<section class="section band" aria-labelledby="how-title">
+<section class="section" aria-labelledby="how-title">
   <div class="wrap">
     <p class="eyebrow">How it works</p>
     <h2 class="h2" id="how-title">Three simple steps</h2>
@@ -331,7 +307,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 6. Who's helping you -->
-<section class="section" aria-labelledby="who-title">
+<section class="section band" aria-labelledby="who-title">
   <div class="wrap who">
     <img src="assets/profile.webp" width="510" height="507" alt="Laura Clarke" loading="lazy" decoding="async">
     <div>
@@ -346,7 +322,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 7. Reviews -->
-<section class="section band" aria-labelledby="rv-title">
+<section class="section" aria-labelledby="rv-title">
   <div class="wrap">
     <p class="eyebrow">What clients say</p>
     <h2 class="h2" id="rv-title">In their words</h2>
@@ -358,7 +334,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 8. Final call -->
-<section class="final" aria-labelledby="final-title">
+<section class="final band" aria-labelledby="final-title">
   <div class="wrap">
     <h2 id="final-title">Are you unsure where you fit?</h2>
     <p>Tell me about your situation, and I will tell you honestly whether I can help. Your first message is free.</p>
