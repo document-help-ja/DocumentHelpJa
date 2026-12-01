@@ -136,6 +136,8 @@ strong{font-weight:500}
 .meta{font-size:14px;color:var(--muted);margin-top:4px}
 .feat-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:28px}
 .note{margin-top:28px;font-size:14px;color:var(--muted);max-width:30rem}
+.lib-cta{margin-top:36px;padding-top:28px;border-top:1px solid #DAD5CA;max-width:32rem}
+.lib-cta .link{margin-top:6px}
 @media (min-width:861px){.feat{grid-template-columns:280px 1fr;gap:64px}.feat-cover{width:100%;max-width:none}}
 
 /* 3 Library: one book per row on phones, four across on big screens */
@@ -152,9 +154,7 @@ strong{font-weight:500}
 
 /* 4 Services */
 .cards{display:grid;gap:48px;margin-top:48px}
-@media (min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
-.shelf-img{display:flex;justify-content:center;align-items:center;gap:3%;aspect-ratio:16/10;background:#E6ECF1;padding:0 4%;overflow:hidden}
-.card .shelf-img img{flex:0 0 21%;width:21%;height:auto;min-width:0;aspect-ratio:2/3;object-fit:cover;object-position:top;box-shadow:0 6px 14px rgba(8,20,32,.22)}
+@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}}
 .card{background:var(--band);display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card-body{padding:34px 30px 34px;display:flex;flex-direction:column;flex:1}
@@ -279,9 +279,12 @@ strong{font-weight:500}
         <div class="feat-actions">
           <a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Get the book</a>
           <a class="link" href="/your-h2b-season#starter-guide">Free H&#8209;2B starter guide</a>
-          <a class="link" href="/library">Visit the Library</a>
         </div>
         <p class="note">I am not a recruiter or employment agency. I don’t find jobs or place workers.</p>
+        <div class="lib-cta">
+          <p>This book is one of several in the Library. You will also find books on self-employed tax, plus free guides and checklists.</p>
+          <a class="link" href="/library">Visit the Library</a>
+        </div>
       </div>
     </div>
   </div>
@@ -291,22 +294,9 @@ strong{font-weight:500}
 <!-- 3. How I can help: Library, Documents, Portal Help -->
 <section class="section" aria-labelledby="more-title">
   <div class="wrap">
-    <p class="eyebrow">How I can help</p>
-    <h2 class="h2" id="more-title">Where would you like to start?</h2>
+    <p class="eyebrow">Services</p>
+    <h2 class="h2" id="more-title">Would you like me to do it for you?</h2>
     <div class="cards">
-      <article class="card">
-        <a class="shelf-img" href="/library" aria-hidden="true" tabindex="-1">
-          <img src="assets/your-h2b-season-cover.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/s04-tax-record-planner-cover.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/dont-pay-tax-you-dont-owe-cover.webp" alt="" loading="lazy" decoding="async">
-          <img src="assets/sole-traders-guide-to-payroll-cover.webp" alt="" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <h3>The Library</h3>
-          <p class="desc">Books, guides and free checklists on H&#8209;2B work, self-employed tax and more. Each one takes you through the process step by step, so you can do it yourself.</p>
-          <a class="link" href="/library">Visit the Library</a>
-        </div>
-      </article>
       <article class="card">
         <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:62% 45%">
         <div class="card-body">
