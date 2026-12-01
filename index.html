@@ -22,7 +22,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap">
 
 <script type="application/ld+json">
 {
@@ -57,159 +57,157 @@
 <style>
 :root{
   --navy:#0F2537;
+  --ink:#183650;
   --brass:#B8892E;
-  --brass-dark:#7E5A14;
+  --gold:#9A7225;
   --brass-light:#E2C27E;
-  --cream:#F7F3EC;
+  --band:#F7F5F0;
   --white:#FFFFFF;
-  --line:#E6E0D5;
-  --text:#1C2321;
-  --muted:#4E5955;
-  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --line:#E6E3DC;
+  --text:#3A3F42;
+  --muted:#6F767B;
   --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --wrap:68rem;
+  --wrap:64rem;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--white);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--white);color:var(--text);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--serif);color:var(--navy);font-weight:600;margin:0}
+h1,h2,h3{font-family:var(--sans);color:var(--ink);font-weight:400;letter-spacing:-.01em;margin:0}
 p{margin:0}
-a{color:var(--navy)}
+a{color:var(--ink)}
+strong{font-weight:500}
 :focus-visible{outline:3px solid var(--brass);outline-offset:3px}
-.skip{position:absolute;left:-9999px;top:8px;z-index:99;background:var(--brass);color:var(--navy);padding:10px 16px;font-weight:600}
+.skip{position:absolute;left:-9999px;top:8px;z-index:99;background:var(--brass);color:var(--navy);padding:10px 16px;font-weight:500}
 .skip:focus{left:12px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
-.section{padding:80px 0}
-.cream{background:var(--cream)}
-.label{font-size:13px;font-weight:600;color:var(--brass-dark);letter-spacing:.02em}
-.h2{font-size:clamp(22px,2.4vw,26px);line-height:1.25;padding-bottom:16px;border-bottom:0;background:linear-gradient(var(--brass),var(--brass)) left bottom/44px 3px no-repeat}
-.intro{margin-top:14px;color:var(--muted);font-size:15px;max-width:36rem}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.section{padding:88px 0}
+.band{background:var(--band)}
+.eyebrow{font-size:12px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.h2{font-size:clamp(26px,3vw,32px);line-height:1.25}
+.intro{margin-top:12px;color:var(--text);max-width:36rem}
 
-/* Links and the one button */
-.link{color:var(--navy);font-weight:600;text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:44px}
-.link:hover{color:var(--brass-dark);text-decoration-color:var(--brass-dark)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--brass);color:var(--navy);font-weight:600;font-size:16px;text-decoration:none;border:0}
-.btn:hover{background:#A57A26;color:var(--navy)}
-.btn-sm{min-height:44px;padding:0 18px;font-size:15px}
+/* Links and buttons */
+.link{color:var(--gold);font-weight:400;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.link::after{content:"\2192";margin-left:8px;transition:transform .15s}
+.link:hover::after{transform:translateX(3px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ink);color:#fff;font-weight:400;font-size:16px;text-decoration:none;border:0}
+.btn:hover{background:var(--navy)}
+.btn-sm{min-height:42px;padding:0 18px;font-size:15px}
+.site-header .btn{background:var(--brass);color:var(--navy);font-weight:500}
+.site-header .btn:hover{background:#A57A26}
 
-/* Header */
+/* Header (same as the rest of the site) */
 .site-header{position:sticky;top:0;z-index:50;background:var(--navy)}
 .hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
-.mark{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--brass);color:var(--brass-light);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:15px;flex:none}
-.brand-name{font-weight:600;font-size:16px}
+.mark{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--brass);color:var(--brass-light);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;font-size:15px;flex:none}
+.brand-name{font-weight:500;font-size:16px}
 .nav{display:flex;align-items:center;gap:6px}
-.nav a.nl{color:#fff;text-decoration:none;font-size:15px;padding:0 12px;min-height:44px;display:inline-flex;align-items:center}
+.nav a.nl{color:#fff;text-decoration:none;font-size:15px;font-weight:400;padding:0 12px;min-height:44px;display:inline-flex;align-items:center}
 .nav a.nl:hover{color:var(--brass-light)}
 .nav .btn{margin-left:10px}
 .hdr-right{display:none;align-items:center;gap:10px}
-.menu-btn{min-height:44px;padding:0 14px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5);font:600 15px var(--sans);cursor:pointer}
+.menu-btn{min-height:44px;padding:0 14px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5);font:400 15px var(--sans);cursor:pointer}
 .mnav{background:#fff;border-bottom:1px solid var(--line)}
 .mnav[hidden]{display:none}
-.mnav a{display:block;padding:16px 22px;border-top:1px solid var(--line);color:var(--navy);font-weight:600;text-decoration:none}
+.mnav a{display:block;padding:16px 24px;border-top:1px solid var(--line);color:var(--ink);font-weight:400;text-decoration:none}
 @media (max-width:860px){.nav{display:none}.hdr-right{display:flex}}
 
-/* Hero */
-.hero{padding:24px 0 56px}
-.hero-grid{display:grid;gap:28px;align-items:center}
-.hero-img{order:-1}
-.hero h1{font-size:clamp(24px,2.4vw,30px);line-height:1.3;margin-top:18px}
-.hero-text{margin-top:26px;font-size:15.5px;line-height:1.7;color:var(--muted)}
-.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:40px}
-.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:52% 40%}
-@media (min-width:861px){.hero{padding:64px 0 72px}.hero-grid{grid-template-columns:1fr 2fr;gap:48px}.hero-img{order:0}}
+/* 1 Hero */
+.hero{padding:64px 0 0}
+.hero-grid{display:grid;gap:44px;align-items:center}
+.hero h1{font-size:clamp(32px,4.2vw,46px);line-height:1.18}
+.hero-text{margin-top:22px;font-size:17px;max-width:32rem}
+.hero-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:36px}
+.hero-img{margin:0 -24px}
+.hero-img img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 40%}
+@media (min-width:861px){.hero{padding:96px 0 96px}.hero-grid{grid-template-columns:1fr 1.15fr;gap:64px}.hero-img{margin:0}}
 
-/* Which one is you */
-.which{padding:56px 0 44px}
+/* 2 Featured, in season */
+.feat{display:grid;gap:40px;margin-top:44px;align-items:center}
+.feat-cover{display:block;justify-self:start;width:62%;max-width:260px}
+.feat-cover img{width:100%;aspect-ratio:935/1210;object-fit:cover}
+.feat h3{font-size:22px}
+.meta{font-size:14px;color:var(--muted);margin-top:4px}
+.feat-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:28px}
+.note{margin-top:28px;font-size:14px;color:var(--muted);max-width:30rem}
+@media (min-width:861px){.feat{grid-template-columns:280px 1fr;gap:64px}.feat-cover{width:100%;max-width:none}}
 
-/* Featured band */
-.featured{background:var(--navy);color:#E8EDF2;padding:52px 0 56px}
-.badge{display:inline-block;border:1px solid var(--brass);color:var(--brass-light);font-size:13px;font-weight:600;padding:4px 10px}
-.featured h2{color:#fff;font-size:clamp(21px,2.2vw,24px);line-height:1.3;margin-top:16px}
-.feat-top{display:grid;gap:28px}
-.feat-cover{display:block;justify-self:center}
-.feat-cover img{width:200px;aspect-ratio:935/1210;object-fit:cover}
-.feat-text{margin-top:12px;font-size:15.5px;color:#D5DEE8}
-.note{margin-top:36px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#C6D1DC}
-.fa-t{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);color:#fff;font-weight:600;font-size:16px}
-.fa-t span{display:block;font-weight:400;color:#C6D1DC;font-size:14px;margin-top:2px}
-.feat-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:16px}
-.feat-actions .link{color:#fff}
-.feat-actions .link:hover{color:var(--brass-light);text-decoration-color:var(--brass-light)}
-@media (max-width:860px){.feat-actions .btn{width:100%}}
-@media (min-width:861px){
- .feat-top{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
- .feat-cover{order:2}
- .feat-copy{order:1;max-width:30rem}
- .feat-cover img{width:280px}
-}
+/* 3 Library: one book per row on phones, four across on big screens */
+.shelf{margin-top:48px;display:grid;gap:44px}
+.book{display:grid;grid-template-columns:40% 1fr;gap:24px;align-items:center;text-decoration:none;color:var(--text)}
+.book .cover3d{margin-right:9px}
+.book img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top}
+.book .t{display:block;font-size:18px;line-height:1.35;color:var(--ink);font-weight:400}
+.book .p{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.book .go{display:inline-block;margin-top:10px;color:var(--gold);font-weight:400}
+.lib-foot{margin-top:48px}
+.lib-foot .link{margin-left:6px}
+@media (min-width:861px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px}.book{display:block}.book .t{margin-top:22px}}
 
-/* More ways */
-.cards{display:grid;gap:28px;margin-top:40px}
-@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;max-width:58rem}}
-.card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+/* 4 Services */
+.cards{display:grid;gap:48px;margin-top:48px}
+@media (min-width:700px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}}
+.card{background:#fff;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.card-body{padding:22px 22px 18px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:18px;line-height:1.35;margin-top:6px}
-.card .quote{margin-top:10px;font-family:var(--serif);font-size:17px;color:var(--navy)}
-.card p.desc{margin-top:8px;font-size:15px;color:var(--muted);flex:1}
-.card .link{margin-top:12px}
+.card-body{padding:34px 30px 34px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:24px}
+.card p.desc{margin-top:12px;flex:1}
+.card .link{margin-top:18px}
 
-/* How it works */
-.steps{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:28px;counter-reset:s}
-@media (min-width:861px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}
-.steps li{counter-increment:s;background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--brass);padding:26px 24px 28px}
-.steps li::before{content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--serif);font-weight:700;margin-bottom:12px}
-.steps h3{font-size:18px}
-.steps p{margin-top:6px;color:var(--muted);font-size:15px}
+/* 5 How it works */
+.steps{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:40px;counter-reset:s}
+@media (min-width:861px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
+.steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);display:block;font-size:13px;letter-spacing:.12em;color:var(--gold);font-weight:400;margin-bottom:8px}
+.steps h3{font-size:20px}
+.steps p{margin-top:6px}
 
-/* Library */
-.shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin-top:40px}
-@media (min-width:700px){.shelf{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}}
-.shelf a{text-decoration:none;color:var(--text)}
-.shelf img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top}
-.shelf .cover3d{margin-right:9px}
-.shelf .t{display:block;margin-top:12px;font-weight:600;font-size:15px;line-height:1.35;color:var(--navy)}
-.shelf .p{display:block;font-size:14px;color:var(--muted)}
-.lib-foot{margin-top:28px;color:var(--muted)}
+/* 6 Who's helping */
+.who{display:grid;gap:32px;align-items:center;max-width:52rem}
+@media (min-width:700px){.who{grid-template-columns:200px 1fr;gap:56px}}
+.who img{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+@media (min-width:700px){.who img{width:200px;height:200px}}
+.who h2{font-size:clamp(26px,3vw,32px)}
+.who .role{margin-top:4px;color:var(--muted);font-size:15px}
+.who p.bio{margin-top:18px;max-width:34rem}
+.who .reg{margin-top:14px;font-size:14px;color:var(--muted)}
+.who .link{margin-top:10px}
 
+/* 7 Reviews */
+.rvs{display:grid;gap:40px;margin-top:44px}
+@media (min-width:861px){.rvs{grid-template-columns:1fr 1fr;gap:56px}}
+.rv{margin:0;padding-left:22px;border-left:2px solid var(--brass)}
+.rv blockquote{margin:0;font-size:17px;line-height:1.65;color:var(--ink)}
+.rv figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
+.rv figcaption strong{color:var(--text)}
 
-/* Book covers that look like real books */
-.cover3d{position:relative;display:block}
-.cover3d img{position:relative;border-radius:1px 4px 4px 1px;box-shadow:2px 2px 0 #FBF8F1,3px 3px 0 #CFC6B4,5px 5px 0 #FBF8F1,6px 6px 0 #CFC6B4,8px 8px 0 #FBF8F1,9px 9px 0 #BDB4A2,14px 18px 28px rgba(8,20,32,.28)}
-.cover3d::after{content:"";position:absolute;top:0;bottom:0;left:0;width:18px;border-radius:1px 0 0 1px;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.28) 3px,rgba(0,0,0,.14) 6px,rgba(0,0,0,.04) 11px,rgba(0,0,0,0) 18px)}
-.featured .cover3d img{box-shadow:2px 2px 0 #FBF8F1,3px 3px 0 #CFC6B4,5px 5px 0 #FBF8F1,6px 6px 0 #CFC6B4,8px 8px 0 #FBF8F1,9px 9px 0 #BDB4A2,18px 24px 40px rgba(0,0,0,.5)}
+/* 8 Final call */
+.final{text-align:center;padding:96px 0}
+.final h2{font-size:clamp(26px,3vw,32px)}
+.final p{margin:14px auto 0;max-width:30rem}
+.final .btn{margin-top:32px}
 
-/* Who's helping */
-.who{display:grid;gap:32px;align-items:center;max-width:56rem}
-@media (min-width:700px){.who{grid-template-columns:240px 1fr;gap:48px}}
-.who img{width:240px;height:240px;object-fit:cover;object-position:50% 20%;border:1px solid var(--line)}
-.who h2{font-size:clamp(22px,2.4vw,26px)}
-.who .role{margin-top:6px;font-weight:600;color:var(--brass-dark)}
-.who p.bio{margin-top:16px;color:var(--muted);max-width:34rem}
-.who .reg{margin-top:12px;font-size:14px;color:var(--muted)}
-
-/* Final call */
-.final{background:var(--cream);padding:80px 0;border-top:1px solid var(--line)}
-.final h2{color:var(--navy);font-size:clamp(22px,2.4vw,26px)}
-.final p{margin-top:12px;color:var(--muted);font-size:15.5px;max-width:34rem}
-.final .btn{margin-top:28px}
-
-/* Footer */
-.site-footer{background:var(--navy);color:#D5DEE8;border-top:3px solid var(--brass);padding:48px 0 40px;font-size:15px}
-.fgrid{display:grid;gap:28px}
+/* Footer (same as the rest of the site) */
+.site-footer{background:var(--navy);color:#D5DEE8;padding:56px 0 40px;font-size:15px}
+.fgrid{display:grid;gap:32px}
 @media (min-width:700px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
-.site-footer h3{font-family:var(--sans);font-size:14px;font-weight:600;color:var(--brass-light);margin-bottom:10px}
-.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.site-footer h3{font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-light);margin-bottom:12px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .site-footer a{color:#fff;text-decoration:none}
-.site-footer a:hover{color:var(--brass-light);text-decoration:underline;text-decoration-color:var(--brass-light)}
-.fbrand{font-weight:600;color:#fff}
-.disc{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:#B8C4D2;max-width:48rem}
-.legal{margin-top:12px;font-size:13px;color:#B8C4D2;display:flex;flex-wrap:wrap;gap:6px 18px}
+.site-footer a:hover{color:var(--brass-light)}
+.fbrand{font-weight:400;color:#fff}
+.disc{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16);font-size:13px;color:#B8C4D2;max-width:48rem}
+.legal{margin-top:14px;font-size:13px;color:#B8C4D2;display:flex;flex-wrap:wrap;gap:8px 20px}
 
-@media (max-width:860px){.section{padding:64px 0}.featured,.final{padding:64px 0}.hero .btn{width:100%}}
+/* Real-book look for covers */
+.cover3d{position:relative;display:block}
+.cover3d img{position:relative;border-radius:1px 4px 4px 1px;box-shadow:2px 2px 0 #FBF8F1,3px 3px 0 #CFC6B4,5px 5px 0 #FBF8F1,6px 6px 0 #CFC6B4,8px 8px 0 #FBF8F1,9px 9px 0 #BDB4A2,14px 18px 28px rgba(8,20,32,.22)}
+.cover3d::after{content:"";position:absolute;top:0;bottom:0;left:0;width:18px;border-radius:1px 0 0 1px;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.28) 0,rgba(255,255,255,.28) 3px,rgba(0,0,0,.14) 6px,rgba(0,0,0,.04) 11px,rgba(0,0,0,0) 18px)}
+
+@media (max-width:860px){.section{padding:72px 0}.final{padding:80px 0}}
 </style>
 </head>
 <body id="top">
@@ -223,8 +221,7 @@ a{color:var(--navy)}
     </a>
     <nav class="nav" aria-label="Main">
       <a class="nl" href="/library">Library</a>
-      <a class="nl" href="/renewals">Document Renewals</a>
-      <a class="nl" href="/consultation">Consultation</a>
+      <a class="nl" href="/renewals">Renewals</a>
       <a class="nl" href="/about">About</a>
       <a class="btn btn-sm" href="/consultation">Get help</a>
     </nav>
@@ -235,82 +232,90 @@ a{color:var(--navy)}
   </div>
   <nav class="mnav" id="mnav" aria-label="Mobile menu" hidden>
     <a href="/library">Library</a>
-    <a href="/renewals">Document Renewals</a>
-    <a href="/consultation">Consultation</a>
+    <a href="/renewals">Renewals</a>
+    <a href="/consultation">Portal help</a>
     <a href="/about">About</a>
   </nav>
 </header>
 
 <main id="main">
 
-<!-- 1. Hero -->
+<!-- 1. Hero: the pain in words, the result in the picture -->
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div>
-      <p class="label">Sound familiar?</p>
+      <p class="eyebrow">Jamaican paperwork, made clear</p>
       <h1 id="hero-title">Government paperwork shouldn’t cost you days, money and stress.</h1>
-      <p class="hero-text">I’m Laura Clarke. I help you sort out government paperwork and online portals, with clear guides, step-by-step books, and one-on-one help. All online, from anywhere.</p>
+      <p class="hero-text">Clear guides, step-by-step books and one-on-one help. All online, from anywhere.</p>
       <div class="hero-actions">
-        <a class="btn" href="/consultation">Book a consultation</a>
+        <a class="btn" href="/consultation">Send me a message</a>
         <a class="link" href="#situations">Find your situation</a>
       </div>
     </div>
     <div class="hero-img">
-      <img src="assets/home-hero-marcia-stuck-1600.webp" srcset="assets/home-hero-marcia-stuck-800.webp 800w, assets/home-hero-marcia-stuck-1600.webp 1600w" sizes="(min-width:861px) 66vw, 100vw" width="1600" height="893" alt="Marcia at her salon desk, frowning at her laptop with a letter and receipts in front of her, unsure what to do next" fetchpriority="high">
+      <img src="assets/home-hero-marcia-books-1536.webp" srcset="assets/home-hero-marcia-books-800.webp 800w, assets/home-hero-marcia-books-1536.webp 1536w" sizes="(min-width:861px) 55vw, 100vw" width="1536" height="1024" alt="Marcia in her salon, smiling on the phone, with her book beside her and everything sorted" fetchpriority="high">
     </div>
   </div>
 </section>
 
-<!-- 2. Which one is you? -->
-<section class="which cream" id="situations" aria-labelledby="which-title">
+<!-- 2. Featured, in season -->
+<section class="section band" id="situations" aria-labelledby="feat-title">
   <div class="wrap">
-    <h2 class="h2" id="which-title">Which one is you?</h2>
-    <p class="intro">Start with the situation that sounds like yours.</p>
-  </div>
-</section>
-
-<!-- 3. Featured, in season -->
-<section class="featured" aria-labelledby="feat-title">
-  <div class="wrap feat-top">
-    <a class="feat-cover cover3d" href="/your-h2b-season">
-      <img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="Cover of Your H&#8209;2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke" loading="lazy" decoding="async">
-    </a>
-    <div class="feat-copy">
-      <span class="badge">Featured · In season now</span>
-      <h2 id="feat-title">I want to go to the US on an H&#8209;2B work visa.</h2>
-      <p class="feat-text">Before you sign, pay or pack, understand how the process really works.</p>
-      <p class="fa-t">Your H&#8209;2B Season<span>Guidebook and seasonal planner · Second edition · Paperback, US$19.99</span></p>
-      <div class="feat-actions">
-        <a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Get the book</a>
-        <a class="link" href="/your-h2b-season#starter-guide">Get the free H&#8209;2B guide</a>
+    <p class="eyebrow">In season now</p>
+    <h2 class="h2" id="feat-title">Going to the US on an H&#8209;2B work visa?</h2>
+    <p class="intro">Before you sign, pay or pack, understand how the process really works.</p>
+    <div class="feat">
+      <a class="feat-cover cover3d" href="/your-h2b-season">
+        <img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="Cover of Your H&#8209;2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke" loading="lazy" decoding="async">
+      </a>
+      <div>
+        <h3>Your H&#8209;2B Season</h3>
+        <p class="meta">Guidebook and seasonal planner · Second edition · Paperback, US$19.99</p>
+        <div class="feat-actions">
+          <a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Get the book</a>
+          <a class="link" href="/your-h2b-season#starter-guide">Free H&#8209;2B starter guide</a>
+        </div>
+        <p class="note">I am not a recruiter or employment agency. I don’t find jobs or place workers.</p>
       </div>
     </div>
   </div>
+</section>
+
+<!-- 3. The Library -->
+<section class="section" aria-labelledby="lib-title">
   <div class="wrap">
-    <p class="note">I am not a recruiter or employment agency. I don’t find jobs or place workers.</p>
+    <p class="eyebrow">The Library</p>
+    <h2 class="h2" id="lib-title">Books that walk you through it</h2>
+    <p class="intro">Step by step, in plain words.</p>
+    <div class="shelf">
+      <a class="book" href="/your-h2b-season"><span class="cover3d"><img src="assets/your-h2b-season-cover.webp" alt="Cover of Your H-2B Season" loading="lazy" decoding="async"></span><span><span class="t">Your H-2B Season</span><span class="p">US$19.99</span><span class="go">See the book →</span></span></a>
+      <a class="book" href="/s04-tax-record-planner"><span class="cover3d"><img src="assets/s04-tax-record-planner-cover.webp" alt="Cover of the Self-Employed Tax Record Planner" loading="lazy" decoding="async"></span><span><span class="t">Self-Employed Tax Record Planner</span><span class="p">Book 1 · US$17.99</span><span class="go">See the book →</span></span></a>
+      <a class="book" href="/dont-pay-tax-you-dont-owe"><span class="cover3d"><img src="assets/dont-pay-tax-you-dont-owe-cover.webp" alt="Cover of Don’t Pay Tax You Don’t Owe" loading="lazy" decoding="async"></span><span><span class="t">Don’t Pay Tax You Don’t Owe</span><span class="p">Book 2 · US$17.99</span><span class="go">See the book →</span></span></a>
+      <a class="book" href="/sole-traders-guide-to-payroll"><span class="cover3d"><img src="assets/sole-traders-guide-to-payroll-cover.webp" alt="Cover of The Sole Trader’s Guide to Payroll" loading="lazy" decoding="async"></span><span><span class="t">The Sole Trader’s Guide to Payroll</span><span class="p">Book 3 · US$17.99</span><span class="go">See the book →</span></span></a>
+    </div>
+    <p class="lib-foot">Plus free checklists. <a class="link" href="/library">Visit the Library</a></p>
   </div>
 </section>
 
-<!-- 4. More ways I can help -->
-<section class="section cream" aria-labelledby="more-title">
+<!-- 4. Services -->
+<section class="section band" aria-labelledby="more-title">
   <div class="wrap">
-    <h2 class="h2" id="more-title">More ways I can help</h2>
+    <p class="eyebrow">Services</p>
+    <h2 class="h2" id="more-title">Prefer a hand with it?</h2>
     <div class="cards">
       <article class="card">
         <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:62% 45%">
         <div class="card-body">
-          <p class="label">Document renewals</p>
-          <h3>“A document expired, or needs renewing.”</h3>
-          <p class="desc">Some renewals can be done fully online. See which ones I can help with right now.</p>
-          <a class="link" href="/renewals">See what we offer</a>
+          <h3>Renewals</h3>
+          <p class="desc">Driver’s licence, motor vehicle, passport and US visa, done online for you.</p>
+          <a class="link" href="/renewals">See renewals</a>
         </div>
       </article>
       <article class="card">
-        <img src="assets/portal-help-woman-sorted-1200.webp" srcset="assets/portal-help-woman-sorted-800.webp 800w, assets/portal-help-woman-sorted-1200.webp 1200w" sizes="(min-width:700px) 460px, 100vw" width="1200" height="670" alt="A woman at a table on her veranda, smiling on the phone with relief, her laptop and papers in front of her" loading="lazy" decoding="async" style="object-position:58% 40%">
+        <img src="assets/portal-help-woman-sorted-1200.webp" srcset="assets/portal-help-woman-sorted-800.webp 800w, assets/portal-help-woman-sorted-1200.webp 1200w" sizes="(min-width:700px) 480px, 100vw" width="1200" height="670" alt="A woman at a table on her veranda, smiling on the phone with relief, her laptop and papers in front of her" loading="lazy" decoding="async" style="object-position:58% 40%">
         <div class="card-body">
-          <p class="label">Portal and paperwork help</p>
-          <h3>“The information is out there, but I need help to find my way through it.”</h3>
-          <p class="desc">Like a job website where you search and never land on the right listing, or an email or résumé you need to get right. I show you where to look, what to type and what to read. Every case is different, so we start with a consultation.</p>
+          <h3>Portal Help</h3>
+          <p class="desc">Stuck on a government or bank website? I find the way through for your case.</p>
           <a class="link" href="/consultation">Talk it through with me</a>
         </div>
       </article>
@@ -321,52 +326,49 @@ a{color:var(--navy)}
 <!-- 5. How it works -->
 <section class="section" aria-labelledby="how-title">
   <div class="wrap">
-    <h2 class="h2" id="how-title">How it works</h2>
+    <p class="eyebrow">How it works</p>
+    <h2 class="h2" id="how-title">Three simple steps</h2>
     <ol class="steps">
       <li><h3>Find your situation</h3><p>Pick the one that sounds like yours.</p></li>
-      <li><h3>Choose how much help</h3><p>A free checklist, a book, or a consultation.</p></li>
+      <li><h3>Choose how much help</h3><p>A free checklist, a book, or one-on-one help.</p></li>
       <li><h3>Get it sorted</h3><p>Online, from anywhere. No office visit.</p></li>
     </ol>
   </div>
 </section>
 
-<!-- 6. The Library, in brief -->
-<section class="section cream" aria-labelledby="lib-title">
-  <div class="wrap">
-    <h2 class="h2" id="lib-title">The Library</h2>
-    <p class="intro">Books and free checklists, in one place.</p>
-    <div class="shelf">
-      <a href="/your-h2b-season"><span class="cover3d"><img src="assets/your-h2b-season-cover.webp" alt="Cover of Your H-2B Season" loading="lazy" decoding="async"></span><span class="t">Your H-2B Season</span><span class="p">US$19.99</span></a>
-      <a href="/s04-tax-record-planner"><span class="cover3d"><img src="assets/s04-tax-record-planner-cover.webp" alt="Cover of the Self-Employed Tax Record Planner" loading="lazy" decoding="async"></span><span class="t">Self-Employed Tax Record Planner</span><span class="p">Book 1 · US$17.99</span></a>
-      <a href="/dont-pay-tax-you-dont-owe"><span class="cover3d"><img src="assets/dont-pay-tax-you-dont-owe-cover.webp" alt="Cover of Don’t Pay Tax You Don’t Owe" loading="lazy" decoding="async"></span><span class="t">Don’t Pay Tax You Don’t Owe</span><span class="p">Book 2 · US$17.99</span></a>
-      <a href="/sole-traders-guide-to-payroll"><span class="cover3d"><img src="assets/sole-traders-guide-to-payroll-cover.webp" alt="Cover of The Sole Trader’s Guide to Payroll" loading="lazy" decoding="async"></span><span class="t">The Sole Trader’s Guide to Payroll</span><span class="p">Book 3 · US$17.99</span></a>
-    </div>
-    <p class="lib-foot">Plus free checklists for tax and H-2B.</p>
-    <a class="link" href="/library">Visit the Library</a>
-  </div>
-</section>
-
-<!-- 7. Who's helping you -->
-<section class="section" aria-labelledby="who-title">
+<!-- 6. Who's helping you -->
+<section class="section band" aria-labelledby="who-title">
   <div class="wrap who">
     <img src="assets/profile.webp" width="510" height="507" alt="Laura Clarke" loading="lazy" decoding="async">
     <div>
-      <p class="label">Who’s helping you</p>
+      <p class="eyebrow">Who’s helping you</p>
       <h2 id="who-title">Hi, I’m Laura.</h2>
       <p class="role">Documentation consultant</p>
-      <p class="bio">I spent 14 years in the financial system checking documents and catching the small mistakes that hold people up. Now I put that habit to work for Jamaicans at home and abroad.</p>
+      <p class="bio">I’ve spent years checking documents and catching the small mistakes that hold people up. Now I put that habit to work for Jamaicans at home and abroad.</p>
       <p class="reg">Registered with the Companies Office of Jamaica.</p>
       <a class="link" href="/about">More about me</a>
     </div>
   </div>
 </section>
 
+<!-- 7. Reviews -->
+<section class="section" aria-labelledby="rv-title">
+  <div class="wrap">
+    <p class="eyebrow">What clients say</p>
+    <h2 class="h2" id="rv-title">In their words</h2>
+    <div class="rvs">
+      <figure class="rv"><blockquote>“The service provided was excellent. I was very impressed with the efficiency and exceptional attention to every detail. The speedy delivery was a plus for me. In all, everything was professionally done. I appreciate the service very much.”</blockquote><figcaption><strong>Owen M.</strong> · Passport renewal from overseas</figcaption></figure>
+      <figure class="rv"><blockquote>“Laura gets the business done. She is very knowledgeable, resourceful and efficient. I highly recommend her services.”</blockquote><figcaption><strong>Julie B.</strong> · Google review</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- 8. Final call -->
-<section class="final" aria-labelledby="final-title">
+<section class="final band" aria-labelledby="final-title">
   <div class="wrap">
     <h2 id="final-title">Not sure where you fit?</h2>
-    <p>Tell me your situation. I’ll tell you honestly whether I can help.</p>
-    <a class="btn" href="/consultation">Book a consultation</a>
+    <p>Tell me your situation. I’ll tell you honestly whether I can help. Your first message is free.</p>
+    <a class="btn" href="/consultation">Send me a message</a>
   </div>
 </section>
 
