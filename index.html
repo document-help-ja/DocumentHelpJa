@@ -22,7 +22,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@300;400;500&display=swap">
 
 <script type="application/ld+json">
 {
@@ -66,6 +66,7 @@
   --line:#E6E3DC;
   --text:#3A3F42;
   --muted:#6F767B;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
   --sans:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --wrap:64rem;
 }
@@ -74,7 +75,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--white);color:var(--text);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
-h1,h2,h3{font-family:var(--sans);color:var(--ink);font-weight:400;letter-spacing:-.01em;margin:0}
+h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;margin:0}
 p{margin:0}
 a{color:var(--ink)}
 strong{font-weight:500}
@@ -85,7 +86,7 @@ strong{font-weight:500}
 .section{padding:88px 0}
 .band{background:var(--band)}
 .eyebrow{font-size:12px;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.h2{font-size:clamp(26px,3vw,32px);line-height:1.25}
+.h2{font-size:clamp(22px,2.4vw,26px);line-height:1.3}
 .intro{margin-top:12px;color:var(--text);max-width:36rem}
 
 /* Links and buttons */
@@ -116,20 +117,20 @@ strong{font-weight:500}
 @media (max-width:860px){.nav{display:none}.hdr-right{display:flex}}
 
 /* 1 Hero */
-.hero{padding:64px 0 0}
+.hero{padding:0 0 64px}
 .hero-grid{display:grid;gap:44px;align-items:center}
-.hero h1{font-size:clamp(32px,4.2vw,46px);line-height:1.18}
-.hero-text{margin-top:22px;font-size:17px;max-width:32rem}
+.hero h1{font-size:clamp(24px,2.4vw,30px);line-height:1.3}
+.hero-text{margin-top:18px;font-size:16px;max-width:32rem}
 .hero-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-top:36px}
-.hero-img{margin:0 -24px}
-.hero-img img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 40%}
-@media (min-width:861px){.hero{padding:96px 0 96px}.hero-grid{grid-template-columns:1fr 1.15fr;gap:64px}.hero-img{margin:0}}
+.hero-img{margin:0 -24px;order:-1}
+.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:55% 40%}
+@media (min-width:861px){.hero{padding:96px 0 96px}.hero-grid{grid-template-columns:1fr 1.3fr;gap:56px}.hero-img{margin:0;order:0}}
 
 /* 2 Featured, in season */
 .feat{display:grid;gap:40px;margin-top:44px;align-items:center}
 .feat-cover{display:block;justify-self:start;width:62%;max-width:260px}
 .feat-cover img{width:100%;aspect-ratio:935/1210;object-fit:cover}
-.feat h3{font-size:22px}
+.feat h3{font-size:20px}
 .meta{font-size:14px;color:var(--muted);margin-top:4px}
 .feat-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:28px}
 .note{margin-top:28px;font-size:14px;color:var(--muted);max-width:30rem}
@@ -140,7 +141,7 @@ strong{font-weight:500}
 .book{display:grid;grid-template-columns:40% 1fr;gap:24px;align-items:center;text-decoration:none;color:var(--text)}
 .book .cover3d{margin-right:9px}
 .book img{width:100%;aspect-ratio:2/3;object-fit:cover;object-position:top}
-.book .t{display:block;font-size:18px;line-height:1.35;color:var(--ink);font-weight:400}
+.book .t{display:block;font-family:var(--serif);font-size:17px;line-height:1.35;color:var(--ink);font-weight:600}
 .book .p{display:block;font-size:14px;color:var(--muted);margin-top:4px}
 .book .go{display:inline-block;margin-top:10px;color:var(--gold);font-weight:400}
 .lib-foot{margin-top:48px}
@@ -153,7 +154,7 @@ strong{font-weight:500}
 .card{background:#fff;display:flex;flex-direction:column}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card-body{padding:34px 30px 34px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:24px}
+.card h3{font-size:20px}
 .card p.desc{margin-top:12px;flex:1}
 .card .link{margin-top:18px}
 
@@ -162,7 +163,7 @@ strong{font-weight:500}
 @media (min-width:861px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
 .steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--line)}
 .steps li::before{content:"0" counter(s);display:block;font-size:13px;letter-spacing:.12em;color:var(--gold);font-weight:400;margin-bottom:8px}
-.steps h3{font-size:20px}
+.steps h3{font-size:18px}
 .steps p{margin-top:6px}
 
 /* 6 Who's helping */
@@ -170,7 +171,7 @@ strong{font-weight:500}
 @media (min-width:700px){.who{grid-template-columns:200px 1fr;gap:56px}}
 .who img{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:50% 20%}
 @media (min-width:700px){.who img{width:200px;height:200px}}
-.who h2{font-size:clamp(26px,3vw,32px)}
+.who h2{font-size:clamp(22px,2.4vw,26px)}
 .who .role{margin-top:4px;color:var(--muted);font-size:15px}
 .who p.bio{margin-top:18px;max-width:34rem}
 .who .reg{margin-top:14px;font-size:14px;color:var(--muted)}
@@ -180,13 +181,13 @@ strong{font-weight:500}
 .rvs{display:grid;gap:40px;margin-top:44px}
 @media (min-width:861px){.rvs{grid-template-columns:1fr 1fr;gap:56px}}
 .rv{margin:0;padding-left:22px;border-left:2px solid var(--brass)}
-.rv blockquote{margin:0;font-size:17px;line-height:1.65;color:var(--ink)}
+.rv blockquote{margin:0;font-family:var(--serif);font-size:16px;line-height:1.65;color:var(--ink)}
 .rv figcaption{margin-top:14px;font-size:14px;color:var(--muted)}
 .rv figcaption strong{color:var(--text)}
 
 /* 8 Final call */
 .final{text-align:center;padding:96px 0}
-.final h2{font-size:clamp(26px,3vw,32px)}
+.final h2{font-size:clamp(22px,2.4vw,26px)}
 .final p{margin:14px auto 0;max-width:30rem}
 .final .btn{margin-top:32px}
 
@@ -253,7 +254,7 @@ strong{font-weight:500}
       </div>
     </div>
     <div class="hero-img">
-      <img src="assets/home-hero-marcia-books-1536.webp" srcset="assets/home-hero-marcia-books-800.webp 800w, assets/home-hero-marcia-books-1536.webp 1536w" sizes="(min-width:861px) 55vw, 100vw" width="1536" height="1024" alt="Marcia in her salon, smiling on the phone, with her book beside her and everything sorted" fetchpriority="high">
+      <img src="assets/home-hero-marcia-reading-1600.webp" srcset="assets/home-hero-marcia-reading-800.webp 800w, assets/home-hero-marcia-reading-1600.webp 1600w" sizes="(min-width:861px) 58vw, 100vw" width="1600" height="893" alt="Marcia in her salon, smiling on the phone while reading Don’t Pay Tax You Don’t Owe, with the Tax Record Planner on her desk" fetchpriority="high">
     </div>
   </div>
 </section>
