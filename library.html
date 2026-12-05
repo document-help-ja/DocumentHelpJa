@@ -255,6 +255,14 @@ a{color:var(--navy)}
 
 @media (max-width:699px){.lib-books .lb .acts .btn{width:auto !important}}
 .lib-books .lb .label{color:#9A7225 !important}
+.tl-wrap{display:grid;gap:36px;margin-top:36px}
+@media (min-width:861px){.tl-wrap{grid-template-columns:1fr 1fr;gap:40px 56px}}
+.tl-grp h3{display:inline-block;background:#EEF1F4;border-left:3px solid #B8892E;padding:9px 14px;font:500 13px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--navy);margin:0}
+.tl{list-style:none;margin:10px 0 0;padding:0}
+.tl li{border-bottom:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.tl a{color:var(--navy);text-decoration:none;font-size:15.5px;line-height:1.45}
+.tl a:hover{color:var(--gold);text-decoration:underline}
+.tl span{flex:none;font-size:12px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
 </style>
 </head>
 <body id="top">
@@ -296,7 +304,7 @@ a{color:var(--navy)}
     <nav class="jump" aria-label="Library shelves">
       <a class="link" href="#books">The books</a>
       <a class="link" href="#checklists">Free checklists</a>
-      <a class="link" href="#guides">Guides</a>
+      <a class="link" href="#guides">Blogs</a>
     </nav>
   </div>
 </section>
@@ -366,66 +374,84 @@ a{color:var(--navy)}
   <div class="wrap">
     <div class="shelf-head">
       <h2 class="h2" id="cl-title">Free checklists</h2>
-      <p>Print them or keep them on your phone. No sign-up needed.</p>
+      <p>Free to download. No sign-up needed.</p>
     </div>
-    <div class="grp">
-      <h3>H&#8209;2B work</h3>
-      <div class="cl-grid">
-        <div class="cl"><h4>The H&#8209;2B Starter Guide</h4><p>Search the U.S. jobs website step by step, find repeat employers and choose your road.</p><p class="meta">Step 1 · Free PDF · 15 pages</p><a class="link" href="/assets/h2b-starter-guide.pdf" download>Download the guide</a></div>
-        <div class="cl"><h4>Going Direct: Get Ready Checklist</h4><p>Found jobs you like? Build your profile, gather your papers and get your CV ready before your first email.</p><p class="meta">Step 2 · Free PDF · 6 pages</p><a class="link" href="/assets/h2b-going-direct-checklist.pdf" download>Download the checklist</a></div>
+    <div class="tl-wrap">
+      <div class="tl-grp">
+        <h3>H&#8209;2B work</h3>
+        <ul class="tl">
+          <li><a href="/your-h2b-season#starter-guide">The H&#8209;2B Starter Guide</a><span>Step 1</span></li>
+          <li><a href="/your-h2b-season#going-direct">Going Direct: Get Ready Checklist</a><span>Step 2</span></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
+        <h3>Self-employed tax</h3>
+        <ul class="tl">
+          <li><a href="/assets/s04-before-you-hit-submit-checklist.pdf" download>Before You Hit Submit</a><span>PDF</span></li>
+          <li><a href="/assets/s04-client-papers-checklist.pdf" download>Client Papers Checklist</a><span>PDF</span></li>
+          <li><a href="/assets/kits/tax-backlog-recovery-guide.pdf" download>Tax Backlog Recovery Guide</a><span>PDF</span></li>
+        </ul>
       </div>
     </div>
-    <div class="grp">
-      <h3>Self-employed tax</h3>
-      <div class="cl-grid">
-        <div class="cl"><h4>Before You Hit Submit</h4><p>Filing your own S04 on the TAJ portal? Twelve questions to check before you click Submit.</p><p class="meta">Free PDF · 3 pages</p><a class="link" href="/assets/s04-before-you-hit-submit-checklist.pdf" download>Download the checklist</a></div>
-        <div class="cl"><h4>Client Papers Checklist</h4><p>Having your S04 filed for you? Every paper to gather, on one list, so you can send it all to your preparer in one go.</p><p class="meta">Free PDF · 3 pages</p><a class="link" href="/assets/s04-client-papers-checklist.pdf" download>Download the checklist</a></div>
-        <div class="cl"><h4>Tax Backlog Recovery Guide</h4><p>Catching up on missed years.</p><p class="meta">Free PDF · 3 pages</p><a class="link" href="/assets/kits/tax-backlog-recovery-guide.pdf" download>Download the guide</a></div>
-      </div>
-    </div>
-    <p class="to-shelves"><a class="link" href="#shelves">Back to the top ↑</a></p>
   </div>
 </section>
 
 <section class="section cream" id="guides" aria-labelledby="guides-title">
   <div class="wrap">
     <div class="shelf-head">
-      <h2 class="h2" id="guides-title">Guides</h2>
-      <p>Free to read, written and checked by me.</p>
+      <h2 class="h2" id="guides-title">Blogs</h2>
+      <p>Free articles to read online, written and checked by me.</p>
     </div>
-    <div class="topics">
-      <article class="topic">
+    <div class="tl-wrap">
+      <div class="tl-grp">
         <h3>Working abroad</h3>
-        <p class="start">Start here</p>
-        <h4>How to Get an H&#8209;2B Work Placement (Without Getting Scammed)</h4>
-        <p class="gl">The steps from job offer to visa, and the scam checks to do first.</p>
-        <a class="link" href="/jamaica-h2b-work-visa-guide">Read the guide</a>
-        <p class="goes">Goes with the book <a href="/your-h2b-season">Your H&#8209;2B Season</a></p>
-      </article>
-      <article class="topic">
-        <h3>Self-employed tax</h3>
-        <p class="start">Start here</p>
-        <h4>Working for Yourself in Jamaica? Start Here</h4>
-        <p class="gl">The S04, the S04A and the dates that matter.</p>
-        <a class="link" href="/self-employed-s04-tax-guide">Read the guide</a>
-        <ul><li><a href="/self-employed-tax-traps-jamaica">Behind on your S04 returns or payments? Where to start</a></li><li><a href="/self-employed-nis-minimum-jamaica">Working for yourself: why might NIS still be payable?</a></li></ul><p class="goes">Goes with the tax books in <a href="#books">Shelf 1</a></p>
-      </article>
-      <article class="topic">
+        <ul class="tl">
+          <li><a href="/jamaica-h2b-work-visa-guide">How to Get an H&#8209;2B Work Placement (Without Getting Scammed)</a></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
+        <h3>Self-employed tax and NIS</h3>
+        <ul class="tl">
+          <li><a href="/self-employed-s04-tax-guide">Working for Yourself in Jamaica? Start Here</a></li>
+          <li><a href="/self-employed-tax-traps-jamaica">Behind on Your S04 Returns or Payments? Where to Start</a></li>
+          <li><a href="/self-employed-nis-minimum-jamaica">Working for Yourself: Why Might NIS Still Be Payable?</a></li>
+          <li><a href="/jamaica-nis-guide">Are Your NIS Contributions on Record?</a></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
         <h3>Driving</h3>
-        <p class="start">Start here</p>
-        <h4>How to Get Your Jamaican Learner’s Permit</h4>
-        <p class="gl">The full road, from learner’s permit to driver’s licence.</p>
-        <a class="link" href="/jamaica-learners-permit-guide">Read the guide</a>
-        <ul><li><a href="/jamaica-traffic-tickets-demerit-points">Tickets, demerit points and your driver’s licence</a></li></ul>
-      </article>
-      <article class="topic">
-        <h3>Travel documents</h3>
-        <p class="start">Start here</p>
-        <h4>Getting a Jamaican Passport: What to Know Before You Apply</h4>
-        <p class="gl">What to have ready before you apply or renew.</p>
-        <a class="link" href="/jamaica-passport-guide">Read the guide</a>
-        <ul><li><a href="/pica-card-payment-failed">PICA portal payment failed? Fixes to try</a></li><li><a href="/jamaica-police-record">Getting your police record</a></li></ul>
-      </article>
+        <ul class="tl">
+          <li><a href="/jamaica-learners-permit-guide">How to Get Your Jamaican Learner’s Permit</a></li>
+          <li><a href="/jamaica-traffic-tickets-demerit-points">Tickets, Demerit Points and Your Driver’s Licence</a></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
+        <h3>Travel and documents</h3>
+        <ul class="tl">
+          <li><a href="/jamaica-passport-guide">Getting a Jamaican Passport: What to Know Before You Apply</a></li>
+          <li><a href="/jamaica-us-visitor-visa-guide">How to Apply for a US Visitor Visa from Jamaica</a></li>
+          <li><a href="/pica-card-payment-failed">PICA Portal Payment Failed? Why Your Card Keeps Getting Declined</a></li>
+          <li><a href="/jamaica-c5-travel-form">Don’t Let the C5 Travel Form Trap Your Barrels at the Wharf</a></li>
+          <li><a href="/jamaica-rgd-certificates-guide">How to Get a Jamaican Birth, Marriage or Death Certificate</a></li>
+          <li><a href="/trn-without-photo-id">How to Get a TRN Without Photo ID</a></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
+        <h3>Citizenship</h3>
+        <ul class="tl">
+          <li><a href="/jamaican-citizenship-by-descent">How Do I Claim Jamaican Citizenship Through a Jamaican Parent?</a></li>
+          <li><a href="/jamaican-citizenship-while-home">Coming Home? Start Your Jamaican Citizenship While You’re Here</a></li>
+        </ul>
+      </div>
+      <div class="tl-grp">
+        <h3>Videos</h3>
+        <ul class="tl">
+          <li><a href="https://www.youtube.com/watch?v=xMT5dmElM3Y" target="_blank" rel="noopener">Passport renewal: what to know</a><span>Video</span></li>
+          <li><a href="https://www.youtube.com/watch?v=cviiVQRCAd0" target="_blank" rel="noopener">Tickets, demerit points and your licence</a><span>Video</span></li>
+          <li><a href="https://www.youtube.com/watch?v=GZtDQtjL6R8" target="_blank" rel="noopener">PICA payment failed? What to do</a><span>Video</span></li>
+          <li><a href="https://www.youtube.com/watch?v=qbBaI4te_a0" target="_blank" rel="noopener">How tax filing works, in under 5 minutes</a><span>Video</span></li>
+        </ul>
+      </div>
     </div>
     <p class="to-shelves"><a class="link" href="#shelves">Back to the top ↑</a></p>
   </div>
