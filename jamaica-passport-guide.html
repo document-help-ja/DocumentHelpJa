@@ -155,6 +155,7 @@ footer{background:var(--navy);color:#fff;padding:36px 0;font-size:.83rem}footer 
 .detail-body>h2{font-size:1.5rem}.detail-body ul:last-child,.detail-body ol:last-child{margin-bottom:0}.photo-section figure{margin:0}.checklist li{margin-bottom:16px}.checklist strong{display:block;color:var(--navy);margin-bottom:4px}.full-intro{margin-bottom:28px}
 @media(max-width:720px){.fee-table{font-size:.8rem}.fee-table th,.fee-table td{padding:10px 7px}.author-line{align-items:flex-start}.video-frame{min-width:0}}
 </style>
+<link rel="stylesheet" href="/assets/site-shell.css">
 </head>
 <body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -171,7 +172,29 @@ footer{background:var(--navy);color:#fff;padding:36px 0;font-size:.83rem}footer 
   <a class="skip" href="#main">Skip to guide</a>
 
   <!-- ===================== GLOBAL HEADER ===================== -->
-  <header class="site-header">
+  <header class="ln-header">
+  <div class="ln-wrap ln-hdr">
+    <a class="ln-brand" href="/" aria-label="Laura Clarke Administrative Services, home"><span class="ln-mark" aria-hidden="true">LC</span><span class="ln-name">Laura Clarke</span></a>
+    <nav class="ln-nav" aria-label="Main">
+      <a class="ln-l" href="/renewals">Renewals</a>
+      <a class="ln-l" href="/consultation">Portal help</a>
+      <a class="ln-l" href="/library">Library</a>
+      <a class="ln-l" href="/about">About</a>
+      <a class="ln-btn" href="/consultation">Get help</a>
+    </nav>
+    <div class="ln-right">
+      <a class="ln-btn" href="/consultation">Get help</a>
+      <button class="ln-menu" type="button" aria-expanded="false" aria-controls="ln-mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="ln-mnav" id="ln-mnav" aria-label="Mobile menu" hidden>
+    <a href="/renewals">Renewals</a>
+    <a href="/consultation">Portal help</a>
+    <a href="/library">Library</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="site-header">
     <div class="wrap header-bar">
       <a href="/" class="brand" aria-label="Laura Clarke Administrative Services, home">
         <span class="brand-mark" aria-hidden="true">LC</span>
@@ -347,7 +370,39 @@ footer{background:var(--navy);color:#fff;padding:36px 0;font-size:.83rem}footer 
 <section class="band final" id="help"><div class="wrap"><div class="inner"><h2>Rather not do it yourself?</h2><p>If you qualify for an online adult renewal, we apply for you and deliver to your door. Everything is checked before you pay.</p><p>We only handle adult online renewals.</p><div class="enquiry"><a class="button" href="/jamaican-passport-services.html">See our passport renewal service</a><p class="small"><a href="https://wa.me/18765612614?text=Hi%20Laura%2C%20I%20read%20your%20passport%20guide%20and%20have%20a%20question.">Have a quick question? Ask us on WhatsApp, free</a></p></div><p class="small" style="margin-top:24px"><a href="/#doors">All services</a></p></div></div></section>
 <section class="band related"><div class="wrap"><div class="inner"><h2>Keep reading</h2><div class="cards"><a class="card" href="/jamaica-police-record.html">Police record help</a><a class="card" href="/pica-card-payment-failed">PICA payment failed?</a><a class="card" href="/insights.html">Explore all guides</a></div></div></div></section>
 </main>
-<footer class="site-footer">
+<footer class="ln-footer">
+  <div class="ln-wrap">
+    <div class="ln-fgrid">
+      <div>
+        <p class="ln-fbrand">Laura Clarke Administrative Services</p>
+        <ul style="margin-top:10px">
+          <li><a href="mailto:info@documenthelpja.com">info@documenthelpja.com</a></li>
+          <li><a href="https://wa.me/18765612614" target="_blank" rel="noopener">WhatsApp, text only (876-561-2614)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/renewals">Renewals</a></li>
+          <li><a href="/consultation">Portal help</a></li>
+          <li><a href="/library">Library</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/about#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="ln-disc">Registered with the Companies Office of Jamaica. An independent private service, not a government agency, recruiter or employment agency. Guides, books and consultations are information and administrative support, not legal, tax or immigration advice.</p>
+    <p class="ln-legal"><span>© 2026 Laura Clarke Administrative Services</span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p>
+  </div>
+</footer>
+<script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
+<footer hidden style="display:none!important" aria-hidden="true" class="site-footer">
     <div class="footer-top">
       <div>
         <p class="footer-brand">Laura Clarke Administrative Services</p>

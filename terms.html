@@ -55,11 +55,34 @@
         body { font-family: Inter, system-ui, sans-serif; background-color: #F1F5F9; color: #0F172A; }
         h1, h2, h3, h4 { font-family: "Playfair Display", Georgia, serif; }
     </style>
+<link rel="stylesheet" href="/assets/site-shell.css">
 </head>
 <body class="antialiased text-slate-900 bg-slate-100">
 
     <!-- NAVIGATION HEADER -->
-    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <header class="ln-header">
+  <div class="ln-wrap ln-hdr">
+    <a class="ln-brand" href="/" aria-label="Laura Clarke Administrative Services, home"><span class="ln-mark" aria-hidden="true">LC</span><span class="ln-name">Laura Clarke</span></a>
+    <nav class="ln-nav" aria-label="Main">
+      <a class="ln-l" href="/renewals">Renewals</a>
+      <a class="ln-l" href="/consultation">Portal help</a>
+      <a class="ln-l" href="/library">Library</a>
+      <a class="ln-l" href="/about">About</a>
+      <a class="ln-btn" href="/consultation">Get help</a>
+    </nav>
+    <div class="ln-right">
+      <a class="ln-btn" href="/consultation">Get help</a>
+      <button class="ln-menu" type="button" aria-expanded="false" aria-controls="ln-mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="ln-mnav" id="ln-mnav" aria-label="Mobile menu" hidden>
+    <a href="/renewals">Renewals</a>
+    <a href="/consultation">Portal help</a>
+    <a href="/library">Library</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
         <nav aria-label="Main" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
             <a href="/" class="flex items-center gap-3" aria-label="Laura Clarke Administrative Services, home">
                 <span class="w-10 h-10 bg-slate-900 text-brand-gold rounded flex items-center justify-center font-heading font-bold text-lg shadow-sm">LC</span>
@@ -198,7 +221,39 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-12">
+    <footer class="ln-footer">
+  <div class="ln-wrap">
+    <div class="ln-fgrid">
+      <div>
+        <p class="ln-fbrand">Laura Clarke Administrative Services</p>
+        <ul style="margin-top:10px">
+          <li><a href="mailto:info@documenthelpja.com">info@documenthelpja.com</a></li>
+          <li><a href="https://wa.me/18765612614" target="_blank" rel="noopener">WhatsApp, text only (876-561-2614)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/renewals">Renewals</a></li>
+          <li><a href="/consultation">Portal help</a></li>
+          <li><a href="/library">Library</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/about#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="ln-disc">Registered with the Companies Office of Jamaica. An independent private service, not a government agency, recruiter or employment agency. Guides, books and consultations are information and administrative support, not legal, tax or immigration advice.</p>
+    <p class="ln-legal"><span>© 2026 Laura Clarke Administrative Services</span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p>
+  </div>
+</footer>
+<script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
+<footer hidden style="display:none!important" aria-hidden="true" class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-12">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <p class="font-medium">&copy; <span id="year">2026</span> Laura Clarke Administrative Services. All rights reserved.</p>
             <ul class="flex gap-6 font-semibold">

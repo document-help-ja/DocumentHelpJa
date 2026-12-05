@@ -95,11 +95,34 @@ a{color:var(--link);text-decoration:underline;text-underline-offset:3px;font-wei
 .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.14);padding-top:18px}.footer-bottom p{margin:0}
 @media(min-width:860px){.footer-top{grid-template-columns:1.4fr 1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head>
+</style><link rel="stylesheet" href="/assets/site-shell.css">
+</head>
 <body id="top">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></symbol></svg>
 <a class="skip" href="#main">Skip to main content</a>
-<header class="site-header"><div class="wrap header-bar">
+<header class="ln-header">
+  <div class="ln-wrap ln-hdr">
+    <a class="ln-brand" href="/" aria-label="Laura Clarke Administrative Services, home"><span class="ln-mark" aria-hidden="true">LC</span><span class="ln-name">Laura Clarke</span></a>
+    <nav class="ln-nav" aria-label="Main">
+      <a class="ln-l" href="/renewals">Renewals</a>
+      <a class="ln-l" href="/consultation">Portal help</a>
+      <a class="ln-l" href="/library">Library</a>
+      <a class="ln-l" href="/about">About</a>
+      <a class="ln-btn" href="/consultation">Get help</a>
+    </nav>
+    <div class="ln-right">
+      <a class="ln-btn" href="/consultation">Get help</a>
+      <button class="ln-menu" type="button" aria-expanded="false" aria-controls="ln-mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="ln-mnav" id="ln-mnav" aria-label="Mobile menu" hidden>
+    <a href="/renewals">Renewals</a>
+    <a href="/consultation">Portal help</a>
+    <a href="/library">Library</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="site-header"><div class="wrap header-bar">
 <a href="/" class="brand" aria-label="Laura Clarke Administrative Services, home"><span class="brand-mark" aria-hidden="true">LC</span><span><span class="brand-name">Laura Clarke</span><span class="brand-sub">Administrative Services</span></span></a>
 <nav class="main-nav" id="main-nav" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/books">Books</a></li><li><a href="/#doors">Services</a></li>
 <li><a href="/insights.html" aria-current="page">Guides &amp; tips</a></li><li><a href="/about.html">About Us</a></li><li><a href="/contact.html">Contact</a></li></ul></nav>
@@ -189,7 +212,39 @@ a{color:var(--link);text-decoration:underline;text-underline-offset:3px;font-wei
 
 </article></main>
 
-<footer class="site-footer">
+<footer class="ln-footer">
+  <div class="ln-wrap">
+    <div class="ln-fgrid">
+      <div>
+        <p class="ln-fbrand">Laura Clarke Administrative Services</p>
+        <ul style="margin-top:10px">
+          <li><a href="mailto:info@documenthelpja.com">info@documenthelpja.com</a></li>
+          <li><a href="https://wa.me/18765612614" target="_blank" rel="noopener">WhatsApp, text only (876-561-2614)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/renewals">Renewals</a></li>
+          <li><a href="/consultation">Portal help</a></li>
+          <li><a href="/library">Library</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>About</h3>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/about#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="ln-disc">Registered with the Companies Office of Jamaica. An independent private service, not a government agency, recruiter or employment agency. Guides, books and consultations are information and administrative support, not legal, tax or immigration advice.</p>
+    <p class="ln-legal"><span>© 2026 Laura Clarke Administrative Services</span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p>
+  </div>
+</footer>
+<script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
+<footer hidden style="display:none!important" aria-hidden="true" class="site-footer">
 <div class="footer-top"><div><p class="footer-brand">Laura Clarke Administrative Services</p><p>Pre-audits and local representation for Jamaican government documents, for clients at home and abroad.</p></div>
 <nav class="footer-nav" aria-label="Footer"><ul><li><a href="/">Home</a></li><li><a href="/books">Books</a></li><li><a href="/#doors">Services</a></li>
 <li><a href="/insights.html">Guides &amp; tips</a></li><li><a href="/free-kits">Free Kits</a></li><li><a href="/about.html">About Us</a></li><li><a href="/contact.html">Contact</a></li></ul></nav></div>
