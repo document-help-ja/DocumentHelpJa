@@ -164,7 +164,7 @@ strong{font-weight:500}
 
 /* 4 Services */
 .cards{display:grid;gap:48px;margin-top:48px}
-@media (min-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}}
+@media (min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
 .feat-img{position:relative;display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#E6ECF1;overflow:hidden}
 .feat-img .cover3d{width:44%;margin-top:4%}
 .card .feat-img img{width:100%;aspect-ratio:935/1210;object-fit:cover}
@@ -176,6 +176,8 @@ strong{font-weight:500}
 .card .link{margin-top:18px}
 
 /* 5 How it works */
+.how-short{padding:44px 0;border-bottom:1px solid var(--line)}
+.how-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
 .steps{list-style:none;margin:48px 0 0;padding:0;display:grid;gap:40px;counter-reset:s}
 @media (min-width:861px){.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}}
 .steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--line)}
@@ -289,6 +291,14 @@ strong{font-weight:500}
         </div>
       </article>
       <article class="card">
+        <img src="assets/portal-help-woman-sorted-1200.webp" srcset="assets/portal-help-woman-sorted-800.webp 800w, assets/portal-help-woman-sorted-1200.webp 1200w" sizes="(min-width:700px) 480px, 100vw" width="1200" height="670" alt="A woman at a table on her veranda, smiling on the phone with relief, her laptop and papers in front of her" loading="lazy" decoding="async" style="object-position:58% 40%">
+        <div class="card-body">
+          <h3>Portal Help</h3>
+          <p class="desc">Stuck on a government website, a form or a letter? I find the way through for your case.</p>
+          <a class="link" href="/consultation">Talk it through with me</a>
+        </div>
+      </article>
+      <article class="card">
         <a class="feat-img" href="/library" aria-hidden="true" tabindex="-1">
           <span class="cover3d"><img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="" loading="lazy" decoding="async"></span>
         </a>
@@ -298,38 +308,15 @@ strong{font-weight:500}
           <a class="link" href="/library">Visit the Library</a>
         </div>
       </article>
-      <article class="card">
-        <a class="feat-img" href="/insights" aria-hidden="true" tabindex="-1">
-          <span class="cover3d"><img src="assets/h2b-starter-guide-cover.webp" width="510" height="660" alt="" loading="lazy" decoding="async"></span>
-        </a>
-        <div class="card-body">
-          <h3>Free Guides and Checklists</h3>
-          <p class="desc">Read up first, then decide what help you need. Free guides on travel documents, driving, citizenship and self-employed tax.</p>
-          <a class="link" href="/insights">Browse the guides</a>
-        </div>
-      </article>
-      <article class="card">
-        <img src="assets/portal-help-woman-sorted-1200.webp" srcset="assets/portal-help-woman-sorted-800.webp 800w, assets/portal-help-woman-sorted-1200.webp 1200w" sizes="(min-width:700px) 480px, 100vw" width="1200" height="670" alt="A woman at a table on her veranda, smiling on the phone with relief, her laptop and papers in front of her" loading="lazy" decoding="async" style="object-position:58% 40%">
-        <div class="card-body">
-          <h3>Portal Help</h3>
-          <p class="desc">Stuck on a government website, a form or a letter? I find the way through for your case.</p>
-          <a class="link" href="/consultation">Talk it through with me</a>
-        </div>
-      </article>
     </div>
   </div>
 </section>
 
-<!-- 5. How it works -->
-<section class="section" aria-labelledby="how-title">
+<!-- 5. How it works (short) -->
+<section class="how-short" aria-label="How it works">
   <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2 class="h2" id="how-title">Three simple steps</h2>
-    <ol class="steps">
-      <li><h3>Find your situation</h3><p>Choose the one that sounds like yours.</p></li>
-      <li><h3>Choose how much help you need</h3><p>You can start with a free checklist, a book or one-on-one help.</p></li>
-      <li><h3>Get it done</h3><p>Everything is done online, so there is no office to visit.</p></li>
-    </ol>
+    <p class="how-label">How it works</p>
+    <p>Start with a free checklist, a book or one-on-one help. Everything is done online, so there is no office to visit.</p>
   </div>
 </section>
 
