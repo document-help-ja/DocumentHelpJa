@@ -93,7 +93,22 @@ h1,h2{font-family:var(--serif);font-weight:600;color:var(--navy);text-wrap:balan
 .price{font-size:1.2rem;color:var(--navy);font-weight:500;margin:0;font-variant-numeric:tabular-nums}
 .note{font-size:.85rem;color:var(--muted);margin:0}
 .crumbs{font-size:.85rem;color:var(--muted);margin:0 0 14px}.crumbs a{color:var(--muted)}
-.prod{padding-block:28px 24px}
+.freeg{padding-block:28px 56px;border-bottom:1px solid var(--line)}
+.freeg h1{font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.2;margin:8px 0 0}
+.freeg-intro{margin:10px 0 0;color:var(--muted)}
+.fg-list{display:grid;gap:40px;margin-top:32px}
+@media(min-width:900px){.fg-list{grid-template-columns:1fr 1fr;gap:48px}}
+.fg{display:flex;flex-direction:column;gap:16px}
+.fg-top{display:flex;gap:18px;align-items:center}
+.fg-top img{width:96px;flex:none;border:1px solid var(--line);box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.fg-tag{font:600 .7rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:#F1E6CC;border-left:3px solid #B8892E;display:inline-block;padding:6px 10px;margin:0 0 10px}
+.fg h2{font-size:1.15rem;line-height:1.3;margin:0}
+.fg-meta{margin:6px 0 0;font-size:.82rem;color:var(--muted)}
+.fg-desc{margin:0;font-size:.95rem;line-height:1.65}
+.fg-btn.btn{align-self:flex-start;background:#B8892E;border-color:#B8892E;color:var(--navy);font-size:.92rem;padding:10px 18px;font-weight:600}
+.fg-next{margin:36px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:.95rem}
+.book-title{font-size:clamp(1.5rem,4vw,2rem);line-height:1.2;margin:0}
+.prod{padding-block:48px 24px}
 .prod .wrap{display:grid;gap:32px;grid-template-columns:1fr}
 @media(min-width:900px){.prod .wrap{grid-template-columns:1fr 1fr;align-items:start}.pcover{position:sticky;top:100px}}
 .pcover{background:var(--cover);padding:28px 20px;display:flex;justify-content:center}
@@ -326,33 +341,40 @@ h1,h2,h3{font-family:"Lora",Georgia,serif!important;font-weight:500!important;co
 </script>
 
 <main id="main">
+<section class="freeg" id="free-guides" aria-labelledby="free-title">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › Your H-2B Season</nav>
+    <p class="kick">Working abroad · H-2B</p>
+    <h1 id="free-title">Free H-2B guides</h1>
+    <p class="freeg-intro">Two free downloads that go with the videos. Start with Step 1.</p>
+    <div class="fg-list">
+      <article class="fg" id="starter-guide">
+        <div class="fg-top">
+          <img src="assets/h2b-starter-guide-cover.webp" width="510" height="660" alt="First page of The H-2B Starter Guide">
+          <div><p class="fg-tag">Free · Step 1</p><h2>The H-2B Starter Guide</h2><p class="fg-meta">15-page guide · PDF</p></div>
+        </div>
+        <p class="fg-desc">Search the U.S. government jobs website step by step, with a real screen beside each step. Find repeat employers, check an agency's licence, choose your road, and write your first email. Your shortlist, call log and agency questions are at the back.</p>
+        <a class="btn fg-btn" href="/assets/h2b-starter-guide.pdf" download>Download the free guide</a>
+      </article>
+      <article class="fg" id="going-direct">
+        <div class="fg-top">
+          <img src="assets/h2b-going-direct-checklist-cover.webp" width="510" height="660" alt="Cover of the Going Direct: Get Ready checklist">
+          <div><p class="fg-tag">Free · Step 2</p><h2>Going Direct: Get Ready Checklist</h2><p class="fg-meta">6-page checklist · PDF</p></div>
+        </div>
+        <p class="fg-desc">Found jobs you like? Get ready before your first email. Read the whole job order, build your profile, keep your papers in one folder and get your CV ready, so you are prepared for both the employer and the visa interview.</p>
+        <a class="btn fg-btn" href="/assets/h2b-going-direct-checklist.pdf" download>Download the free checklist</a>
+      </article>
+    </div>
+    <p class="fg-next"><strong>Got an offer?</strong> These free guides get you to the offer. The book below takes it from there.</p>
+  </div>
+</section>
+
 <section class="prod">
   <div class="wrap">
     <div class="pcover"><img src="assets/your-h2b-season-cover.webp" width="935" height="1210" fetchpriority="high" alt="Cover of Your H-2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke, showing a Jamaican worker with his suitcase at the airport"></div>
     <div class="pinfo">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › Your H-2B Season</nav>
-      <p class="kick">Working abroad · H-2B</p>
-      <h1>Your H-2B Season <span style="display:block;font-size:.5em;margin-top:8px;font-weight:400">A guidebook and seasonal planner for Jamaican workers</span></h1>
-      <div class="ways">
-        <div class="way">
-          <p class="way-name">Paperback <span class="way-price">US$34.99 · Second edition · 8.5 × 11 · 116 pages</span></p>
-          <p class="way-line">On Amazon now, shipped to you or your courier address.</p>
-          <a class="btn gold" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy the paperback on Amazon</a>
-        </div>
-        <div class="way free" id="starter-guide">
-          <p class="free-tag">FREE · STEP 1</p>
-          <p class="way-name">The H-2B Starter Guide <span class="way-price">Goes with the videos · 15-page guide · PDF</span></p>
-          <p class="way-line">The guide from the videos. Search the U.S. government jobs website step by step, with a real screen beside each step. Find repeat employers, check an agency's licence, choose your road, and write your first email. Your shortlist, call log and agency questions are at the back.</p>
-          <a class="btn" href="/assets/h2b-starter-guide.pdf" download>Download the free guide</a>
-        </div>
-        <div class="way free" id="going-direct">
-          <p class="free-tag">FREE · STEP 2</p>
-          <p class="way-name">Going Direct: Get Ready Checklist <span class="way-price">Goes with the video · 6-page checklist · PDF</span></p>
-          <p class="way-line">Found jobs you like? Get ready before your first email. Read the whole job order, build your profile, keep your papers in one folder and get your CV ready, so you are prepared for both the employer and the visa interview.</p>
-          <a class="btn" href="/assets/h2b-going-direct-checklist.pdf" download>Download the free checklist</a>
-          <p class="way-next" style="margin:18px 0 0;padding-top:16px;border-top:1px solid #DDE5E2;font-size:15px;line-height:1.6"><strong>Got an offer?</strong> These free guides get you to the offer. <em>Your H-2B Season</em> takes it from there: your contract, the visa, your money and your records, all the way to the flight home. <a href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Get the book →</a></p>
-        </div>
-      </div>
+            <p class="kick">Working abroad · H-2B</p>
+      <h2 class="book-title">Your H-2B Season <span style="display:block;font-size:.5em;margin-top:8px;font-weight:400">A guidebook and seasonal planner for Jamaican workers</span></h2>
       <div class="pitch">
       <p class="hook">A season of H-2B work can change a family’s year. It can also go badly wrong.</p>
       <p class="lead">Money paid for a job that doesn’t exist. Rent you didn’t expect. A winter you weren’t dressed for. A paycheck shorter than it should be. Most of those problems start with something nobody wrote down.</p>
@@ -378,6 +400,13 @@ h1,h2,h3{font-family:"Lora",Georgia,serif!important;font-weight:500!important;co
         <li>It doesn’t recruit or place workers. Rules and fees change, so the book shows you where to check.</li>
       </ul>
       <p class="honest-line">Just starting out? Read the free guide first: <a href="/jamaica-h2b-work-visa-guide" style="color:#7A5C17">How H-2B works for Jamaicans</a>.</p></div>
+      <div class="ways" id="buy">
+        <div class="way">
+          <p class="way-name">Paperback <span class="way-price">US$34.99 · Second edition · 8.5 × 11 · 116 pages</span></p>
+          <p class="way-line">On Amazon now, shipped to you or your courier address.</p>
+          <a class="btn gold" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy the paperback on Amazon</a>
+        </div>
+      </div>
       <p class="note">A general guide. Not legal or immigration advice.</p>
     </div>
   </div>
