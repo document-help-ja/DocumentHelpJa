@@ -127,6 +127,7 @@ strong{font-weight:500}
 .mnav a{display:block;padding:16px 24px;border-top:1px solid var(--line);color:var(--ink);font-weight:400;text-decoration:none}
 @media (max-width:860px){.nav{display:none}.hdr-right{display:flex}}
 
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* 1 Featured banner (changes with the season) */
 .feature{background:#242424}
 .feature-grid{display:grid}
@@ -277,14 +278,13 @@ strong{font-weight:500}
 <!-- 2. How I can help: Library, Documents, Portal Help -->
 <section class="section band" id="start" aria-labelledby="more-title">
   <div class="wrap">
-    <p class="eyebrow">How I can help</p>
-    <h2 class="h2" id="more-title">Where would you like to start?</h2>
-    <div class="cards">
+    <h2 class="sr-only" id="more-title">Services, books and guides</h2>
+    <div class="cards" style="margin-top:0">
       <article class="card">
         <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:62% 45%">
         <div class="card-body">
           <h3>Documents and Renewals</h3>
-          <p class="desc">For travel, I handle your passport renewal and police record. For motorists, I handle your driver’s licence, motor vehicle licence and traffic tickets. Everything is done online.</p>
+          <p class="desc">Passport renewal and police record for travel. Driver’s licence, motor vehicle licence and traffic tickets for motorists. All done online.</p>
           <a class="link" href="/renewals">See documents</a>
         </div>
       </article>
