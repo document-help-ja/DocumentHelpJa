@@ -247,6 +247,21 @@ h1,h2,h3,.hook{font-variant-numeric:lining-nums}
 .filing-day ol{margin:0;padding-left:22px;display:grid;gap:10px}
 .filing-day strong{color:var(--navy);font-weight:600}
 .book h3 a{color:inherit;text-decoration:none}.book h3 a:hover{text-decoration:underline}.book .here{font-size:.75rem;color:var(--muted);font-weight:400;margin-left:6px}.book .book-btn{align-self:flex-start;margin-top:8px;font-size:.85rem;padding:8px 14px}.way.free{background:var(--navy);border:3px solid var(--gold);color:#fff}.way.free .way-name,.way.free .way-line,.way.free .way-next{color:#fff}.way.free .way-price{color:#C9D3DC}.way.free .btn{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:600}.way.free .way-next{border-top-color:rgba(255,255,255,.25)!important}.way.free .way-next a{color:var(--gold)}.free-tag{font:600 .7rem/1 var(--sans);letter-spacing:.1em;color:var(--navy);background:var(--gold);align-self:flex-start;padding:6px 10px;margin:0}
+.bk2{display:grid;gap:22px;margin-top:24px;align-items:center}
+.bk2 img{width:62%;max-width:260px;justify-self:center;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.bk2 h3{font-size:1.6rem;line-height:1.2;margin:0;font-weight:400}
+.bk-sub{margin:6px 0 0;color:var(--navy);font-size:.95rem}
+.bk2 .bk-price{margin:8px 0 0}
+.bk-blurb{margin:14px 0 0;font-size:1rem;line-height:1.65}
+.bk2 .bk-btn{margin-top:18px;padding:12px 22px;font-size:1rem}
+@media(min-width:900px){.bk2{grid-template-columns:300px 1fr;gap:44px}.bk2 img{width:100%;max-width:none}}
+.inbook{margin-top:34px;background:#F4F6F8;border-left:4px solid var(--gold);padding:20px 22px}
+.inbook h3{font-size:1.15rem;font-weight:400;margin:0}
+.inbook ol{margin:12px 0 0;padding-left:22px;font-size:.95rem;line-height:1.6}
+.inbook li{margin-bottom:6px}
+@media(min-width:900px){.inbook ol{columns:2;column-gap:36px}.inbook li{break-inside:avoid}}
+.ph2{margin:26px 0 0;font-size:.9rem;color:var(--muted)}
+.ph2 a{color:var(--gold-text)}
 </style>
 <style id="lch-style">
 :root { --header-h: 68px; }
@@ -444,35 +459,34 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
 
     <div class="more">
       <p class="kick">Need more?</p>
-      <h2 class="more-title">Two ways to go further</h2>
-      <div class="more-grid">
-        <div class="ph">
-          <h3>Stuck on the job website?</h3>
-          <p>Portal Help: tell me where you’re stuck and I’ll show you the way through. Guidance only, not a recruiter.</p>
-          <a class="gc-link" href="/consultation">See Portal Help</a>
-        </div>
-        <div class="bk" id="buy">
-          <img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="Cover of Your H-2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke">
-          <div>
-            <h3>Your H-2B Season</h3>
-            <p class="bk-price">Paperback · US$34.99 · Second edition</p>
-            <p>Got an offer? The book takes you from the contract to the flight home.</p>
-            <a class="bk-btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy on Amazon</a>
-          </div>
+      <h2 class="more-title">Take the whole season with you</h2>
+      <div class="bk2" id="buy">
+        <img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="Cover of Your H-2B Season: A Guidebook and Seasonal Planner, by Laura K. Clarke">
+        <div>
+          <h3>Your H-2B Season</h3>
+          <p class="bk-sub">A Guidebook and Seasonal Planner for Jamaican Workers</p>
+          <p class="bk-price">Paperback · US$34.99 · Second edition</p>
+          <p class="bk-blurb">The free guides get you to the job. The book takes you through the whole season, from checking the agency to the flight home, with every page you write in kept in one place.</p>
+          <a class="bk-btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy on Amazon</a>
         </div>
       </div>
+      <div class="inbook">
+        <h3>What’s in the book</h3>
+        <ol>
+          <li>Check the agency is approved, and the red flags to walk away from</li>
+          <li>The roads to a job: the Ministry, an agency, the middle road and going direct</li>
+          <li>Read a job order, code by code, and compare it with your offer</li>
+          <li>Questions to ask before you sign</li>
+          <li>Your documents, the visa steps and interview day</li>
+          <li>Your money plan: start-up costs, pay stubs and what the employer repays</li>
+          <li>Packing for the weather, and what not to carry through customs</li>
+          <li>Living there: moving in, health and your rights at work</li>
+          <li>Hours and pay logs, and the three-fourths guarantee</li>
+          <li>Coming home on time, U.S. taxes and next season</li>
+          <li>Your Season Record: all the write-in pages together at the back</li>
+        </ol>
+      </div>
       <div class="gtk">
-        <details><summary>What’s in the book</summary><ul>
-        <li>How to check the agency is approved, and the red flags to walk away from</li>
-        <li>Finding your job order and comparing it with your offer</li>
-        <li>Questions to ask before you sign</li>
-        <li>Documents and visa steps, in order</li>
-        <li>Your money plan: what you pay, what the employer repays, and when</li>
-        <li>Packing for the weather, and what not to carry through customs</li>
-        <li>Weekly hours and pay logs, and the three-fourths guarantee</li>
-        <li>Coming home on time, U.S. taxes, and next season</li>
-        <li>H-2B or farm work? Know which route you’re on</li>
-      </ul></details>
         <details><summary>Who it’s for</summary><ul>
         <li>Jamaicans going to the United States on H-2B seasonal work</li>
         <li>Families at home who want to know what their worker is signing up for</li>
@@ -482,6 +496,7 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
         <li>It doesn’t recruit or place workers. Rules and fees change, so the book shows you where to check.</li>
       </ul></details>
       </div>
+      <p class="ph2">Stuck on the job website? <a href="/consultation">See Portal Help</a></p>
       <p class="note">A general guide. Not legal or immigration advice. As an Amazon Associate I earn from qualifying purchases.</p>
     </div>
   </div>
