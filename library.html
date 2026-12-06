@@ -185,6 +185,19 @@ a{color:var(--navy)}
 .legal{margin-top:12px;font-size:13px;color:#B8C4D2;display:flex;flex-wrap:wrap;gap:6px 18px}
 
 @media (max-width:860px){.section{padding:64px 0}.featured,.final{padding:64px 0}.hero .btn{width:100%}}
+.link.li-btn{background:none;border:0;padding:0;font:inherit;cursor:pointer;color:inherit;text-decoration:underline;text-underline-offset:3px}.btn.li-btn{cursor:pointer;font:inherit}
+.li-panel{margin-top:22px;padding-top:18px;border-top:1px solid rgba(0,0,0,.12)}
+.li-head{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8a6a1f;margin:0 0 10px}
+.li-strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-bottom:18px}
+.li-strip figure{flex:0 0 62%;max-width:240px;margin:0;scroll-snap-align:start}
+.li-strip img{width:100%;height:auto;border:1px solid #ddd;box-shadow:0 4px 12px rgba(0,0,0,.12);background:#fff}
+.li-strip figcaption{font-size:13px;line-height:1.4;margin-top:6px;color:#555}
+.li-list{margin:0;padding-left:22px;font-size:15px;line-height:1.6}.li-list li{margin-bottom:5px}
+.li-strip img{cursor:zoom-in}
+.li-box{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:9999;padding:16px}.li-box img{max-width:100%;max-height:100%;background:#fff}.li-box button{position:absolute;top:12px;right:12px;background:#fff;border:0;padding:8px 14px;font:inherit;cursor:pointer}
+.li-tip{font-size:13px;color:#666;margin:-4px 0 10px}
+.li-more{border-top:1px solid rgba(0,0,0,.12);border-bottom:1px solid rgba(0,0,0,.12);padding:12px 0}.li-more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;color:var(--navy,#1d3557);font-size:15px}.li-more summary::-webkit-details-marker{display:none}.li-more summary::after{content:'+'}.li-more[open] summary::after{content:'\2212'}.li-more .li-list{margin-top:10px}
+.li-meta{font-size:13px;color:#666;margin:14px 0 0}
 </style>
 <style>
 /* Library page */
@@ -347,14 +360,34 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
     <div class="lib-books">
       <article class="lb">
         <div class="lb-img">
-          <a class="cover3d" href="/your-h2b-season"><img src="assets/your-h2b-season-cover.webp" alt="Cover of Your H-2B Season" loading="lazy" decoding="async"></a>
+          <a class="cover3d" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored"><img src="assets/your-h2b-season-cover.webp" alt="Cover of Your H-2B Season" loading="lazy" decoding="async"></a>
         </div>
         <div class="lb-copy">
           <p class="label">Working abroad</p>
           <h3>Your H&#8209;2B Season</h3>
           <p class="d">A guidebook and seasonal planner for Jamaican H&#8209;2B workers, from the first phone call to the flight home.</p>
           <p class="pr">Paperback · Second edition · US$34.99</p>
-          <div class="acts"><a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy on Amazon</a><a class="link" href="/your-h2b-season">Look inside</a></div>
+          <div class="acts"><a class="btn" href="https://link.amazon/B07BQWldE" target="_blank" rel="noopener sponsored">Buy on Amazon</a><button class="link li-btn" type="button" aria-expanded="false" aria-controls="h2b-inside">Look inside</button></div>
+          <div class="li-panel" id="h2b-inside" hidden>
+            <p class="li-head">A few pages from the book</p>
+            <p class="li-tip">Swipe to see more. Tap a page to see it bigger.</p>
+            <div class="li-strip"><figure><img src="assets/h2b-inside-p8.webp" width="935" height="1210" loading="lazy" decoding="async" alt="Page 8 of Your H-2B Season: The roadmap: your whole season on one page"><figcaption>The roadmap: your whole season on one page</figcaption></figure><figure><img src="assets/h2b-inside-p38.webp" width="935" height="1210" loading="lazy" decoding="async" alt="Page 38 of Your H-2B Season: A job order at a glance"><figcaption>A job order at a glance</figcaption></figure><figure><img src="assets/h2b-inside-p62.webp" width="935" height="1210" loading="lazy" decoding="async" alt="Page 62 of Your H-2B Season: Your interview day, step by step"><figcaption>Your interview day, step by step</figcaption></figure><figure><img src="assets/h2b-inside-p100.webp" width="935" height="1210" loading="lazy" decoding="async" alt="Page 100 of Your H-2B Season: A Season Record page to write in"><figcaption>A Season Record page to write in</figcaption></figure></div>
+            <details class="li-more"><summary>What’s in the book (11 points)</summary>
+            <ol class="li-list">
+              <li>Check the agency is approved, and the red flags to walk away from</li>
+              <li>The roads to a job: the Ministry, an agency, the middle road and going direct</li>
+              <li>Read a job order, code by code, and compare it with your offer</li>
+              <li>Questions to ask before you sign</li>
+              <li>Your documents, the visa steps and interview day</li>
+              <li>Your money plan: start-up costs, pay stubs and what the employer repays</li>
+              <li>Packing for the weather, and what not to carry through customs</li>
+              <li>Living there: moving in, health and your rights at work</li>
+              <li>Hours and pay logs, and the three-fourths guarantee</li>
+              <li>Coming home on time, U.S. taxes and next season</li>
+              <li>Your Season Record: all the write-in pages together at the back</li>
+            </ol></details>
+            <p class="li-meta">116 pages · 8.5 × 11 in paperback · By Laura K. Clarke</p>
+          </div>
         </div>
       </article>
       <article class="lb">
@@ -583,5 +616,6 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
   window.addEventListener('scroll',u,{passive:true});u();
 })();
 </script>
+<script>document.querySelectorAll('.li-btn').forEach(function(b){b.addEventListener('click',function(){var p=document.getElementById(b.getAttribute('aria-controls')),o=p.hasAttribute('hidden');if(o)p.removeAttribute('hidden');else p.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Look inside';});});document.querySelectorAll('.li-strip img').forEach(function(i){i.addEventListener('click',function(){var d=document.createElement('div');d.className='li-box';d.innerHTML='<button type="button">Close</button>';var m=new Image();m.src=i.src;m.alt=i.alt;d.appendChild(m);d.addEventListener('click',function(){d.remove();});document.body.appendChild(d);});});</script>
 </body>
 </html>
