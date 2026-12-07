@@ -30,10 +30,16 @@
 .ln-disc{margin:36px 0 0;font-size:13px;color:#AFBCCB;max-width:48rem}
 .ln-legal{margin:18px 0 0;font-size:13px;color:#AFBCCB;display:flex;flex-wrap:wrap;gap:8px 20px}
 
-/* Shorter footer on phones: Explore and About side by side */
+/* Compact footer on phones: quick links spread across in rows of three */
 @media (max-width:699px){
-  .ln-footer{padding:40px 0 32px}
-  .ln-footer .ln-fgrid{grid-template-columns:1fr 1fr;gap:28px 24px}
-  .ln-footer .ln-fgrid>div:first-child{grid-column:1/-1}
-  .ln-footer .ln-disc{margin-top:28px}
+  .ln-footer{padding:36px 0 28px}
+  .ln-footer .ln-fgrid{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 16px}
+  .ln-footer .ln-fgrid>div:first-child{grid-column:1/-1;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid rgba(226,194,126,.3)}
+  .ln-footer .ln-fgrid>div:not(:first-child),.ln-footer .ln-fgrid>div:not(:first-child) ul{display:contents}
+  .ln-footer .ln-fgrid>div:not(:first-child) h3{display:none}
+  .ln-footer .ln-fgrid>div:not(:first-child) a{display:flex;align-items:center;min-height:44px}
+  .ln-footer .ln-social{margin-top:-6px!important}
+  .ln-footer .ln-disc{margin-top:16px;line-height:1.6}
+  .ln-footer .ln-legal{margin-top:14px;gap:4px 20px}
+  .ln-footer .ln-legal span{flex-basis:100%}
 }
