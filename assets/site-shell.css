@@ -49,3 +49,13 @@
 
 /* keep footer headings readable on pages that colour every h3 navy */
 .ln-footer h3{color:#E2C27E!important;font-family:Inter,system-ui,sans-serif!important}
+
+/* ===== ONE PAGE WIDTH FOR THE WHOLE SITE (Dec 2026) =====
+   Every page lines up with the menu. Change the width or side margin here only.
+   New pages: put each section's content inside <div class="page-in">. */
+:root{--page-w:64rem;--page-pad:24px}
+.page-in,
+main.wrap,main.page,main>.wrap,main>section>.wrap,main>nav>.wrap,main>div>.wrap,main>section>.wrap1,
+.lcs-hero>.lcs-in,body>section>.wrap,.jump-intro>.wrap,.jump>.wrap,.library>.wrap,main>.band>.band-in,main .pp-wrap,main>.pp-close>.pp-close-text,main>.ov-section>.ov-wrap{
+  box-sizing:border-box!important;width:100%!important;max-width:var(--page-w)!important;
+  margin-left:auto!important;margin-right:auto!important;padding-left:var(--page-pad)!important;padding-right:var(--page-pad)!important}
