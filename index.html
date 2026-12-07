@@ -253,6 +253,18 @@ strong{font-weight:500}
 
 @media (max-width:860px){.section{padding:72px 0}.final{padding:80px 0}}
 </style>
+<style>
+/* Homepage tones (match the Library): blue, green, white cards */
+main h2,main h3{font-weight:400!important}
+#start{background:#DCE5EF;padding:72px 0!important}#start .eyebrow,.tone-g .eyebrow{background:#fff}
+#start .card{border:1px solid #C5D2E0}
+.how-short{border:0;text-align:center}
+.tone-g{background:#D9E4DC!important;padding:72px 0!important}
+.tone-g .who{background:#fff;border:1px solid #C3D2C8;max-width:61rem!important;width:calc(100% - 48px)!important;padding:40px 44px!important}
+.rv{background:#F4F7FA;border:1px solid #D5DEE8!important;border-left:3px solid #B98A2E!important;padding:26px 28px!important}
+.tone-b{background:#DCE5EF!important;padding:72px 0!important}
+@media(max-width:860px){#start,.tone-g,.tone-b{padding:48px 0!important}.tone-g .who{padding:28px 24px!important}}
+</style>
 <link rel="stylesheet" href="/assets/site-shell.css?v=20261207e">
 </head>
 <body id="top">
@@ -326,7 +338,7 @@ strong{font-weight:500}
 
 
 <!-- 2. How I can help: Library, Documents, Portal Help -->
-<section class="section band" id="start" style="padding-top:120px" aria-labelledby="more-title">
+<section class="section band" id="start" aria-labelledby="more-title">
   <div class="wrap">
     <h2 class="eyebrow" id="more-title" style="font-family:var(--sans)">Other ways I can help</h2>
     <div class="cards" style="margin-top:36px">
@@ -372,7 +384,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 6. Who's helping you -->
-<section class="section band" aria-labelledby="who-title">
+<section class="section band tone-g" aria-labelledby="who-title">
   <div class="wrap who">
     <img src="assets/profile.webp" width="510" height="507" alt="Laura Clarke" loading="lazy" decoding="async">
     <div>
@@ -399,7 +411,7 @@ strong{font-weight:500}
 </section>
 
 <!-- 8. Final call -->
-<section class="final band" aria-labelledby="final-title">
+<section class="final band tone-b" aria-labelledby="final-title">
   <div class="wrap">
     <h2 id="final-title">Are you unsure where you fit?</h2>
     <p>Tell me about your situation, and I will tell you honestly whether I can help. Your first message is free.</p>
