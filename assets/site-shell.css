@@ -1,3 +1,6 @@
+@font-face{font-family:"Source Serif 4";src:url(/assets/fonts/source-serif-4-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(/assets/fonts/source-serif-4-latin-wght-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url(/assets/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
 @import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@300;400;500&display=swap');
 /* Shared site header and footer (same on every page) */
 .ln-header,.ln-header *,.ln-footer,.ln-footer *{box-sizing:border-box}
@@ -65,3 +68,12 @@ main.wrap,main.page,main>.wrap,main>section>.wrap,main>nav>.wrap,main>div>.wrap,
 .ln-top.show{opacity:1;visibility:visible}
 .ln-top:hover{color:#E2C27E}
 @media print{.ln-top{display:none}}
+
+/* ===== ONE FONT STYLE FOR THE WHOLE SITE (Dec 2026) =====
+   Light headings and light text. Change it here only, never page by page. */
+:root{--head:"Source Serif 4",Georgia,"Times New Roman",serif;--text:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body{font-family:var(--text)!important}
+body :is(h1,h2,h3):not(.ln-footer *):not(.eyebrow){font-family:var(--head)!important;font-weight:400!important;letter-spacing:0!important}
+body h1:not(.ln-footer *){font-size:clamp(26px,2.6vw,34px)!important;line-height:1.25!important}
+:is(main,article,section) :is(p,li):not([class]){font-weight:300}
+.section-head h2{font-size:clamp(22px,2.2vw,28px)!important}
