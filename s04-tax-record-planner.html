@@ -333,13 +333,20 @@ h1,h2,h3{font-family:"Lora",Georgia,serif!important;font-weight:500!important;co
 .li .buy h2{font-size:26px;margin-top:28px}.li .buy p{margin-top:10px}.li .b{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:22px;background:#B98A2E;color:#0F2537;font-weight:500;font-size:16px;text-decoration:none}
 .li .sm{font-size:13px}.li .fr{display:inline-block;margin-top:18px;color:#0F2537;text-underline-offset:4px}
 .li a.b:hover{background:#A87B24}.li a.b[style]:hover{background:#F6F5F0!important}
-@media(min-width:800px){.li .in{max-width:1024px}
-.li .hd{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1024px;margin:0 auto;padding:48px 24px}
-.li .hd .in{order:-1;padding:0;margin:0}.li .hd .ph{height:min(380px,56vh)}
-.li h1{font-size:36px;margin-top:0}.li .st{margin-top:0}.li .st p{max-width:680px}
-.li .m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);grid-template-rows:auto 1fr;column-gap:56px;row-gap:14px;margin-top:48px;padding-bottom:48px}
-.li .m h2{font-size:26px;grid-column:1}.li .m p{grid-column:1}.li .m img{grid-column:2;grid-row:1/3;margin:0;width:auto;max-width:100%;max-height:min(540px,78vh);justify-self:end}
-.li .won{max-width:680px}.li .buy .b{max-width:380px;margin-left:auto;margin-right:auto}}
+@media(min-width:800px){
+.li.li{background:#F3F1EA;padding:40px 24px 64px;font-size:16px}
+.li>.hd,.li>.st,.li>.in,.li>.buy{max-width:976px;margin:0 auto 24px;box-sizing:border-box}
+.li>.hd{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#fff;border:1px solid #DDD8CC;padding:0}
+.li .hd .in{order:-1;padding:32px 44px;margin:0}.li .hd .ph{height:min(380px,56vh)}.li h1{font-size:34px;margin-top:0}
+.li>.st{background:#fff;border:1px solid #DDD8CC;padding:36px 44px}.li .st .in{max-width:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.li .st p+p{margin-top:0}
+.li>.in{max-width:976px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.li .k{grid-column:1/-1;margin:20px 0 0;text-align:center}
+.li .m{margin:0;padding:32px 32px 30px;background:#fff;border:1px solid #DDD8CC;display:flex;flex-direction:column}
+.li .m h2{font-size:23px;min-height:60px;display:flex;align-items:center}
+.li .m img{width:100%;height:370px;object-fit:contain;margin:18px 0;border:0;border-top:1px solid #E8E4DA;border-bottom:1px solid #E8E4DA;padding:14px 0;box-sizing:border-box}
+.li .won{grid-column:1/-1;margin:8px auto;max-width:760px;text-align:center}
+.li>.buy{padding:44px;text-align:left;border:1px solid #CDD5E3}.li .buy .in{max-width:760px;padding:0;display:grid;grid-template-columns:220px 1fr;column-gap:56px;align-content:center;justify-items:start}
+.li .buy img{grid-row:1/span 8;width:220px;margin:0;align-self:center}.li .buy .in>:not(img){grid-column:2}.li .buy h2{margin-top:0}.li .buy .b{width:320px;margin:18px 0 0}}
 </style>
 <div class="hd"><img class="ph" src="/assets/s04-receipt-bag-desk-1200.webp" alt="A bag of receipts spilling out beside a laptop" style="object-position:50% 78%">
 <div class="in"><h1>“I put one figure in the wrong box, and I paid tax I didn’t owe.”</h1><p class="sub">That was me. This planner shows you which box each figure goes in.</p><p class="more">Let me show you inside ↓</p></div></div>
