@@ -46,3 +46,6 @@
   .ln-footer .ln-legal{margin-top:14px;gap:4px 20px}
   .ln-footer .ln-legal span{flex-basis:100%}
 }
+
+/* keep footer headings readable on pages that colour every h3 navy */
+.ln-footer h3{color:#E2C27E!important;font-family:Inter,system-ui,sans-serif!important}
