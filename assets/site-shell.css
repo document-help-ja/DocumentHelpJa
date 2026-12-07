@@ -29,3 +29,11 @@
 .ln-footer a:hover{color:#E2C27E!important}
 .ln-disc{margin:36px 0 0;font-size:13px;color:#AFBCCB;max-width:48rem}
 .ln-legal{margin:18px 0 0;font-size:13px;color:#AFBCCB;display:flex;flex-wrap:wrap;gap:8px 20px}
+
+/* Shorter footer on phones: Explore and About side by side */
+@media (max-width:699px){
+  .ln-footer{padding:40px 0 32px}
+  .ln-footer .ln-fgrid{grid-template-columns:1fr 1fr;gap:28px 24px}
+  .ln-footer .ln-fgrid>div:first-child{grid-column:1/-1}
+  .ln-footer .ln-disc{margin-top:28px}
+}
