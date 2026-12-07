@@ -202,6 +202,17 @@ a{color:var(--navy)}
 .other h2{font-size:clamp(22px,2.4vw,26px)}
 .other p{color:var(--muted);font-size:15.5px}
 </style>
+<style>
+/* Renewals: double picture, homepage type */
+.rduo{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.rduo a{position:relative;display:block;height:min(380px,56vh);overflow:hidden}
+.rduo img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}
+.rduo span{position:absolute;left:0;right:0;bottom:0;background:rgba(15,37,55,.85);color:#fff;font-size:15px;line-height:1.4;padding:10px 14px}
+main{font-weight:300}main h1,main h2,main h3{font-weight:400!important}main .label{font-weight:400}main .link{font-weight:400}
+main .wrap{max-width:64rem;padding:0 24px}
+@media(min-width:861px){.hero.r-hero{padding:48px 0}}
+@media(max-width:860px){.rduo a{height:230px}.rduo span{font-size:14px;padding:8px 10px}.hero.r-hero{padding-bottom:40px}.hero-text{margin-top:14px}}
+</style>
 <link rel="stylesheet" href="/assets/site-shell.css?v=20261207c">
 </head>
 <body id="top">
@@ -264,19 +275,20 @@ a{color:var(--navy)}
       <h1 id="hero-title">A document expired, or needs renewing?</h1>
       <p class="hero-text">You apply online, with no office visit to me. I help you get it right the first time.</p>
     </div>
-    <div class="hero-img">
-      <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" fetchpriority="high" style="object-position:62% 45%">
+    <div class="hero-img rduo">
+      <a href="#personal"><img src="assets/home-card-documents-airport-768.webp" width="768" height="480" alt="A smiling woman at the airport with her passport" fetchpriority="high" style="object-position:62% 40%"><span>Personal documents</span></a>
+      <a href="#driving"><img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" style="object-position:84% 45%"><span>Driving</span></a>
     </div>
   </div>
 </section>
 
 <section class="section cream" aria-label="Renewal services">
   <div class="wrap">
-    <div class="rgrp">
+    <div class="rgrp" id="personal">
       <h2>Personal documents</h2>
       <div class="rcards three"><article class="rc"><h3>Passport renewal</h3><p>For adults who can renew online. Not sure if you qualify? Ask me first.</p><a class="link" href="/jamaican-passport-services.html">Select this service</a></article><article class="rc"><h3>Police record</h3><p>For a job, a work permit, travel or any other purpose. For applicants in Jamaica. I process it online, pay the fee and book your appointment. You go in for your fingerprints.</p><a class="link" href="/jamaica-police-record">Select this service</a></article><article class="rc"><h3>US visitor visa form (B1/B2)</h3><p>For visits only. I fill in your DS-160 with you by video call, and you check every answer.</p><a class="link" href="/us-visitor-visa-services.html">Select this service</a></article></div>
     </div>
-    <div class="rgrp">
+    <div class="rgrp" id="driving">
       <h2>Driving</h2>
       <div class="rcards three"><article class="rc"><h3>Driver’s licence renewal</h3><p>Renew online, with your licence class and fees checked first.</p><a class="link" href="/drivers-licence-renewal.html">Select this service</a></article><article class="rc"><h3>Motor vehicle licence renewal</h3><p>Renew your vehicle registration online.</p><a class="link" href="/motor-vehicle-licence-renewal.html">Select this service</a></article><article class="rc"><h3>Traffic ticket payment</h3><p>Got a ticket and need it paid? I can pay it online for you, even at the last minute when the tax office is closed.</p><a class="link" href="/motor-vehicle-licence-renewal.html#ticket-lookup">Select this service</a></article></div>
     </div>
