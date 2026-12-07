@@ -59,3 +59,9 @@ main.wrap,main.page,main>.wrap,main>section>.wrap,main>nav>.wrap,main>div>.wrap,
 .lcs-hero>.lcs-in,body>section>.wrap,.jump-intro>.wrap,.jump>.wrap,.library>.wrap,main>.band>.band-in,main .pp-wrap,main>.pp-close>.pp-close-text,main>.ov-section>.ov-wrap{
   box-sizing:border-box!important;width:100%!important;max-width:var(--page-w)!important;
   margin-left:auto!important;margin-right:auto!important;padding-left:var(--page-pad)!important;padding-right:var(--page-pad)!important}
+
+/* Back-to-top button (assets/site-shell.js) */
+.ln-top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:48px;height:48px;display:flex;align-items:center;justify-content:center;padding:0;background:#0F2537;color:#fff;border:1.5px solid #B98A2E;border-radius:0;font:400 20px/1 Inter,system-ui,sans-serif;cursor:pointer;opacity:0;visibility:hidden;transition:opacity .2s}
+.ln-top.show{opacity:1;visibility:visible}
+.ln-top:hover{color:#E2C27E}
+@media print{.ln-top{display:none}}

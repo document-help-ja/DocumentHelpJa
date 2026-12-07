@@ -926,7 +926,7 @@ body .dd-col h3 a:hover{text-decoration:underline}
 @media(min-width:861px){.pp-sec{padding-top:104px}.pp-close{margin-top:104px}.pp-lead{font-size:17px}}
 .pp-wa{margin:14px 0 0;font-size:14px;color:#6B757D}.pp-wa a{color:#0B5D56;font-weight:600}.pp-close .pp-wa{color:#D7E6E2}.pp-close .pp-wa a{color:#fff}
 </style>
-<link rel="stylesheet" href="/assets/site-shell.css?v=20261207d">
+<link rel="stylesheet" href="/assets/site-shell.css?v=20261207e">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -1273,5 +1273,6 @@ body .dd-col h3 a:hover{text-decoration:underline}
 <script>(function(){document.addEventListener('click',function(e){var c=e.target.closest('a.card');if(!c||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey)return;var t=c.querySelector('.card-cta');if(t&&t.firstChild&&t.firstChild.nodeType===3){c.setAttribute('data-cta',t.firstChild.nodeValue);t.firstChild.nodeValue='Opening\u2026 ';}c.classList.add('is-opening');});window.addEventListener('pageshow',function(){document.querySelectorAll('a.card.is-opening').forEach(function(c){c.classList.remove('is-opening');var t=c.querySelector('.card-cta');if(t&&c.hasAttribute('data-cta'))t.firstChild.nodeValue=c.getAttribute('data-cta');});});})();</script>
 <script type="speculationrules">{"prerender":[{"where":{"selector_matches":"a.card"},"eagerness":"moderate"}]}</script>
 <script>(function(){document.querySelectorAll('.sc-group').forEach(function(g){var row=g.querySelector('.sc-row, .st-rev-row'),dots=g.querySelectorAll('.sc-dots span');if(!row||!dots.length)return;function upd(){var cards=row.children,best=0,min=1e9;for(var i=0;i<cards.length;i++){var d=Math.abs(cards[i].offsetLeft-row.offsetLeft-row.scrollLeft-20);if(d<min){min=d;best=i}}dots.forEach(function(s,i){s.classList.toggle('on',i===best)})}row.addEventListener('scroll',function(){window.requestAnimationFrame(upd)},{passive:true});upd()})})();</script>
+<script src="/assets/site-shell.js?v=1" defer></script>
 </body>
 </html>
