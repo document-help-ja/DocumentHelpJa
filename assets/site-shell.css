@@ -34,11 +34,14 @@
 @media (max-width:699px){
   .ln-footer{padding:36px 0 28px}
   .ln-footer .ln-fgrid{grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 16px}
-  .ln-footer .ln-fgrid>div:first-child{grid-column:1/-1;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid rgba(226,194,126,.3)}
-  .ln-footer .ln-fgrid>div:not(:first-child),.ln-footer .ln-fgrid>div:not(:first-child) ul{display:contents}
+  .ln-footer .ln-fgrid>div,.ln-footer .ln-fgrid>div:not(:first-child) ul{display:contents}
+  .ln-footer .ln-fgrid>div:first-child>*{grid-column:1/-1}
+  .ln-footer .ln-fgrid>div:first-child>ul:not(.ln-social){padding-bottom:18px;margin-bottom:12px;border-bottom:1px solid rgba(226,194,126,.3)}
   .ln-footer .ln-fgrid>div:not(:first-child) h3{display:none}
+  .ln-footer .ln-fgrid>div:not(:first-child) li{order:1}
   .ln-footer .ln-fgrid>div:not(:first-child) a{display:flex;align-items:center;min-height:44px}
-  .ln-footer .ln-social{margin-top:-6px!important}
+  .ln-footer .ln-fgrid>div:first-child>h3{order:2;margin:12px 0 0!important;padding-top:20px;border-top:1px solid rgba(226,194,126,.3)}
+  .ln-footer .ln-social{order:3}
   .ln-footer .ln-disc{margin-top:16px;line-height:1.6}
   .ln-footer .ln-legal{margin-top:14px;gap:4px 20px}
   .ln-footer .ln-legal span{flex-basis:100%}
