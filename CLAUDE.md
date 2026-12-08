@@ -24,3 +24,13 @@ Model page: `library.html`. She said it no longer "looks like a PDF". Match it.
 - Books in the Library: cover, title, price, "Look inside". Description only on the book's own page, story first and Amazon button last.
 - Headings tell people what to do ("Explore the books", "Get the free guides", "Read the blogs"), not a question. Mark blogs "Read" and videos "YouTube".
 - Keep words few. Show Laura a picture first and publish only on her clear yes.
+
+## Blog pattern (approved 8 Dec 2026). Model page: `jamaica-rgd-certificates-guide.html`
+Blogs inform; they don't teach people to do the process themselves. Order:
+1. Hero: "Read · Topic" label, title, one-line intro, photo.
+2. A common story: a relatable problem (marked as a made-up example), then a "What fixes it" box with the solution in general terms and the agency to go to.
+3. At a glance: the stages of the process, one line each.
+4. Who does what: the agencies and offices involved.
+5. What most people don't know: the nuances that cause delays.
+6. "Read it and still stuck?" with an "Ask a free question" button to /contact.html, then Keep reading.
+No step-by-step instructions, checklists, fee tables or service prices. Point to the agency's own site for fees. Keep the page's address.
