@@ -34,3 +34,10 @@ Blogs inform; they don't teach people to do the process themselves. Order:
 5. What most people don't know: the nuances that cause delays.
 6. "Read it and still stuck?" with an "Ask a free question" button to /contact.html, then Keep reading.
 No step-by-step instructions, checklists, fee tables or service prices. Point to the agency's own site for fees. Keep the page's address.
+
+Band colour by category (set on `<main class="B" style="--band:...;--bline:...">`; green is the default):
+1. Documents: `#D9E4DC` / `#C3D2C8` (default)
+2. Citizenship and travel: `#DCE5EF` / `#C5D2E0`
+3. Driving: `#EFE4CF` / `#DDCDAE`
+4. Working for yourself: `#ECE7DE` / `#D9D1C3`
+5. Working abroad: `#D3E6E8` / `#B9D3D6`

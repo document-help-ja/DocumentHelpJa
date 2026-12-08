@@ -47,16 +47,16 @@ body{margin:0;background:#fff;color:#0F2537;font:300 16px/1.65 Inter,system-ui,s
 .B .by{font-size:13px;color:#59636B;margin:0}
 .B .hero{gap:20px}.B .hero img{width:100%;height:140px!important;object-fit:cover;object-position:center 40%;display:block;order:-1}
 @media(min-width:800px){.B .hero{grid-template-columns:1fr 300px;gap:40px}.B .hero h1{font-size:32px}.B .hero img{height:225px!important;order:0}}
-.B section.band{background:#D9E4DC;padding:48px 0}.B section.white{padding:48px 0}
+.B section.band{background:var(--band,#D9E4DC);padding:48px 0}.B section.white{padding:48px 0}
 .B h2{font-size:26px;line-height:1.25;margin-bottom:8px}.B .sub{margin:0 0 24px;color:#3D4A55}
 .B .grid{display:grid;gap:24px}
 @media(min-width:800px){.B .g4{grid-template-columns:repeat(4,1fr)}.B .g3{grid-template-columns:repeat(3,1fr)}}
-.B .card{background:#fff;border:1px solid #C3D2C8;padding:22px}.B .white .card{border-color:#DDCDAE}
+.B .card{background:#fff;border:1px solid var(--bline,#C3D2C8);padding:22px}.B .white .card{border-color:#DDCDAE}
 .B .card h3{font-size:17px;line-height:1.35;margin-bottom:6px}.B .card p{margin:0;font-size:15px}
 .B .num{font-family:"Source Serif 4",serif;color:#6E5017;font-size:22px;margin-bottom:6px}
 .B .who small{display:block;font-size:13px;color:#8A6520;margin-bottom:4px}
 .B .narrow{max-width:760px}.B .story p{margin:0 0 14px}.B .story h2{margin-bottom:16px}
-.B .fix{background:#fff;border:1px solid #C3D2C8;border-left:3px solid #5E7D68;padding:20px 22px;margin-top:8px}
+.B .fix{background:#fff;border:1px solid var(--bline,#C3D2C8);border-left:3px solid #5E7D68;padding:20px 22px;margin-top:8px}
 .B .fix ul{margin:0 0 14px;padding-left:20px}.B .fix li{margin-bottom:4px}.B .fix strong{font-weight:500}.B .fix a,.B .note a{color:#8A6520}
 .B .note{border-left:3px solid #B98A2E;background:#F3F1EA;padding:16px 20px;margin:24px 0 0;font-size:15px}
 .B .ask{text-align:center;padding:52px 0;background:#F3F1EA}.B .ask .sub{margin:8px 0 0}
@@ -91,7 +91,7 @@ body{margin:0;background:#fff;color:#0F2537;font:300 16px/1.65 Inter,system-ui,s
     <a href="/about">About</a>
   </nav>
 </header>
-<main id="main" class="B">
+<main id="main" class="B" style="--band:#DCE5EF;--bline:#C5D2E0">
 <div class="page-in crumb"><a href="/">Home</a> › <a href="/library">Library</a> › <a href="/library#documents">Blogs</a></div>
 <div class="page-in hero"><div>
  <p class="k">Read · Citizenship</p>
