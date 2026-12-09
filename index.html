@@ -145,6 +145,10 @@ strong{font-weight:500}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* 1 Featured banner (changes with the season) */
+.umbrella{background:#fff;padding:22px 0;border-bottom:1px solid #E6DAC2}
+.umbrella h1{font-weight:400;font-size:clamp(20px,2.2vw,26px);line-height:1.35;color:var(--ink)}
+@media (max-width:860px){.umbrella{padding:16px 0}}
+.feature h2{color:#fff;font-weight:400!important;font-size:clamp(26px,3vw,34px);line-height:1.3;margin-top:12px}
 .feature{background:#242424}
 .feature-grid{display:grid}
 .feature-img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:60% 35%}
@@ -326,16 +330,20 @@ main h2,main h3{font-weight:400!important}
 
 <main id="main">
 
-<!-- 1. Featured: changes monthly. December: passport renewal -->
+<!-- 0. Umbrella line: stays the same all year -->
+<section class="umbrella" aria-label="What I do">
+  <div class="wrap"><h1>Document help for Jamaicans on the move, at home and abroad.</h1></div>
+</section>
+
+<!-- 1. Featured: changes monthly (only swap the label, title, photo and link). December: passport renewal -->
 <section class="feature" aria-labelledby="hero-title">
   <div class="feature-grid">
     <div class="feature-img">
       <img src="assets/home-card-documents-airport-768.webp" width="768" height="429" alt="A smiling traveller at the airport holding her Jamaican passport" fetchpriority="high" style="object-position:50% 40%">
     </div>
     <div class="feature-band">
-      <p class="feature-label">Travel · Passport renewal</p>
-      <h1 id="hero-title">Renew your Jamaican passport online</h1>
-      <p class="feature-desc">I make your online renewal for you, and the passport is delivered to your door.</p>
+      <p class="feature-label">Featured</p>
+      <h2 id="hero-title">Passport renewal, done online and delivered to your door.</h2>
       <a class="btn feature-btn" href="/jamaican-passport-services">Check if you qualify</a>
     </div>
   </div>
