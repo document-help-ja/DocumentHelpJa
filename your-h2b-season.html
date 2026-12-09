@@ -119,13 +119,16 @@ h1,h2{font-family:var(--serif);font-weight:600;color:var(--navy);text-wrap:balan
 .gtk summary::after{content:"+"}.gtk details[open] summary::after{content:"\2212"}
 .gtk ul{margin:12px 0 4px;padding-left:20px;font-size:.92rem;line-height:1.6}
 /* Watch: TikTok video (added 9 Dec 2026) */
-.watch{margin-top:72px;padding-top:44px;border-top:1px solid var(--line);display:grid;gap:24px}
+.watch{margin-top:72px;background:#F7F5F0;border:1px solid var(--line);border-top:3px solid #B8892E;padding:24px 20px;display:grid;gap:24px}
 .watch-vid{order:-1;display:flex;justify-content:center}
-.watch-vid iframe{display:block;width:325px;max-width:100%;height:578px;border:1px solid var(--line);background:#0B1F37}
+.watch-vid iframe{display:block;width:min(100%,280px);aspect-ratio:9/16;height:auto;border:0;background:#0B1F37}
 .watch-txt p{margin:10px 0 0}
-.watch-link{display:inline-block;margin-top:14px;color:#9A7225;text-decoration:none}
+.watch-parts{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:.93rem}
+.watch-parts li{background:#fff;border:1px solid var(--line);border-left:3px solid #B8892E;padding:9px 14px}
+.watch-parts span{color:#9A7225;margin-right:6px}
+.watch-link{display:inline-block;margin-top:16px;color:#9A7225;text-decoration:none}
 .watch-link::after{content:" \2192"}
-@media(min-width:900px){.watch{grid-template-columns:1fr auto;gap:48px;align-items:center}.watch-vid{order:0}}
+@media(min-width:900px){.watch{grid-template-columns:1fr auto;gap:40px;align-items:center;padding:32px 36px;max-width:820px;margin-inline:auto}.watch-vid{order:0}.watch-vid iframe{width:auto;height:min(480px,68vh)}}
 .h2b .note{margin-top:20px;font-size:.85rem;color:var(--muted)}
 .freeg{padding-block:28px 56px;border-bottom:1px solid var(--line)}
 .freeg h1{font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.2;margin:8px 0 0}
@@ -460,6 +463,12 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
         <p class="kick">Watch · TikTok</p>
         <h2 class="more-title" id="watch-title">Ask yourself these 12 questions first</h2>
         <p>Before you pay anyone or sign anything, go through these questions. Every &ldquo;not sure&rdquo; is something to find out now.</p>
+        <ol class="watch-parts">
+          <li><span>Part 1</span> Is the job real?</li>
+          <li><span>Part 2</span> Can you afford to go?</li>
+          <li><span>Part 3</span> Do you know what you&rsquo;re signing?</li>
+          <li><span>Part 4</span> Can you get home?</li>
+        </ol>
         <a class="watch-link" href="https://www.tiktok.com/@laura.clarke.admin/video/7711198104086678792" target="_blank" rel="noopener">Watch on TikTok</a>
       </div>
       <div class="watch-vid">
