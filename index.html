@@ -145,8 +145,8 @@ strong{font-weight:500}
 
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* 1 Featured banner (changes with the season) */
-.umbrella{background:#fff;padding:22px 0;border-bottom:1px solid #E6DAC2}
-.umbrella h1{font-weight:400;font-size:clamp(20px,2.2vw,26px);line-height:1.35;color:var(--ink)}
+.umbrella{background:#fff;padding:18px 0;border-bottom:1px solid #E6DAC2;text-align:center}
+html body .umbrella h1.sig{font-family:var(--body,Inter),sans-serif!important;font-size:13px!important;font-weight:400!important;letter-spacing:.12em!important;text-transform:uppercase;color:#8A6520;line-height:1.5!important;text-wrap:balance}
 @media (max-width:860px){.umbrella{padding:16px 0}}
 .feature h2{color:#fff;font-weight:400!important;font-size:clamp(26px,3vw,34px);line-height:1.3;margin-top:12px}
 .feature{background:#242424}
@@ -288,10 +288,9 @@ main h2,main h3{font-weight:400!important}
       <a class="ln-l" href="/consultation">Portal help</a>
       <a class="ln-l" href="/library">Library</a>
       <a class="ln-l" href="/about">About</a>
-      <a class="ln-btn" href="/consultation">Get help</a>
+      <a class="ln-l" href="/contact.html">Contact</a>
     </nav>
     <div class="ln-right">
-      <a class="ln-btn" href="/consultation">Get help</a>
       <button class="ln-menu" type="button" aria-expanded="false" aria-controls="ln-mnav">Menu</button>
     </div>
   </div>
@@ -301,6 +300,7 @@ main h2,main h3{font-weight:400!important}
     <a href="/consultation">Portal help</a>
     <a href="/library">Library</a>
     <a href="/about">About</a>
+    <a href="/contact.html">Contact</a>
   </nav>
 </header>
 <!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="site-header">
@@ -325,6 +325,7 @@ main h2,main h3{font-weight:400!important}
     <a href="/renewals">Renewals</a>
     <a href="/consultation">Portal help</a>
     <a href="/about">About</a>
+    <a href="/contact.html">Contact</a>
   </nav>
 </header>
 
@@ -332,7 +333,7 @@ main h2,main h3{font-weight:400!important}
 
 <!-- 0. Umbrella line: stays the same all year -->
 <section class="umbrella" aria-label="What I do">
-  <div class="wrap"><h1>Document help for Jamaicans on the move, at home and abroad.</h1></div>
+  <div class="wrap"><h1 class="sig">Document help for Jamaicans on the move</h1></div>
 </section>
 
 <!-- 1. Featured: changes monthly (only swap the label, title, photo and link). December: passport renewal -->
