@@ -71,6 +71,7 @@
 /* hero: words left, cover right (cover first on phones) */
 .T .hero{display:grid;gap:26px;align-items:center}
 .T .hero-pic{order:-1;background:#DCE5EF;border:1px solid #C5D2E0;padding:28px 0;text-align:center}
+.T .hero-pic.photo{padding:0;border:0;background:none}.T .photo img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%}
 .T .cv{display:inline-block;width:150px;aspect-ratio:510/660;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(15,37,55,.25))}
 /* trips */
 .T .band{background:#DCE5EF}
@@ -93,6 +94,7 @@
 .T .book img{width:110px;aspect-ratio:935/1210;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(15,37,55,.22))}
 .T .pr{font-size:14px;color:#4E5955;margin-top:4px}
 @media(min-width:800px){
+.T .hero-pic.photo{padding:0}
 .T .pad{padding:68px 0}.T h2{font-size:30px!important}
 .T .hero{grid-template-columns:1fr 1fr;gap:56px}.T .hero-pic{order:0;padding:44px 0}.T .cv{width:200px}
 .T .trips{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}.T .trip img{height:190px}
@@ -104,12 +106,12 @@
 <section class="pad" aria-labelledby="hero-title">
   <div class="page-in hero">
     <div>
-      <p class="k">Free guide</p>
-      <h1 id="hero-title">Going Direct: your free H-2B guide</h1>
-      <p class="sub">Simple steps for finding U.S. seasonal jobs and emailing employers yourself, with no agency in between.</p>
-      <a class="go" href="/your-h2b-season#going-direct">Get the free guide</a>
+      <p class="k">Travel</p>
+      <h1 id="hero-title">Get your travel papers in order</h1>
+      <p class="sub">Free H-2B guides, your U.S. visitor visa form, passport renewal and police record, all in one place.</p>
+      <a class="go" href="#trips-title">Choose your trip</a>
     </div>
-    <div class="hero-pic"><img class="cv" src="assets/h2b-going-direct-cover.webp?v=20261206" width="510" height="660" alt="Cover of the free guide Going Direct" fetchpriority="high"></div>
+    <div class="hero-pic photo"><img src="assets/jamaica-us-visa-interview-ready.webp" width="1536" height="1024" alt="A smiling woman holding her passport and a folder of documents, ready to travel" fetchpriority="high"></div>
   </div>
 </section>
 
