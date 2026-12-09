@@ -118,6 +118,14 @@ h1,h2{font-family:var(--serif);font-weight:600;color:var(--navy);text-wrap:balan
 .gtk summary{cursor:pointer;color:var(--navy);list-style:none;display:flex;justify-content:space-between}
 .gtk summary::after{content:"+"}.gtk details[open] summary::after{content:"\2212"}
 .gtk ul{margin:12px 0 4px;padding-left:20px;font-size:.92rem;line-height:1.6}
+/* Watch: TikTok video (added 9 Dec 2026) */
+.watch{margin-top:72px;padding-top:44px;border-top:1px solid var(--line);display:grid;gap:24px}
+.watch-vid{order:-1;display:flex;justify-content:center}
+.watch-vid iframe{display:block;width:325px;max-width:100%;height:578px;border:1px solid var(--line);background:#0B1F37}
+.watch-txt p{margin:10px 0 0}
+.watch-link{display:inline-block;margin-top:14px;color:#9A7225;text-decoration:none}
+.watch-link::after{content:" \2192"}
+@media(min-width:900px){.watch{grid-template-columns:1fr auto;gap:48px;align-items:center}.watch-vid{order:0}}
 .h2b .note{margin-top:20px;font-size:.85rem;color:var(--muted)}
 .freeg{padding-block:28px 56px;border-bottom:1px solid var(--line)}
 .freeg h1{font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.2;margin:8px 0 0}
@@ -445,6 +453,19 @@ main p,main li,main a,main summary,main span:not(.cover3d){font-family:Inter,sys
         </article>
       </div>
     </div>
+
+    <!-- Watch: TikTok video "H-2B work: is it for you?" (added 9 Dec 2026) -->
+    <section class="watch" aria-labelledby="watch-title">
+      <div class="watch-txt">
+        <p class="kick">Watch · TikTok</p>
+        <h2 class="more-title" id="watch-title">Ask yourself these 12 questions first</h2>
+        <p>Before you pay anyone or sign anything, go through these questions. Every &ldquo;not sure&rdquo; is something to find out now.</p>
+        <a class="watch-link" href="https://www.tiktok.com/@laura.clarke.admin/video/7711198104086678792" target="_blank" rel="noopener">Watch on TikTok</a>
+      </div>
+      <div class="watch-vid">
+        <iframe src="https://www.tiktok.com/player/v1/7711198104086678792?embed_from=webapp_share&amp;music_info=1&amp;description=1&amp;autoplay=1&amp;muted=1" title="H-2B work: is it for you? 12 questions to ask yourself before you say yes" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
 
     <div class="more">
       <p class="kick">Need more?</p>
