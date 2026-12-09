@@ -101,17 +101,31 @@
 .T .reads{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
 .T .book{grid-template-columns:160px 1fr;gap:40px;max-width:44rem}.T .book img{width:160px}}
 @media(max-width:799px){.T .hero .go,.T .book .go{width:100%}.T .book{grid-template-columns:1fr;text-align:center;gap:18px}.T .book img{width:150px;margin:0 auto}}
+
+/* hero: same as the homepage feature */
+.T .tfeat{background:#242424}.T .tfeat-grid{display:grid}
+.T .tfeat-img img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 30%}
+.T .tfeat-band{padding:30px 24px 36px}
+.T .tfeat-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#E2C27E}
+.T .tfeat h1{color:#fff;font-size:clamp(30px,3.2vw,38px)!important;line-height:1.3!important;margin-top:12px}
+.T .tfeat-desc{margin-top:10px;color:#E2E2E2;line-height:1.55}
+.T .tfeat .go{min-height:42px;padding:0 18px;font-size:15px;margin-top:22px;color:#1d1d1d}
+.T .tfeat .go:hover{background:#E2C27E}
+/* cards: same as the homepage */
+.T .trip img{height:auto!important;aspect-ratio:16/10}
+.T .trip>div{padding:24px 24px 22px}.T .trip h3{font-size:20px!important}
+@media(min-width:861px){.T .tfeat-grid{grid-template-columns:1.5fr 1fr;align-items:center}.T .tfeat-band{padding:40px 48px;max-width:30rem}.T .trip img{height:auto!important}}
 </style>
 
-<section class="pad" aria-labelledby="hero-title">
-  <div class="page-in hero">
-    <div>
-      <p class="k">Travel</p>
+<section class="tfeat" aria-labelledby="hero-title">
+  <div class="tfeat-grid">
+    <div class="tfeat-img"><img src="assets/jamaica-us-visa-interview-ready.webp" width="1536" height="1024" alt="A smiling woman holding her passport and a folder of documents, ready to travel" fetchpriority="high"></div>
+    <div class="tfeat-band">
+      <p class="tfeat-label">Travel</p>
       <h1 id="hero-title">Get your travel papers in order</h1>
-      <p class="sub">Free H-2B guides, your U.S. visitor visa form, passport renewal and police record, all in one place.</p>
+      <p class="tfeat-desc">Free H-2B guides, your U.S. visitor visa form, passport renewal and police record, all in one place.</p>
       <a class="go" href="#trips-title">Choose your trip</a>
     </div>
-    <div class="hero-pic photo"><img src="assets/jamaica-us-visa-interview-ready.webp" width="1536" height="1024" alt="A smiling woman holding her passport and a folder of documents, ready to travel" fetchpriority="high"></div>
   </div>
 </section>
 
