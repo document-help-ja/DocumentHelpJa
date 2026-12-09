@@ -262,6 +262,13 @@ main h2,main h3{font-weight:400!important}
 .rv{background:#FBF7EE;border:1px solid #E6DAC2!important;border-left:3px solid #B98A2E!important;padding:26px 28px!important}
 .tone-b{background:#EFE4CF!important;padding:72px 0!important}
 @media(max-width:860px){#start,.tone-g,.tone-b{padding:48px 0!important}.tone-g .who{padding:28px 24px!important}}
+.h2b-bar{background:#fff;border-bottom:1px solid #E6DAC2;padding:16px 0}
+.h2b-in{display:flex;align-items:center;gap:18px}
+.h2b-in img{width:96px;height:60px;object-fit:cover;flex:none}
+.h2b-in p{margin:0;flex:1;font-size:15px;line-height:1.5}
+.h2b-lbl{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8A6520}
+.h2b-in a{color:#8A6520;white-space:nowrap;font-size:15px}
+@media(max-width:600px){.h2b-in{flex-wrap:wrap}.h2b-in a{margin-left:114px;margin-top:-6px}}
 </style>
 <link rel="stylesheet" href="/assets/site-shell.css?v=20261207f">
 </head>
@@ -317,38 +324,49 @@ main h2,main h3{font-weight:400!important}
 
 <main id="main">
 
-<!-- 1. Featured: changes with the season -->
+<!-- 1. Featured: changes monthly. December: passport renewal -->
 <section class="feature" aria-labelledby="hero-title">
   <div class="feature-grid">
     <div class="feature-img">
-      <img src="assets/home-hero-going-direct-1600.webp" srcset="assets/home-hero-going-direct-800.webp 800w, assets/home-hero-going-direct-1600.webp 1600w" sizes="(min-width:861px) 60vw, 100vw" width="1600" height="893" alt="A young Jamaican man at his dining table, working on his laptop with a notebook beside him" fetchpriority="high">
+      <img src="assets/home-card-documents-airport-768.webp" width="768" height="429" alt="A smiling traveller at the airport holding her Jamaican passport" fetchpriority="high" style="object-position:50% 40%">
     </div>
     <div class="feature-band">
-      <p class="feature-label">New · 2 free guides</p>
-      <h1 id="hero-title">H&#8209;2B Season</h1>
-      <p class="feature-desc">From finding a real job to applying for your visa, step by step.</p>
-      <a class="btn feature-btn" href="/your-h2b-season">Get the free guides</a>
-      <p class="feature-note">Guidance only. Not a recruiter or employment agency. Never pay anyone for a job.</p>
+      <p class="feature-label">Travel · Passport renewal</p>
+      <h1 id="hero-title">Renew your Jamaican passport online</h1>
+      <p class="feature-desc">I make your online renewal for you, and the passport is delivered to your door.</p>
+      <a class="btn feature-btn" href="/jamaican-passport-services">Check if you qualify</a>
     </div>
   </div>
 </section>
 
-
+<!-- Small H-2B banner under the featured section -->
+<section class="h2b-bar" aria-label="H-2B free guides">
+  <div class="wrap h2b-in">
+    <img src="assets/home-hero-going-direct-800.webp" alt="" width="800" height="446" loading="lazy" decoding="async">
+    <p><span class="h2b-lbl">Free guides</span> Going on H&#8209;2B seasonal work? Start with two free guides.</p>
+    <a href="/your-h2b-season">Get the free guides</a>
+  </div>
+</section>
 
 <!-- 2. How I can help: Library, Documents, Portal Help -->
 <section class="section band" id="start" aria-labelledby="more-title">
   <div class="wrap">
-    <h2 class="eyebrow" id="more-title" style="font-family:var(--sans)">Other ways I can help</h2>
+    <h2 class="eyebrow" id="more-title" style="font-family:var(--sans)">More ways I can help</h2>
     <div class="cards" style="margin-top:36px">
       <article class="card">
-        <div class="duo-img">
-          <div class="duo-half"><img src="assets/home-card-documents-airport-768.webp" width="768" height="480" alt="A smiling woman at the airport with her passport" loading="lazy" decoding="async" style="object-position:62% 40%"><span>Travel</span></div>
-          <div class="duo-half"><img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:84% 45%"><span>Motorists</span></div>
-        </div>
+        <img src="assets/passport-renewal-800.webp" width="800" height="598" alt="A Jamaican passport on a desk" loading="lazy" decoding="async" style="object-position:50% 45%">
         <div class="card-body">
-          <h3>Documents and Renewals</h3>
-          <p class="desc">Passport renewal for travel. Driver’s licence, motor vehicle licence and traffic tickets for motorists. Police record for work, travel or any other purpose. You apply online, with no office visit to me.</p>
-          <a class="link" href="/renewals">See documents</a>
+          <h3>Travel Documents</h3>
+          <p class="desc">Passport renewal and police record, for travel, work or any other purpose.</p>
+          <a class="link" href="/travel-documents">See travel documents</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:84% 45%">
+        <div class="card-body">
+          <h3>Motorists</h3>
+          <p class="desc">Driver’s licence, motor vehicle licence and traffic tickets.</p>
+          <a class="link" href="/motorist">See motorist services</a>
         </div>
       </article>
       <article class="card">
@@ -357,16 +375,6 @@ main h2,main h3{font-weight:400!important}
           <h3>Portal Help</h3>
           <p class="desc">Stuck on a government website, a form or a letter? I find the way through for your case.</p>
           <a class="link" href="/consultation">Talk it through with me</a>
-        </div>
-      </article>
-      <article class="card">
-        <a class="feat-img" href="/library" aria-hidden="true" tabindex="-1">
-          <span class="cover3d"><img src="assets/your-h2b-season-cover.webp" width="935" height="1210" alt="" loading="lazy" decoding="async"></span>
-        </a>
-        <div class="card-body">
-          <h3>The Library</h3>
-          <p class="desc">Books, guides and free checklists that take you through the process step by step. Now featured: <em>Your H&#8209;2B Season</em>, for Jamaicans going to the US on seasonal work.</p>
-          <a class="link" href="/library">Visit the Library</a>
         </div>
       </article>
     </div>
