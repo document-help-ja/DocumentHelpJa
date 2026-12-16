@@ -15,7 +15,7 @@
   <title>US Visitor Visa Help in Jamaica | Laura Clarke</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="description" content="US visitor visa help in Jamaica: we fill in your DS-160 with you, by video call. J$10,000 plus the US$185 visa fee. Renewals and new applications.">
+  <meta name="description" content="US visitor visa help in Jamaica: we fill in your DS-160 with you, by video call. J$10,000 plus the US$185 visa fee. Visa renewals.">
   <meta name="author" content="Laura Clarke">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://documenthelpja.com/us-visitor-visa-services.html">
@@ -86,8 +86,7 @@
     "@type": "OfferCatalog",
     "name": "US Visitor Visa Help",
     "itemListElement": [
-     { "@type": "Offer", "name": "Visa service", "price": "10000", "priceCurrency": "JMD", "description": "Service fee. The US visa fee is paid by the client." },
-     { "@type": "Offer", "name": "US visa be-ready guide for new applicants", "price": "3000", "priceCurrency": "JMD", "description": "Separate from the visa service." }
+     { "@type": "Offer", "name": "Visa renewal service", "price": "10000", "priceCurrency": "JMD", "description": "Service fee. The US visa fee is paid by the client." }
     ]
    }
   }
@@ -333,16 +332,16 @@
       <div class="step open bare" id="s-svc">
         <div class="step-head"><h2>1. What do you need?</h2></div>
         <div class="step-body pick-row">
-          <button type="button" class="pick" data-svc="visa"><span><b>US visa help</b><small>Renewal or new application. Find your route in a few quick questions.</small></span><span class="arrow" aria-hidden="true">→</span></button>
+          <button type="button" class="pick" data-svc="visa"><span><b>US visa renewal</b><small>See if you can renew in a few quick questions.</small></span><span class="arrow" aria-hidden="true">→</span></button>
         </div>
       </div>
       <div class="step step-done" id="d-svc" hidden>
-        <div class="step-head"><span class="chose">Service: <b>US visa help</b></span><button type="button" class="change" data-back="svc">Change</button></div>
+        <div class="step-head"><span class="chose">Service: <b>US visa renewal</b></span><button type="button" class="change" data-back="svc">Change</button></div>
       </div>
 
       <!-- STEP 2: questions, one at a time -->
       <div class="step open" id="s-q" hidden>
-        <div class="step-head"><h2>2. Find your route</h2></div>
+        <div class="step-head"><h2>2. Check if you can renew</h2></div>
         <div class="step-body">
           <p class="q-count">Question <span data-show="qnum">1</span> of <span data-show="qtotal">6</span></p>
           <p class="q-text" data-show="qtext"></p>
@@ -379,28 +378,12 @@
         </div>
       </div>
 
-      <!-- NEW APPLICATION ROUTE -->
+      <!-- NOT A RENEWAL: new applications are not offered for now (15 Dec 2026). Explain and leave it there. -->
       <div class="step open" id="s-new" hidden>
-        <div class="step-head"><h2>3. Your new application</h2></div>
+        <div class="step-head"><h2>3. This would be a new application</h2></div>
         <div class="step-body">
-          <div class="road-ready"><p class="rr-head">New application</p><p>You will be applying as a new applicant, which usually includes an interview. We prepare everything with you.</p></div>
-          <div class="fee-row"><span>"Be ready" guide<small>What's involved, the documents to gather and the questions to prepare for</small></span><strong>J$3,000</strong></div>
-          <div class="fee-row"><span>Visa service<small>When your documents are ready</small></span><strong>J$10,000</strong></div>
-          <div class="fee-row"><span>US visa fee<small>You pay this yourself</small></span><strong>US$185</strong></div>
-          <p class="gov-note">The visa fee is paid to the US government, not to us. Fees checked October 2026.</p>
-          <a href="/contact.html?help=travel" class="start-btn">Start with a free first chat</a>
-          <p class="after-btn">By starting, you agree to our <a href="/terms.html">Terms</a>. Quick question? <a href="https://wa.me/18765612614?text=Hi%20Laura%2C%20I%20have%20a%20quick%20question%20about%20a%20new%20US%20visa%20application." target="_blank" rel="noopener">Send a WhatsApp message</a> (messages only, please)</p>
-          <div class="how">
-            <h3>How it works</h3>
-            <ol>
-              <li>Free first chat: tell me about your case.</li>
-              <li>Get your "be ready" guide: what's involved, what to gather and the questions to prepare for. It's yours to keep, even if you wait to apply.</li>
-              <li>When your documents are ready, come back for the visa service.</li>
-              <li>We meet by video call. You answer, we fill in the form.</li>
-              <li>We pay the visa fee with you and help you book your interview.</li>
-            </ol>
-          </div>
-          <div class="you-need"><span class="lbl">What you need</span><p>Your current passport and a recent passport photo. The rest is in your guide.</p></div>
+          <div class="road-ready"><p class="rr-head">Not a renewal</p><p>Your answers suggest you would need to apply as a new applicant. At this time we only help with visa renewals.</p></div>
+          <p>The US Embassy in Kingston explains how to apply on its official website, <a href="https://jm.usembassy.gov/visas/" target="_blank" rel="noopener">jm.usembassy.gov</a>.</p>
         </div>
       </div>
 
@@ -495,7 +478,7 @@
   document.getElementById('year').textContent = new Date().getFullYear();
 
   /* Route questions (from the October 2026 check of the US Embassy's renewal rules).
-     newIf = the answer that sends the client to a new application. */
+     newIf = the answer that means it is not a renewal (new applications are not offered for now). */
   var QUESTIONS = [
     { text: 'Have you had a US visitor visa (B1/B2) before?', newIf: 'no' },
     { text: 'Was it a full 10-year visa?', newIf: 'no' },
@@ -505,7 +488,7 @@
     { text: 'Are you applying from Jamaica?', newIf: 'no' }
   ];
   var state = { svc: null, q: 0, route: null };
-  var routeNames = { renewal: 'Renewal', 'new': 'New application' };
+  var routeNames = { renewal: 'Renewal', 'new': 'Not a renewal' };
   function el(id) { return document.getElementById(id); }
   function show(key, text) { var s = document.querySelector('[data-show="' + key + '"]'); if (s) s.textContent = text; }
 
