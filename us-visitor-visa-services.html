@@ -361,9 +361,8 @@
       <div class="step open" id="s-renewal" hidden>
         <div class="step-head"><h2>3. Your renewal</h2></div>
         <div class="step-body">
-          <div class="road-ready" id="rr-waiver"><p class="rr-head">Renewal</p><p>Your answers suggest you may qualify to renew without an interview. The US Embassy makes the final decision.</p></div>
-          <div class="road-ready" id="rr-interview" hidden><p class="rr-head">Renewal, interview likely</p><p>You have had a US visa before, so this is a renewal. Your answers suggest you will likely need an interview at the US Embassy in Kingston. The Embassy makes the final decision.</p></div>
-          <div class="fee-row"><span>Visa service</span><strong>J$7,000</strong></div>
+          <div class="road-ready"><p class="rr-head">Renewal</p><p>Your old visa is still valid or ran out less than 12 months ago, so you are not starting over. Your answers suggest you may not need to visit the Embassy. The US Embassy makes the final decision.</p></div>
+          <div class="fee-row"><span>Visa renewal service<small>A straightforward renewal, likely without an interview</small></span><strong>J$7,000</strong></div>
           <div class="fee-row"><span>US visa fee<small>You pay this yourself</small></span><strong>US$185</strong></div>
           <p class="gov-note">The visa fee is paid to the US government, not to us. Fees checked December 2026.</p>
           <a href="/start.html?service=us-visa" class="start-btn">Start my visa service</a>
@@ -373,7 +372,7 @@
             <ol>
               <li>You send your request and we confirm your session.</li>
               <li>We meet by video call. You answer, we fill in the form.</li>
-              <li>We pay the visa fee with you, then send in your documents or book your interview, whichever the Embassy asks for.</li>
+              <li>We pay the visa fee with you and send in your documents.</li>
             </ol>
           </div>
           <div class="you-need"><span class="lbl">What you need</span><p>Your current passport, your old US visa and a recent passport photo.</p></div>
@@ -382,15 +381,16 @@
 
       <!-- FIRST-TIME / NEW APPLICATION ROUTE (15 Dec 2026): getting-ready help J$3,000, then the visa service -->
       <div class="step open" id="s-new" hidden>
-        <div class="step-head"><h2>3. Your first visa</h2></div>
+        <div class="step-head"><h2 id="new-h">3. Your first visa</h2></div>
         <div class="step-body">
-          <div class="road-ready"><p class="rr-head">New application</p><p>First time? I'll guide you through getting ready. There is a lot more to gather than most people expect, and the interview is in person.</p></div>
+          <div class="road-ready" id="rr-first"><p class="rr-head">New application</p><p>First time? I'll guide you through getting ready. There is a lot more to gather than most people expect, and the interview is in person.</p></div>
+          <div class="road-ready" id="rr-interview" hidden><p class="rr-head">Starting over, interview likely</p><p>You have had a US visa before, but your answers suggest you will likely need an interview at the US Embassy in Kingston. That means getting ready the way a first-timer does, so I'll guide you through it. The Embassy makes the final decision.</p></div>
           <div class="fee-row"><span>Getting ready, with the full guide<small>Everything the form asks, and what to have ready for the interview</small></span><strong>J$3,000</strong></div>
           <div class="fee-row"><span>Visa service<small>When you are ready</small></span><strong>J$7,000</strong></div>
           <div class="fee-row"><span>Your total with me<small>Getting ready plus the visa service</small></span><strong>J$10,000</strong></div>
           <div class="fee-row"><span>US visa fee<small>You pay this yourself</small></span><strong>US$185</strong></div>
           <p class="gov-note">The visa fee is paid to the US government, not to us. Fees checked December 2026.</p>
-          <a href="https://wa.me/18765612614?text=Hi%20Laura%2C%20this%20is%20my%20first%20US%20visitor%20visa%20and%20I%20would%20like%20your%20help%20getting%20ready%20(J%243%2C000)." class="start-btn" target="_blank" rel="noopener">Get ready with Laura</a>
+          <a id="new-btn" href="https://wa.me/18765612614?text=Hi%20Laura%2C%20this%20is%20my%20first%20US%20visitor%20visa%20and%20I%20would%20like%20your%20help%20getting%20ready%20(J%243%2C000)." class="start-btn" target="_blank" rel="noopener">Get ready with Laura</a>
           <p class="after-btn">WhatsApp, messages only please. Want to see what's involved first? <a href="/us-visa-be-ready">Read the overview</a></p>
         </div>
       </div>
@@ -496,10 +496,10 @@
   ];
   /* 15 Dec 2026: anyone who has had a US visa before is a renewal (Laura's rule).
      firstIf = never had one, goes to the first-visa route.
-     interviewIf = still a renewal, but an interview is likely. */
+     interviewIf = an interview is likely, so they get the full J$10,000 package like a first-timer (15 Dec 2026). */
   var state = { svc: null, q: 0, route: null, answers: [] };
   function needsInterview() { return state.answers.some(function (a, i) { return a === QUESTIONS[i].interviewIf; }); }
-  var routeNames = { renewal: 'Renewal', interview: 'Renewal, interview likely', 'new': 'First visa' };
+  var routeNames = { renewal: 'Renewal', interview: 'Interview likely', 'new': 'First visa' };
   function el(id) { return document.getElementById(id); }
   function show(key, text) { var s = document.querySelector('[data-show="' + key + '"]'); if (s) s.textContent = text; }
 
@@ -509,10 +509,12 @@
     el('d-svc').hidden = !state.svc;
     el('s-q').hidden = !asking;
     el('d-route').hidden = !state.route;
-    el('s-renewal').hidden = state.route !== 'renewal' && state.route !== 'interview';
-    el('rr-waiver').hidden = state.route !== 'renewal';
+    el('s-renewal').hidden = state.route !== 'renewal';
+    el('s-new').hidden = state.route !== 'new' && state.route !== 'interview';
+    el('rr-first').hidden = state.route !== 'new';
     el('rr-interview').hidden = state.route !== 'interview';
-    el('s-new').hidden = state.route !== 'new';
+    el('new-btn').href = 'https://wa.me/18765612614?text=' + encodeURIComponent(state.route === 'interview' ? 'Hi Laura, I had a US visitor visa before but will likely need an interview. I would like your help getting ready (J$10,000 package).' : 'Hi Laura, this is my first US visitor visa and I would like your help getting ready (J$10,000 package).');
+    el('new-h').textContent = state.route === 'interview' ? '3. Your visa, with an interview' : '3. Your first visa';
     if (asking) { show('qnum', state.q + 1); show('qtotal', QUESTIONS.length); show('qtext', QUESTIONS[state.q].text); }
     if (state.route) show('route', routeNames[state.route]);
     if (scroll) {
