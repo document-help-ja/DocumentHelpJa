@@ -236,35 +236,6 @@
     <a href="/contact.html">Contact</a>
   </nav>
 </header>
-<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="site-header">
-    <div class="wrap header-bar">
-      <a href="/" class="brand" aria-label="Laura Clarke Administrative Services, home">
-        <span class="brand-mark" aria-hidden="true">LC</span>
-        <span>
-          <span class="brand-name">Laura Clarke</span>
-          <span class="brand-sub">Administrative Services</span>
-        </span>
-      </a>
-
-      <nav class="main-nav" id="main-nav" aria-label="Main">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/books">Books</a></li>
-          <li><a href="/renewals">Services</a></li>
-          <li><a href="/insights.html">Guides &amp; tips</a></li>
-          <li><a href="/about.html">About Us</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
-          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"/></svg>
-          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
 
   <!-- ===================== MAIN ===================== -->
   <main id="main">
@@ -433,69 +404,20 @@
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
-<footer hidden style="display:none!important" aria-hidden="true" class="site-footer">
-    <div class="wrap">
-      <div class="footer-top">
-        <div>
-          <p class="footer-brand">Laura Clarke Administrative Services</p>
-          <p>Pre-audits and local representation for Jamaican government documents, for clients at home and abroad.</p>
-        </div>
-        <nav class="footer-nav" aria-label="Footer">
-          <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/books">Books</a></li>
-            <li><a href="/renewals">Services</a></li>
-            <li><a href="/insights.html">Guides &amp; tips</a></li>
-            <li><a href="/free-kits">Free Kits</a></li>
-            <li><a href="/faq.html">FAQ</a></li>
-            <li><a href="/about.html">About Us</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
-        </nav>
-        <a class="to-top" href="#top"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg> Back to top</a>
-      </div>
-
-      <p class="disclaimer">Laura Clarke Administrative Services is an independent, private representation and administrative agency. We are not affiliated with, endorsed by, or representing the Government of Jamaica, PICA, TAJ, RGD, JCF, ITA, MFAFT or any government ministry or agency. Government fees are paid to the relevant agency and are separate from our concierge retainer. You may always apply to any agency directly yourself.</p>
-
-      <div class="footer-bottom">
-        <p>&copy; <span id="year">2026</span> Laura Clarke Administrative Services</p>
-        <ul class="legal-links">
-          <li><a href="/privacy.html" aria-current="page">Privacy</a></li>
-          <li><a href="/terms.html">Terms</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </footer>
 
   <script>
     (function () {
       'use strict';
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      document.getElementById('year').textContent = new Date().getFullYear();
+      (document.getElementById('year') || {}).textContent = new Date().getFullYear();
 
-      var toggle = document.querySelector('.menu-toggle');
-      var nav = document.getElementById('main-nav');
-      function setMenu(open) {
-        nav.classList.toggle('is-open', open);
-        toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-      }
-      toggle.addEventListener('click', function () { setMenu(!nav.classList.contains('is-open')); });
-      nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); toggle.focus(); }
-      });
-      document.addEventListener('click', function (e) {
-        if (nav.classList.contains('is-open') && !e.target.closest('.site-header')) setMenu(false);
-      });
 
       document.querySelectorAll('a[href="#top"]').forEach(function (a) {
         a.addEventListener('click', function (e) {
           e.preventDefault();
           window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
           history.replaceState(null, '', location.pathname + location.search);
-          document.querySelector('.brand').focus({ preventScroll: true });
+          (document.querySelector('.ln-header a') || document.body).focus({ preventScroll: true });
         });
       });
     })();

@@ -79,22 +79,6 @@
     <a href="/contact.html">Contact</a>
   </nav>
 </header>
-<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
-        <nav aria-label="Main" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
-            <a href="/" class="flex items-center gap-3" aria-label="Laura Clarke Administrative Services, home">
-                <span class="w-10 h-10 bg-slate-900 text-brand-gold rounded flex items-center justify-center font-heading font-bold text-lg shadow-sm">LC</span>
-                <span>
-                    <span class="block font-heading font-bold text-slate-900 text-lg leading-tight">Laura Clarke</span>
-                    <span class="block text-xs text-slate-600 uppercase tracking-widest font-semibold">Administrative Services</span>
-                </span>
-            </a>
-            <ul class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
-                <li><a href="/renewals" class="hover:text-brand-goldDark transition py-2">Services</a></li>
-                <li><a href="/about.html" class="hover:text-brand-goldDark transition py-2">About</a></li>
-                <li><a href="/contact.html" class="hover:text-brand-goldDark transition py-2">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
     <!-- MAIN CONTENT -->
     <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
@@ -104,7 +88,7 @@
             <span class="bg-brand-gold/20 text-brand-gold font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-full inline-block mb-3">Legal Information</span>
             <h1 class="text-3xl sm:text-4xl font-heading font-bold text-white mb-3">Terms &amp; Conditions and Privacy Policy</h1>
             <div class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto font-medium space-y-1 mt-4">
-                <p><strong>Effective Date:</strong> November 17, 2026 · <strong>Last updated:</strong> December 7, 2026</p>
+                <p><strong>Effective Date:</strong> November 17, 2026 · <strong>Last updated:</strong> December 22, 2026</p>
                 <p><strong>Business Name:</strong> Laura Clarke Administrative Services</p>
                 <p><strong>Contact Person:</strong> Laura Clarke</p>
                 <p><strong>Contact Email:</strong> info@documenthelpja.com</p>
@@ -124,7 +108,7 @@
                 <div class="space-y-8">
                    <div>
     <h3 class="text-lg font-bold text-slate-900 mb-2">1. Scope of Services, Acceptance &amp; Document Dispatch</h3>
-    <p class="mb-2">Laura Clarke Administrative Services ("we," "us," or "the Service Provider") provides remote administrative support to clients ("Client" or "you"). This includes Portal and Paperwork Help (finding out what a portal, form or letter needs, and following up with the agency where needed), written step-by-step guides (ready-made or custom), driver's and motor vehicle licence renewals, traffic ticket lookups and payments, passport renewals, visa application forms and police record applications. We provide administrative support only, and we do not give legal, tax or financial advice. The scope of work for each request is confirmed in writing before work begins.</p>
+    <p class="mb-2">Laura Clarke Administrative Services ("we," "us," or "the Service Provider") provides remote administrative support to clients ("Client" or "you"). This includes passport renewals, police record applications, US visitor visa forms, driver's and motor vehicle licence renewals, and traffic ticket lookups and payments. We may also help with other paperwork, such as a form, a letter or written steps for your situation, case by case. We provide administrative support only, and we do not give legal, tax or financial advice. The scope of work for each request is confirmed in writing before work begins.</p>
     <p class="mb-2"><strong>Free First Chat:</strong> Your first chat with us is free. It is for understanding your situation only. We tell you what we can do, what we cannot do, and the fee. No work starts until you agree to the fee and pay it.</p>
     <p class="mb-2"><strong>Requests &amp; Acceptance:</strong> Sending your details, whether through our online form, WhatsApp or email, is a request for service only and does not create an agreement. We review every request and may accept or decline it. An agreement begins only when we confirm acceptance and send your invoice.</p>
     <p class="mb-2"><strong>Remote Service:</strong> Our services are delivered online, and we do not meet clients in person. Some government processes still require you to attend in person, such as a fingerprint appointment for a police record. Where this applies, we will tell you before you pay.</p>
@@ -259,19 +243,9 @@
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
-<footer hidden style="display:none!important" aria-hidden="true" class="bg-slate-900 text-slate-400 text-xs py-8 border-t border-slate-800 mt-12">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p class="font-medium">&copy; <span id="year">2026</span> Laura Clarke Administrative Services. All rights reserved.</p>
-            <ul class="flex gap-6 font-semibold">
-                <li><a href="/" class="hover:text-brand-gold transition">Home</a></li>
-                <li><a href="/renewals" class="hover:text-brand-gold transition">Services</a></li>
-                <li><a href="mailto:info@documenthelpja.com" class="hover:text-brand-gold transition">info@documenthelpja.com</a></li>
-            </ul>
-        </div>
-    </footer>
 
     <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
+        (document.getElementById('year') || {}).textContent = new Date().getFullYear();
     </script>
 <script src="/assets/site-shell.js?v=1" defer></script>
 </body>

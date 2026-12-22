@@ -606,43 +606,10 @@ main.banded { background: none !important; padding: 0 !important; margin: 0 !imp
     <a href="/contact.html">Contact</a>
   </nav>
 </header>
-<!-- old header kept hidden --> <header hidden style="display:none!important" aria-hidden="true" class="lch">
-  <div class="lch-bar">
-    <a href="/" class="lch-brand" aria-label="Laura Clarke Administrative Services, home">
-      <span class="lch-mark" aria-hidden="true">LC</span>
-      <span><span class="lch-name">Laura Clarke</span><span class="lch-sub">Administrative Services</span></span>
-    </a>
-    <nav class="lch-nav" id="lch-nav" aria-label="Main">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/books">Books</a></li>
-        <li><a href="/renewals" aria-current="page">Services</a></li>
-        <li><a href="/insights.html">Guides &amp; tips</a></li>
-        <li><a href="/about.html">About Us</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <button class="lch-toggle" type="button" aria-controls="lch-nav" aria-expanded="false" aria-label="Open menu">
-      <svg class="lch-m" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-      <svg class="lch-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
-    </button>
-  </div>
-</header>
-<script>
-(function () {
-  var t = document.querySelector('.lch-toggle'), n = document.getElementById('lch-nav');
-  if (!t || !n) return;
-  function set(o) { n.classList.toggle('is-open', o); t.setAttribute('aria-expanded', String(o)); t.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); }
-  t.addEventListener('click', function () { set(!n.classList.contains('is-open')); });
-  n.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
-  document.addEventListener('click', function (e) { if (!e.target.closest('.lch')) set(false); });
-})();
-</script>
 
 <section class="hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> › <a href="/renewals">Services</a> › Police record</nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/index.html">Home</a> › <a href="/motorist">Services</a> › Police record</nav>
     <h1>Jamaican Police Record</h1>
     <p class="lead">For a job, a work permit, travel or any other purpose. We process it online, with no office visit to us. You go in for your fingerprints.</p>
     <p class="choose"><a href="#local">For applicants in Jamaica. See the cost below&nbsp;<span aria-hidden="true">↓</span></a></p>
@@ -790,40 +757,11 @@ main.banded { background: none !important; padding: 0 !important; margin: 0 !imp
   </div>
 </footer>
 <script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
-<footer hidden style="display:none!important" aria-hidden="true" class="lcf">
-  <div class="lcf-top">
-    <div>
-      <p class="lcf-brand">Laura Clarke Administrative Services</p>
-      <p class="lcf-sub">Administrative consultant for Jamaicans at home and abroad.</p>
-    </div>
-    <nav class="lcf-nav" aria-label="Footer">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/books">Books</a></li>
-        <li><a href="/renewals">Services</a></li>
-        <li><a href="/insights.html">Guides &amp; tips</a></li>
-        <li><a href="/free-kits">Free Kits</a></li>
-        <li><a href="/about.html">About Us</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <a class="lcf-top-link" href="#top">↑ Back to top</a>
-  </div>
-  <p class="lcf-disclaimer" id="disclaimer">Laura Clarke Administrative Services is an independent, private representation and administrative agency. We are not affiliated with, endorsed by, or representing the Government of Jamaica, PICA, TAJ, RGD, JCF, ITA, MFAFT or any government ministry or agency. Government fees are paid to the relevant agency and are separate from our fee. You may always apply to any agency directly yourself.</p>
-  <div class="lcf-bottom">
-    <p>&copy; <span id="year">2026</span> Laura Clarke Administrative Services</p>
-    <ul>
-      <li><a href="/privacy.html">Privacy</a></li>
-      <li><a href="/terms.html">Terms</a></li>
-      <li><a href="/contact.html">Contact</a></li>
-    </ul>
-  </div>
-</footer>
 
 <script>
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
-  $('#year').textContent = new Date().getFullYear();
+  ($('#year') || {}).textContent = new Date().getFullYear();
 
   /* Mobile menu: handled by the standard site header */
 
