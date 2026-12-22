@@ -292,6 +292,31 @@ main h2,main h3{font-weight:400!important}
 @media(max-width:600px){.h2b-in{flex-wrap:wrap}.h2b-in a{margin-left:114px;margin-top:-6px}}
 @media (min-width:900px){.cards.cards-2{grid-template-columns:repeat(2,minmax(0,1fr))}.cards.cards-2 .card img{height:300px;object-fit:cover;width:100%}}
 </style>
+<style>
+/* Homepage, Dec 2026: one headline, three doors, reviews, about, message */
+.hp section{padding:72px 0}
+.hp .k{margin:0 0 8px;font-size:13px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#6E5017}
+.hp h2{font-size:28px;line-height:1.3;color:#0F2537}.hp h3{font-size:22px;line-height:1.3;color:#0F2537}
+.hp a.t{display:inline-flex;align-items:center;min-height:44px;color:#8A6520;font-weight:400}
+.hp .hp-hero{padding:56px 0}.hp-hero .page-in{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hp-hero img{width:100%;aspect-ratio:16/9;object-fit:cover}.hp-hero h1{color:#0F2537;text-wrap:balance}
+.hp-hero .tag{margin-top:10px;font-family:var(--head);font-size:19px;font-weight:400;line-height:1.4;color:#6E5017}.hp-hero .lead{margin-top:14px}
+.hp-hero .go{display:inline-flex;align-items:center;min-height:48px;margin-top:26px;padding:0 24px;background:#B98A2E;color:#0F2537;font-weight:500;text-decoration:none}.hp-hero .go:hover{background:#A57A26}
+.hp .hp-doors{background:#EFE4CF}.hp-doors .sub{margin-top:8px}
+.hp .row{margin-top:32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hp-door{background:#fff;border:1px solid #DDCDAE;display:flex;flex-direction:column}
+.hp-door img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.hp-door>div{padding:24px 24px 18px;display:flex;flex-direction:column;flex-grow:1}.hp-door p{margin:8px 0 12px;flex-grow:1}.hp-door a.t{text-decoration:none}.hp-door a.t:hover{text-decoration:underline}
+.hp .row.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hp-rv{margin:0;padding:26px 28px;background:#FBF7EE;border:1px solid #DDCDAE}
+.hp-rv blockquote{margin:0;font-family:var(--head);font-weight:400;font-size:17px;line-height:1.65;color:#0F2537}.hp-rv figcaption{margin-top:14px;font-size:14px}
+.hp .hp-about{background:#D9E4DC}
+.hp-card{background:#fff;border:1px solid #C3D2C8;padding:44px;display:flex;align-items:center;gap:56px}
+.hp-card img{flex:none;width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:50% 20%}.hp-card .role{margin-top:4px;font-size:15px}.hp-card .bio{margin-top:14px}
+.hp .hp-ask{padding:60px 0;text-align:center}.hp-ask .done{margin-top:16px;font-size:15px}
+@media(max-width:860px){.hp section{padding:48px 0}.hp .hp-hero{padding:24px 0}.hp-hero .page-in{grid-template-columns:minmax(0,1fr);gap:28px}.hp-hero h1{font-size:30px!important}.hp-hero .tag{font-size:16.5px}
+.hp .row,.hp .row.two{grid-template-columns:minmax(0,1fr)}.hp h2{font-size:26px}.hp-card{flex-direction:column;align-items:flex-start;gap:24px;padding:28px 24px}}
+</style>
 <link rel="stylesheet" href="/assets/site-shell.css?v=20261207f">
 </head>
 <body id="top">
@@ -344,111 +369,68 @@ main h2,main h3{font-weight:400!important}
   </nav>
 </header>
 
-<main id="main">
+<main id="main" class="hp">
 
-<!-- 0. Umbrella line: stays the same all year -->
-<section class="umbrella" aria-label="What I do">
-  <div class="wrap"><h1 class="sig">Document help for Jamaicans on the move</h1></div>
-</section>
-
-<!-- 1. Featured: changes monthly (only swap the label, title, photo and link). December: police record (H-2B season) -->
-<section class="feature" aria-labelledby="hero-title">
-  <div class="feature-grid">
-    <div class="feature-img">
-      <img src="assets/police-record-station-crop-800.webp" srcset="assets/police-record-station-crop-800.webp 800w, assets/police-record-station-crop-1152.webp 1152w" sizes="(min-width:861px) 60vw, 100vw" width="800" height="450" alt="A young Jamaican man having his fingerprint taken at a police station counter for his police record" fetchpriority="high">
-    </div>
-    <div class="feature-band">
-      <p class="feature-label">Featured</p>
-      <h2 id="hero-title">Police record for the new season</h2>
-      <a class="btn feature-btn" href="/jamaica-police-record">See how it works</a>
-    </div>
+<!-- 1. Headline -->
+<section class="hp-hero"><div class="page-in">
+  <img src="/assets/home-card-stuck-online-768.webp" width="768" height="429" alt="A Jamaican woman smiling on the phone with her paperwork in order on the table" fetchpriority="high">
+  <div>
+    <h1>Jamaican paperwork, made simple.</h1>
+    <p class="tag">One glass at a time, not the whole bucket.</p>
+    <p class="lead">Step-by-step guides and one-page checklists, so you know exactly where to start and what comes next.</p>
+    <a class="go" href="#start">Choose where to start</a>
   </div>
-</section>
+</div></section>
 
-<!-- H-2B free guides: its own section, set apart from the featured block -->
-<section class="h2b-free" aria-labelledby="h2b-free-title">
-  <div class="wrap">
-    <div class="h2b-card">
-      <img src="assets/home-hero-going-direct-800.webp" alt="A young Jamaican man at his laptop, getting ready for seasonal work" width="800" height="446" loading="lazy" decoding="async">
-      <div class="h2b-body">
-        <p class="h2b-k">Free · H&#8209;2B seasonal work</p>
-        <h2 id="h2b-free-title">Get the free H&#8209;2B guides</h2>
-        <p>Two free guides, one for each road: with help from the Ministry or an agency, or going direct.</p>
-        <a class="btn h2b-go" href="/your-h2b-season">Get the free guides</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 2. How I can help: Library, Documents -->
-<section class="section band" id="start" aria-labelledby="more-title">
-  <div class="wrap">
-    <h2 class="svc-title" id="more-title">Services</h2>
-    <p class="svc-sub">Travel documents and motorist services, handled for you.</p>
-    <div class="cards cards-2" style="margin-top:36px">
-      <article class="card">
-        <img src="assets/jamaica-us-visa-interview-ready.webp" width="1536" height="1024" alt="A smiling woman holding her passport and a folder of documents, ready to travel" loading="lazy" decoding="async" style="object-position:50% 30%">
-        <div class="card-body">
-          <h3>Travel Documents</h3>
-          <p class="desc">Passport renewal and police record, for travel, work or any other purpose.</p>
-          <a class="link" href="/travel">See travel documents</a>
-        </div>
+<!-- 2. Three doors -->
+<section class="hp-doors" id="start"><div class="page-in">
+  <h2>Start here</h2>
+  <p class="sub">Pick what you’re working on. See the whole process on one page first.</p>
+  <div class="row">
+      <article class="hp-door">
+        <img src="/assets/home-hero-going-direct-800.webp" width="800" height="447" alt="A young Jamaican man at his laptop looking for seasonal work" loading="lazy" decoding="async" style="object-position:50% 50%">
+        <div><h3>H&#8209;2B season</h3><p>Know what to ask, what to gather and which road to take before you say yes.</p><a class="t" href="/your-h2b-season">See the H&#8209;2B guides →</a></div>
       </article>
-      <article class="card">
-        <img src="assets/home-card-motorist-checkpoint-768.webp" width="768" height="480" alt="A smiling driver passing a police checkpoint on a Jamaican road" loading="lazy" decoding="async" style="object-position:84% 45%">
-        <div class="card-body">
-          <h3>Motorists</h3>
-          <p class="desc">Driver’s licence, motor vehicle licence and traffic tickets.</p>
-          <a class="link" href="/motorist">See motorist services</a>
-        </div>
+      <article class="hp-door">
+        <img src="/assets/home-card-documents-airport-768.webp" width="768" height="429" alt="A Jamaican woman at the airport with her passport in hand" loading="lazy" decoding="async" style="object-position:50% 40%">
+        <div><h3>Your papers</h3><p>Passport, birth certificate, TRN, US visa and learner’s permit.</p><a class="t" href="/library#documents">See the document guides →</a></div>
       </article>
-    </div>
+      <article class="hp-door">
+        <img src="/assets/home-card-tax-marcia-salon-768.webp" width="768" height="429" alt="A self-employed hairdresser on the phone in her salon with her records beside her" loading="lazy" decoding="async" style="object-position:50% 30%">
+        <div><h3>Tax time</h3><p>Working for yourself? Get your records and your S04 in order.</p><a class="t" href="/library#self-employed">See the tax guides →</a></div>
+      </article>
   </div>
-</section>
+</div></section>
 
-<!-- 5. How it works (short) -->
-<section class="how-short" aria-label="How it works">
-  <div class="wrap">
-    <p class="how-label">How it works</p>
-    <p>Start with a free checklist, a book or one-on-one help. Everything is done online, so there is no office to visit.</p>
+<!-- 3. Reviews -->
+<section><div class="page-in">
+  <p class="k">What clients say</p>
+  <h2>In their words</h2>
+  <div class="row two">
+    <figure class="hp-rv"><blockquote>“The service provided was excellent. I was very impressed with the efficiency and exceptional attention to every detail. The speedy delivery was a plus for me. In all, everything was professionally done. I appreciate the service very much.”</blockquote><figcaption><strong>Owen M.</strong> · Passport renewal from overseas</figcaption></figure>
+    <figure class="hp-rv"><blockquote>“Laura gets the business done. She is very knowledgeable, resourceful and efficient. I highly recommend her services.”</blockquote><figcaption><strong>Julie B.</strong> · Google review</figcaption></figure>
   </div>
-</section>
+</div></section>
 
-<!-- 6. Who's helping you -->
-<section class="section band tone-g" aria-labelledby="who-title">
-  <div class="wrap who">
-    <img src="assets/profile.webp" width="510" height="507" alt="Laura Clarke" loading="lazy" decoding="async">
-    <div>
-      <p class="eyebrow">Who’s helping you</p>
-      <h2 id="who-title">Hi, I’m Laura.</h2>
-      <p class="role">Documentation consultant</p>
-      <p class="bio">I’ve spent years checking documents and catching the small mistakes that hold people up. Now I put that habit to work for Jamaicans at home and abroad.</p>
-      <p class="reg">Registered with the Companies Office of Jamaica.</p>
-      <a class="link" href="/about">More about me</a>
-    </div>
+<!-- 4. About -->
+<section class="hp-about"><div class="page-in"><div class="hp-card">
+  <img src="/assets/profile.webp" width="510" height="507" alt="Laura Clarke" loading="lazy" decoding="async">
+  <div>
+    <p class="k">Who’s helping you</p>
+    <h2>Hi, I’m Laura.</h2>
+    <p class="role">Documentation consultant</p>
+    <p class="bio">I’ve spent years checking documents and catching the small mistakes that hold people up. Now I put that habit to work for Jamaicans at home and abroad.</p>
+    <a class="t" href="/about">More about me</a>
   </div>
-</section>
+</div></div></section>
 
-<!-- 7. Reviews -->
-<section class="section" aria-labelledby="rv-title">
-  <div class="wrap">
-    <p class="eyebrow">What clients say</p>
-    <h2 class="h2" id="rv-title">In their words</h2>
-    <div class="rvs">
-      <figure class="rv"><blockquote>“The service provided was excellent. I was very impressed with the efficiency and exceptional attention to every detail. The speedy delivery was a plus for me. In all, everything was professionally done. I appreciate the service very much.”</blockquote><figcaption><strong>Owen M.</strong> · Passport renewal from overseas</figcaption></figure>
-      <figure class="rv"><blockquote>“Laura gets the business done. She is very knowledgeable, resourceful and efficient. I highly recommend her services.”</blockquote><figcaption><strong>Julie B.</strong> · Google review</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- 8. Final call -->
-<section class="final band tone-b" aria-labelledby="final-title">
-  <div class="wrap">
-    <h2 id="final-title">Are you unsure where you fit?</h2>
-    <p>Tell me about your situation, and I will tell you honestly whether I can help. Your first message is free.</p>
-    <a class="btn" href="/contact.html">Send me a message</a>
-  </div>
-</section>
+<!-- 5. Message -->
+<section class="hp-ask"><div class="page-in">
+  <h2>Stuck? Text me.</h2>
+  <p style="margin-top:8px">Tell me where you stopped. Your first message is free.</p>
+  <a class="t" href="https://wa.me/18765612614" target="_blank" rel="noopener">WhatsApp 876-561-2614</a>
+  <p class="done">Rather have it done for you?<br>See <a class="t" href="/travel">travel services</a> or <a class="t" href="/motorist">driving services</a></p>
+</div></section>
 
 </main>
 
