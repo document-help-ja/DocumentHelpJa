@@ -15,6 +15,7 @@ Model page: `library.html`. She said it no longer "looks like a PDF". Match it.
 
 **Colours**
 - Navy `#0F2537` (menu, footer, text). Gold `#B98A2E` (buttons, with navy text). Dark gold `#8A6520` (labels, small links; `#6E5017` on a tint).
+- Open/read buttons (approved 22 Dec 2026, on the homepage doors and `your-h2b-season.html`): teal `#11494B`, white text, arrow, soft shadow, square corners. Two side by side: white with a teal border. Gold buttons there are only for the book. No faint text links for main actions, no blinking.
 - Section backgrounds: sand `#EFE4CF` (homepage), baby blue `#DCE5EF` (books), soft green `#D9E4DC` (blogs, "Hi, I'm Laura"), white between. Book pages: cream `#F3F1EA`.
 - Card borders: on sand `#DDCDAE`, on blue `#C5D2E0`, on green `#C3D2C8`. No pink. No heavy solid colour boxes.
 
