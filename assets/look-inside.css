@@ -1,0 +1,56 @@
+/* Look inside slider, shared by the four book pages (28 Dec 2026).
+   Every page of a book is the same size. On a computer the page and its buttons fit in one window. */
+@media(max-width:899px){
+#main.js-turn .track{display:grid;grid-template-columns:minmax(0,1fr)}
+#main.js-turn .track>.pg{grid-area:1/1;display:flex;flex-direction:column;visibility:hidden;margin-bottom:0}
+#main.js-turn .track>.pg.on{display:flex;visibility:visible}
+#main .m .bp{flex:1;display:flex;flex-direction:column}
+#main .m .bp .bf{margin-top:auto!important}
+#main .m .bp>*{flex:none}
+#main .bp:not(.pic) .bf{padding-top:14px}
+#main .in .aq{justify-content:center}
+#main .pg{scroll-margin-top:36px}
+/* tax books: the inside pages are pictures, so card and buttons fit on one phone screen */
+#main .m:has(.pic){padding:18px 14px 16px}
+#main .m:has(.pic) h2{font-size:22px;line-height:1.28;min-height:56px}
+#main .m .bp.pic{justify-content:center;margin:12px 6px 16px 0;padding:14px 12px}
+#main .m:has(.pic) .af p{font-size:16px;line-height:1.45}
+#main.js-turn .track:has(.pic)+.turner{margin-top:12px;gap:8px 12px}
+/* long pages trimmed a little, so the short ones aren't left half empty */
+#main .rd li{margin-bottom:4px}#main .rd .sg4{margin-bottom:4px}#main .rd h3{padding:5px 12px}
+#main .jb .rw{padding:6px 0}#main .jb .cp{margin-top:14px}
+/* short written pages: space the lines out to fill the page */
+#main .bp>.wn,#main .bp>.kq{flex:1;display:flex;flex-direction:column;margin-bottom:0}
+#main .bp>.wn ol{flex:1;display:flex;flex-direction:column}#main .bp>.wn li:not(.px){flex:1;align-items:center;font-size:17px}
+#main .bp>.wn li:not(.px){font-size:18.5px;line-height:1.5}#main .bp>.wn .po2{padding:10px 0 18px}
+#main .bp>.kc p.in1{margin-bottom:44px}#main .bp>.kc .lb{margin-bottom:8px;font-size:16px}#main .bp>.kc .qn{font-size:28px;line-height:1.4;margin-bottom:48px}#main .bp>.kc .an1{font-size:21px;margin-bottom:52px}
+#main .bp>.kc .rdy{padding:24px 20px}#main .bp>.kc .rdy p:not(.lb){font-size:20px;line-height:1.55}
+#main .bp>.kq:not(.kc) .in1{margin-bottom:28px}#main .bp>.kq .tb p:not(.h){padding:22px 0}#main .bp>.kq:not(.kc) .why{margin:30px 0 18px;font-size:18px}
+#main .in .aq blockquote p.bg{font-size:19px;line-height:1.75}#main .in .aq blockquote p:not(.bg){font-size:29px;margin-top:32px}
+.ln-top{display:none!important}
+}
+@media(min-width:900px){
+html{scroll-padding-top:70px!important}
+#main>.in{display:grid;grid-template-columns:minmax(0,1fr)}
+#main .k{margin:0;padding:8px 0 9px;line-height:20px}
+#main .track,#main.js-turn .turner{grid-area:2/1/3/2}
+#main .in .m{padding:20px 36px}
+#main .m .af{margin-top:12px}#main .m .af p{line-height:1.5}
+#main .bp.pic{padding:14px 20px}
+#main .bp.pic img{max-height:clamp(250px,calc(100vh - 214px),440px)}
+#main.js-turn .turner{align-self:end;justify-self:start;z-index:1;display:grid;grid-template-columns:96px 154px;gap:8px 10px;width:260px;margin:0 0 22px 37px}
+#main .turner p{grid-column:1/-1;order:-1;text-align:left;min-width:0}
+#main .turner .bk{order:0}#main .turner button{width:100%;min-height:46px}
+#main .turner .nx{grid-column:2}
+#main .track:has(.c4.on,.aq.on)+.turner p{color:#fff}
+#main .track:has(.c4.on,.aq.on)+.turner .bk{background:transparent;border-color:#fff;color:#fff}
+#main .track:has(.c4.on,.aq.on)+.turner .nx{background:#fff;border-color:#fff;color:#11494B}
+#main .in .aq{padding:24px 80px 96px}
+#main .won{grid-row:3;margin-top:18px;margin-bottom:22px}
+}
+/* shorter computer windows: the written pages scale down slightly to fit */
+@media(min-width:900px) and (max-height:660px){#main .bp:not(.pic){zoom:.92}}
+@media(min-width:900px) and (max-height:600px){#main .bp:not(.pic){zoom:.85}}
+@media(min-width:900px) and (max-height:710px){#main:has(.aq) .bp{zoom:.92}}
+@media(min-width:900px) and (max-height:650px){#main:has(.aq) .bp{zoom:.84}}
+@media(min-width:900px) and (max-height:600px){#main:has(.aq) .bp{zoom:.78}}
