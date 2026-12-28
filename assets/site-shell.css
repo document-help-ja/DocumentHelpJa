@@ -77,3 +77,7 @@ body :is(h1,h2,h3):not(.ln-footer *):not(.eyebrow){font-family:var(--head)!impor
 body h1:not(.ln-footer *){font-size:clamp(26px,2.6vw,34px)!important;line-height:1.25!important}
 :is(main,article,section) :is(p,li):not([class]){font-weight:300}
 .section-head h2{font-size:clamp(22px,2.2vw,28px)!important}
+
+/* Four-tab menu (28 Dec 2026): always showing, on phones it sits under the name */
+@media (max-width:860px){.ln-nav.ln-tabs{display:flex;gap:0}}
+@media (max-width:560px){.ln-hdr:has(.ln-tabs){flex-wrap:wrap;gap:0;padding-top:10px;padding-bottom:4px}.ln-nav.ln-tabs{width:100%;justify-content:space-between}.ln-nav.ln-tabs a.ln-l{padding:0}.ln-hdr:has(.ln-tabs) .ln-mark{width:34px;height:34px;font-size:13px}html:has(.ln-tabs){scroll-padding-top:100px!important}}
