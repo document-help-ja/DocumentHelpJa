@@ -314,6 +314,10 @@ main h2,main h3{font-weight:400!important}
 .hp-card{background:#fff;border:1px solid #C3D2C8;padding:44px;display:flex;align-items:center;gap:56px}
 .hp-card img{flex:none;width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:50% 20%}.hp-card .role{margin-top:4px;font-size:15px}.hp-card .bio{margin-top:14px}
 .hp .hp-ask{padding:60px 0;text-align:center}.hp-ask .done{margin-top:16px;font-size:15px}
+.hp .hp-books{background:#DCE5EF}.fbs{margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.fb{background:#fff;border:1px solid #C5D2E0;padding:24px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:26px;align-items:center}.fb .cv img{display:block;width:100%;aspect-ratio:.76;object-fit:cover;box-shadow:0 4px 14px rgba(15,37,55,.22)}
+.fb p{margin:8px 0 0}.fb .kd{font-size:15px;color:#6E5017}.hp .fb .lk{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:18px;padding:8px 20px;background:#11494B;color:#fff;font-size:15px;text-decoration:none;box-shadow:0 2px 6px rgba(15,37,55,.18)}.fb .lk::after{content:"→";margin-left:10px}.hp .fb .lk:hover{background:#0C3638}
+@media(max-width:860px){.fbs{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:22px}.fb{grid-template-columns:minmax(0,1fr);padding:22px 22px 24px;gap:20px}.fb .cv{display:block;max-width:250px;width:100%;margin:0 auto}.hp .fb h3{font-size:22px}.hp .fb .lk{display:flex}}
 @media(max-width:860px){.hp section{padding:48px 0}.hp .hp-hero{padding:24px 0}.hp-hero .page-in{grid-template-columns:minmax(0,1fr);gap:28px}.hp-hero h1{font-size:30px!important}.hp-hero .tag{font-size:16.5px}
 .hp .row,.hp .row.two{grid-template-columns:minmax(0,1fr)}.hp h2{font-size:26px}.hp-card{flex-direction:column;align-items:flex-start;gap:24px;padding:28px 24px}}
 </style>
@@ -354,18 +358,21 @@ main h2,main h3{font-weight:400!important}
     <h1>Jamaican paperwork, made simple.</h1>
     <p class="tag">One glass at a time, not the whole bucket.</p>
     <p class="lead">Step-by-step guides and one-page checklists, so you know exactly where to start and what comes next.</p>
-    <a class="go" href="#start">Choose where to start</a>
+    <a class="go" href="#start">See what I can help with</a>
   </div>
 </div></section>
 
+<!-- 2. Featured books -->
+<section class="hp-books" id="books"><div class="page-in"><p class="k">New for 2027</p><h2>Featured books</h2><div class="fbs"><article class="fb"><a class="cv" href="/be-your-own-agent" tabindex="-1" aria-hidden="true"><img src="/assets/be-your-own-agent-card.webp" alt=""></a><div><h3>Be Your Own Agent</h3><p>Find your own H&#8209;2B job, from first search to visa.</p><p class="kd">Read it on your phone</p><a class="lk" href="/be-your-own-agent">Look inside</a></div></article><article class="fb"><a class="cv" href="/h2b-season-book" tabindex="-1" aria-hidden="true"><img src="/assets/your-h2b-season-cover-lobby.webp" alt=""></a><div><h3>Your H&#8209;2B Season</h3><p>Plan the whole season, there and back.</p><p class="kd">Paperback, on Amazon</p><a class="lk" href="/h2b-season-book">Look inside</a></div></article></div></div></section>
+
 <!-- 2. Three doors -->
 <section class="hp-doors" id="start"><div class="page-in">
-  <h2>Start here</h2>
-  <p class="sub">Pick what you’re working on. See the whole process on one page first.</p>
+  <h2>Choose what you need</h2>
+  <p class="sub">See the whole process on one page first.</p>
   <div class="row">
       <article class="hp-door">
         <img src="/assets/home-hero-going-direct-800.webp" width="800" height="447" alt="A young Jamaican man at his laptop looking for seasonal work" loading="lazy" decoding="async" style="object-position:50% 50%">
-        <div><h3>H&#8209;2B season</h3><p>Know what to ask, what to gather and which road to take before you say yes.</p><a class="t" href="/your-h2b-season">See the H&#8209;2B guides</a></div>
+        <div><h3>H&#8209;2B season</h3><p>Books, free guides, checklists, your interviews and what to pack, all on one page.</p><a class="t" href="/your-h2b-season">See everything H&#8209;2B</a></div>
       </article>
       <article class="hp-door">
         <img src="/assets/home-card-documents-airport-768.webp" width="768" height="429" alt="A Jamaican woman at the airport with her passport in hand" loading="lazy" decoding="async" style="object-position:50% 40%">

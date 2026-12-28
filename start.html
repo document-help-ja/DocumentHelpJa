@@ -270,6 +270,7 @@
             <option value="drivers-licence">Driver's licence renewal</option>
             <option value="motor-vehicle">Motor vehicle licence renewal</option>
             <option value="police-record">Police record</option>
+            <option value="book-byoa">Book: Be Your Own Agent</option>
         </select>
         <p class="help" id="service-help" hidden>Chosen for you. Message Laura if it should be different.</p>
         <p class="oops" id="service-oops" hidden>Choose the service you need.</p>
@@ -334,7 +335,13 @@
 
       <div class="terms">
         <h2 id="terms-title">Before you send</h2>
-        <ul>
+        <ul id="terms-book" hidden>
+          <li>I send your invoice first. There is no payment on this website.</li>
+          <li>Once your payment clears, I send the book to your email. It is a PDF you can read on your phone.</li>
+          <li>The book is a general guide. It cannot get you a job or a visa, and nobody can promise you one.</li>
+          <li>Your details are used only for your request.</li>
+        </ul>
+        <ul id="terms-service">
           <li>Your fee is confirmed and invoiced before any work starts, and is paid in full before anything is processed or submitted.</li>
           <li>Our service fee is not refunded once work has started or government fees have been paid for you.</li>
           <li>Government fees are set by the agency and are separate from our fee. The agency decides approvals and processing times.</li>
@@ -369,6 +376,11 @@
         <li>I look at your request and tell you exactly what is needed.</li>
         <li>I confirm your fee before any work starts.</li>
         <li>You decide whether to go ahead.</li>
+      </ol>
+      <ol id="done-steps-book" hidden>
+        <li>I send your invoice.</li>
+        <li>You pay by bank transfer.</li>
+        <li>Once your payment clears, I send the book to your email.</li>
       </ol>
       <ol id="done-steps-accept" hidden>
         <li>I open your file and email your welcome guide with the document checklist.</li>
@@ -447,10 +459,10 @@
 
       /* ---------- The request form ---------- */
       var REQUEST_URL = 'https://script.google.com/macros/s/AKfycbzrkEPs6xf6WhdJbZuYBUYCittkeJGW7d83mUh77jdVSrG7Jto_nl5PCik36JfBvimCDg/exec';
-      var SERVICES = {"passport": "Passport", "us-visa": "US visa", "us-visa-consultation": "Consultation (new US visa application)", "citizenship": "Citizenship by descent", "trn": "TRN", "drivers-licence": "Driver's licence renewal", "motor-vehicle": "Motor vehicle licence renewal", "driving-abstract": "Driving abstract", "police-record": "Police record", "certificates": "Birth or marriage certificate", "consultation": "Consultation (citizenship by descent)", "self-employed-tax": "Self-employed tax (S04) guidance", "portal-guidance": "Portal and Paperwork Help"};
+      var SERVICES = {"passport": "Passport", "us-visa": "US visa", "us-visa-consultation": "Consultation (new US visa application)", "citizenship": "Citizenship by descent", "trn": "TRN", "drivers-licence": "Driver's licence renewal", "motor-vehicle": "Motor vehicle licence renewal", "driving-abstract": "Driving abstract", "police-record": "Police record", "certificates": "Birth or marriage certificate", "consultation": "Consultation (citizenship by descent)", "self-employed-tax": "Self-employed tax (S04) guidance", "portal-guidance": "Portal and Paperwork Help", "book-byoa": "Book: Be Your Own Agent"};
       /* Services added on the website only. Until the Kit Delivery script knows them, they are sent as "other"
          with the service named at the top of the notes, so nothing is rejected. */
-      var SEND_AS_OTHER = {"us-visa": true, "us-visa-consultation": true, "self-employed-tax": true, "portal-guidance": true, "consultation": true};
+      var SEND_AS_OTHER = {"us-visa": true, "us-visa-consultation": true, "self-employed-tax": true, "portal-guidance": true, "consultation": true, "book-byoa": true};
       var form = document.getElementById('request-form');
       var btn = document.getElementById('send');
       var sendOops = document.getElementById('send-oops');
@@ -469,6 +481,9 @@
       var personal = !!code;
       accepting = accepting && personal;
       var sendLabel = accepting ? 'I accept' : personal ? 'Confirm my request' : 'Send my request';
+      var plainIntro=el('page-intro').textContent,bookIntro='Be Your Own Agent, J$2,000. It is a PDF book you read on your phone. Send your details, and I will send your invoice.';
+      function bookTerms(){var b=/^book-/.test(el('service').value);el('terms-book').hidden=!b;el('terms-service').hidden=b;if(personal)return;el('page-title').textContent=b?'Order your book':'Start a request';el('crumb').textContent=b?'Order your book':'Start a request';el('page-intro').textContent=b?bookIntro:plainIntro;el('name-help').textContent=b?'This name is printed inside your copy.':'As it appears on your ID.';btn.textContent=b?'Send my order':sendLabel;}
+      el('service').addEventListener('change',bookTerms);bookTerms();
       var acceptService = '';
       var cid = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'r' + Date.now() + '-' + Math.random().toString(36).slice(2, 10);
 
@@ -584,7 +599,9 @@ if (INTAKE_PAUSED && !personal) {
         if (ref) { wa += ' My reference is ' + ref + '.'; el('ref-code').textContent = ref; el('done-ref').hidden = false; }
         el('done-title').textContent = title;
         el('done-text').textContent = text;
-        el('done-steps').hidden = !showSteps || personal;
+        var book = /^book-/.test(value('service')) && !personal;
+        el('done-steps').hidden = !showSteps || personal || book;
+        el('done-steps-book').hidden = !showSteps || !book;
         el('done-steps-link').hidden = !showSteps || !personal || accepting;
         el('done-steps-accept').hidden = !showSteps || !accepting;
         el('done-wa').href = 'https://wa.me/18765612614?text=' + encodeURIComponent(wa);
