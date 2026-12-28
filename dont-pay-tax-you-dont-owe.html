@@ -139,7 +139,7 @@ h1,h2{font-family:var(--serif);font-weight:600;color:var(--navy);text-wrap:balan
 .quote-pic .quote{margin:0;background:#fff;font-size:1.25rem}
 .row-text h3{font-family:var(--serif);font-weight:600;font-size:1.5rem;line-height:1.25;color:var(--navy);margin:0 0 12px}
 .row-text p{margin:0 0 12px}
-@media(min-width:800px){.row{grid-template-columns:1fr 1fr;gap:48px;margin-bottom:72px}.row.flip .row-pic{order:2}}
+
 .who a{color:var(--navy);font-weight:500;display:inline-block;margin-top:6px}
 .how-title{font-size:clamp(1.3rem,3vw,1.6rem);margin:32px 0 14px}
 .steps{list-style:none;counter-reset:st;margin:0;padding:0;display:grid;gap:12px}
@@ -188,7 +188,7 @@ h1,h2,h3,.hook{font-variant-numeric:lining-nums}
 .story .row .row-text h3{margin-top:4px}
 .story .row .row-text p:last-of-type{margin-bottom:0}
 .story .row .quote{background:#fff}
-@media(min-width:800px){.story .row{padding:28px;gap:36px;margin-bottom:48px}}
+
 .how-title{margin-top:48px}
 
 /* Closing buy box (Nov 2026) */
@@ -326,26 +326,105 @@ h1,h2,h3{font-family:"Lora",Georgia,serif!important;font-weight:500!important;co
 .li .buy h2{font-size:26px;margin-top:28px}.li .buy p{margin-top:10px}.li .b{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:22px;background:#B98A2E;color:#0F2537;font-weight:500;font-size:16px;text-decoration:none}
 .li .sm{font-size:13px}.li .fr{display:inline-block;margin-top:18px;color:#0F2537;text-underline-offset:4px}
 .li a.b:hover{background:#A87B24}.li a.b[style]:hover{background:#F6F5F0!important}
-@media(min-width:800px){
-.li.li{background:#F3F1EA;padding:40px 24px 64px;font-size:16px}
-.li>.hd,.li>.st,.li>.in,.li>.buy{max-width:976px;margin:0 auto 24px;box-sizing:border-box}
-.li>.hd{display:grid;grid-template-columns:1fr 1fr;align-items:center;background:#fff;border:1px solid #DDD8CC;padding:0}
-.li .hd .in{order:-1;padding:32px 44px;margin:0}.li .hd .ph{height:min(380px,56vh)}.li h1{font-size:34px;margin-top:0}
-.li>.st{background:#fff;border:1px solid #DDD8CC;padding:36px 44px}.li .st .in{max-width:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}.li .st p+p{margin-top:0}
-.li>.in{max-width:976px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.li .k{grid-column:1/-1;margin:20px 0 0;text-align:center}
-.li .m{margin:0;padding:32px 32px 30px;background:#fff;border:1px solid #DDD8CC;display:flex;flex-direction:column}
-.li .m h2{font-size:23px;min-height:60px;display:flex;align-items:center}
-.li .m img{width:100%;height:370px;object-fit:contain;margin:18px 0;border:0;border-top:1px solid #E8E4DA;border-bottom:1px solid #E8E4DA;padding:14px 0;box-sizing:border-box}
-.li .won{grid-column:1/-1;margin:8px auto;max-width:760px;text-align:center}
-.li>.buy{padding:44px;text-align:left;border:1px solid #CDD5E3}.li .buy .in{max-width:760px;padding:0;display:grid;grid-template-columns:220px 1fr;column-gap:56px;align-content:center;justify-items:start}
-.li .buy img{grid-row:1/span 8;width:220px;margin:0;align-self:center}.li .buy .in>:not(img){grid-column:2}.li .buy h2{margin-top:0}.li .buy .b{width:320px;margin:18px 0 0}}
+
 </style>
-<div class="hd"><img class="ph" src="/assets/home-hero-marcia-reading-1600.webp" alt="A salon owner reading Don’t Pay Tax You Don’t Owe beside her laptop" style="object-position:58% 40%">
-<div class="in"><h1>The TAJ portal is open in front of you. Now what?</h1><p class="sub">I sat with it, screen by screen, so you don’t have to guess.</p><p class="more">Let me show you inside ↓</p></div></div>
+<style id="book-frame">
+.li.li.li{background:#fff}
+.li.li .in .m,.li.li .in .pre{display:block;background:#DCE5EF;border:1px solid #C5D2E0;margin:0 0 32px;padding:28px 16px 26px}
+.li.li .m h2,.li.li .pre h2{color:#0F2537;font-size:26px;min-height:0}
+.li .af p,.li.li .af{color:#0F2537;font-weight:400}
+.li .bp{margin:20px 6px 24px 0;padding:20px 20px 16px;background:#fff;border:1px solid #B9B2A0;box-shadow:3px 3px 0 -1px #fff,3px 3px 0 0 #B9B2A0,6px 6px 0 -1px #fff,6px 6px 0 0 #B9B2A0,10px 16px 30px rgba(15,37,55,.24)}
+.li .bp .bh{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:13px;line-height:1.4;color:#5A6570;padding-bottom:10px;border-bottom:1px solid #DDD8CC;margin:0 0 22px}
+.li .bp .bh i{font-family:"Source Serif 4",Georgia,serif;font-size:14px;white-space:nowrap}.li .bp .bh span{text-align:right}
+.li .bp .bt{font:400 24px/1.3 "Source Serif 4",Georgia,serif;color:#0F2537;margin:0 0 16px}
+.li .bp .bf{font:400 17px/1 "Source Serif 4",Georgia,serif;color:#0F2537;margin:26px 0 0!important;padding-top:14px;border-top:1px solid #DDD8CC}.li .bp .od{text-align:right}
+.li .bp>div{margin-top:0!important}.li .bp .kq{border:0;padding:0;margin-bottom:0}
+.li>.in{max-width:none;padding:0 12px}.li .k{margin:48px 0 20px;text-align:center}.li .won{padding:0 12px}
+
+.li.li .in .c1{background:#0F2537;border-color:#0F2537}.li.li .in .c2{background:#EBDCBC;border-color:#D9C79F}.li.li .in .c3,.li.li .in .c6{background:#B5CEEB;border-color:#9DBBDD}.li.li .in .c4{background:#11494B;border-color:#11494B}.li.li .in .c5{background:#F9D38A;border-color:#E8BE6C}
+.li.li .in section h2{color:#0F2537!important}
+.li.li .in .c1 h2,.li.li .in .c4 h2,.li.li .c4 .af p{color:#fff!important}
+
+.li .bp.pic img{width:100%;height:auto;margin:0;padding:0;border:0;max-width:none}
+@media(min-width:900px){#main .bp.pic{display:flex;justify-content:center;padding:22px 26px}#main .bp.pic img{width:auto;height:auto;max-width:100%;max-height:440px;margin:auto;object-fit:contain}}
+</style><style id="look-inside">
+/* Book pages, 28 Dec 2026. Phone: one inside page at a time with Next. Computer (900px up): one inside page at a time too, all the same size, sliding across. */
+#main .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#main .go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;margin-top:20px;padding:8px 22px;background:#11494B;color:#fff;font-size:16px;font-weight:400;text-decoration:none;box-shadow:0 2px 6px rgba(15,37,55,.18)}
+#main .go:hover{background:#0C3638}
+#main .turner{display:none}
+#main .turner p{grid-column:1/-1;text-align:center;font-weight:400;font-size:15px;color:#0F2537}
+#main .turner button{min-height:52px;font:500 16px/1.2 Inter,system-ui,sans-serif;border:1px solid #11494B;background:#fff;color:#11494B;cursor:pointer;border-radius:0}
+#main .turner .nx{background:#11494B;color:#fff;box-shadow:0 2px 6px rgba(15,37,55,.25)}
+#main .turner button:focus-visible{outline:2px solid #0F2537;outline-offset:3px}
+#main .turner button:disabled{visibility:hidden}
+#main #inside{scroll-margin-top:0}
+@media(max-width:899px){
+#main>.in{max-width:640px;margin:0 auto}
+#main.js-turn .pg{display:none}
+#main.js-turn .pg.on{display:block;margin-bottom:0}
+#main .pg{scroll-margin-top:44px}
+#main.js-turn .turner{display:grid;grid-template-columns:1fr 1.6fr;gap:12px;margin:20px 0 40px}
+}
+@media(min-width:900px){
+#main{padding:28px 0 48px;font-size:16px}
+#main>div{box-sizing:border-box;width:calc(100% - 48px);max-width:976px;margin:0 auto 24px;padding:0}
+#main>.hd{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;border:1px solid #DDD8CC}
+#main .hd .in{order:-1;padding:24px 40px;max-width:none;margin:0}#main .hd h1{margin:0}
+#main .hd .ph{height:100%;min-height:280px;max-height:320px}#main .hd .sub{margin-top:10px}#main .go{margin-top:16px}
+#main>.st{background:#F6F5F0;padding:24px 40px}
+#main .st .in{max-width:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;font-size:15px;line-height:1.55}#main .st p+p{margin:0}
+#main>.in{max-width:976px}
+#main .k{margin:8px 0 16px;text-align:center}
+#main .track{position:relative;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+#main .track::-webkit-scrollbar{display:none}
+#main .track:focus-visible{outline:2px solid #0F2537;outline-offset:3px}
+#main .track>section{flex:0 0 100%;min-width:0;box-sizing:border-box;scroll-snap-align:start;margin:0}
+#main .in .m{display:grid;grid-template-columns:260px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:40px;padding:32px 40px}
+#main .m h2{grid-column:1;grid-row:1;font-size:28px;line-height:1.3;min-height:0}
+#main .m .af{grid-column:1;grid-row:2;margin-top:16px}#main .m .af p{font-size:16px;line-height:1.6}
+#main .bp{grid-column:2;grid-row:1/span 2;margin:0 6px 6px 0;padding:18px 30px 14px;display:flex;flex-direction:column}
+#main .bp .bh{padding-bottom:8px;margin-bottom:14px}
+#main .bp .bt{font-size:22px;margin-bottom:10px}
+#main .bp .bf{margin-top:auto!important;padding-top:10px;font-size:15px}
+#main .bp p.t,#main .bp .em,#main .bp .nr,#main .bp .rd2,#main .kq p,#main .po2,#main .wn li,#main .four div{font-size:16px;line-height:1.5}
+#main .bp p.t,#main .bp .em{margin-bottom:12px}#main .bp .set{font-size:17px;line-height:1.45;margin-bottom:12px}
+#main .bp .aim{font-size:20px;padding:10px 14px;margin-bottom:14px}#main .bp .four{margin-bottom:14px}
+#main .bp .nr,#main .bp .rd2{padding:12px 16px;margin-bottom:14px}#main .bp .em{padding:14px 16px 4px}#main .bp .em p{margin-bottom:10px}
+#main .bp:has(img){display:grid;grid-template-columns:minmax(0,1fr) 260px;grid-template-rows:auto auto auto auto 1fr auto;column-gap:26px}
+#main .bp:has(img)>*{grid-column:1}#main .bp:has(img)>.bh,#main .bp:has(img)>.bf{grid-column:1/-1}#main .bp:has(img)>.bf{align-self:end}
+#main .bp img{grid-column:2;grid-row:2/span 4;max-width:260px;margin:0}
+#main .kq,#main .wn,#main .jb,#main .rd{margin:0 0 14px}
+#main .kq .in1{margin-bottom:14px}#main .kc .lb{margin-bottom:2px}#main .kc .qn{font-size:21px;margin-bottom:18px}#main .kc .an1{margin-bottom:18px}#main .kc .rdy{padding:14px 18px}
+#main .tb .h{padding:0}#main .tb .h span{padding:8px 12px}#main .tb p:not(.h){padding:9px 0}#main .kq .why{margin-top:14px}
+#main .wn li{padding:11px 0}#main .wn .po2{margin-top:12px!important}
+#main .jb .cp{font-size:16px;margin:14px 0 6px}#main .jb .cp:first-child{margin-top:0}
+#main .jb .hd2 span:not(.l){font-size:15px;padding:6px 12px}
+#main .jb [role=table]:first-of-type :is(.rw,.hd2){grid-template-columns:120px 1fr 1fr}
+#main .jb [role=table]:first-of-type .hd2 .l{position:static;width:auto;height:auto;clip-path:none;visibility:hidden;background:none}
+#main .jb .rw{padding:6px 0}#main .jb .rw .l{grid-column:auto;font-size:15px;padding:0}#main .jb .rw span:not(.l){font-size:16px;padding:0 12px}
+#main .jb .tot span:not(.l){font-size:22px;padding:6px 12px}#main .jb .an{font-size:16px;margin-top:10px}#main .jb .nt{font-size:14px;margin-top:4px}
+#main .jb{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto auto 1fr auto auto;column-gap:28px}
+#main .jb>*{grid-column:1}#main .jb>.cp:first-child{grid-row:1}#main .jb>[role=table]:first-of-type{grid-row:2/span 2}
+#main .jb>.cp:not(:first-child){grid-column:2;grid-row:1;margin-top:0}#main .jb>.po2{grid-column:2;grid-row:2;font-size:15px}#main .jb>[role=table]:last-of-type{grid-column:2;grid-row:3;margin-top:8px}
+#main .jb>.an{grid-column:1/-1;grid-row:4}#main .jb>.nt{grid-column:1/-1;grid-row:5}
+#main .jb [role=table]:first-of-type :is(.rw,.hd2){grid-template-columns:66px 1fr 1fr;column-gap:6px}#main .jb [role=table]:first-of-type .rw .l{font-size:14px}#main .jb [role=table]:first-of-type .rw span:not(.l){font-size:15px;padding:0 0 0 8px}
+#main .rd{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}#main .rd .en{display:none}#main .rd .sg4{margin:0}
+#main .rd h3{font-size:18px;padding:6px 12px}#main .rd ol{padding:9px 0 0}#main .rd li{margin-bottom:6px}
+#main .in .aq{display:flex;flex-direction:column;justify-content:center;margin:0;padding:32px 80px}#main .aq blockquote p.bg{font-size:18px;line-height:1.7}#main .tb p{grid-template-columns:.85fr 1.15fr}#main .c4 .bp .bt{margin-bottom:6px}#main .aq blockquote p:not(.bg){font-size:28px;margin-top:20px}
+#main .turner{display:flex;align-items:center;justify-content:center;gap:24px;margin:18px 0 26px}
+#main .turner .bk{order:-1}#main .turner p{min-width:96px}#main .turner button{width:170px;min-height:48px}
+#main .won{margin:4px auto 0;max-width:760px;padding:0;text-align:center;font-size:14px}
+#main>.buy{padding:28px 40px;border:1px solid #CDD5E3;text-align:left;margin-bottom:0}
+#main .buy .in{display:grid;grid-template-columns:140px 1fr 300px;column-gap:40px;align-items:center;max-width:none;padding:0}
+#main .buy img{width:140px;margin:0}#main .buy h2{margin:0;font-size:25px}#main .buy .b{width:100%;margin:0;box-sizing:border-box}
+#main .buy .hw{margin-top:12px}#main .buy .hw li{margin-bottom:4px}#main .buy .act>*+*{margin-top:12px}#main .buy .fr{display:inline-block}
+}
+</style><div class="hd"><img class="ph" src="/assets/home-hero-marcia-reading-1600.webp" alt="A salon owner reading Don’t Pay Tax You Don’t Owe beside her laptop" style="object-position:58% 40%">
+<div class="in"><h1>The TAJ portal is open in front of you. Now what?</h1><p class="sub">I sat with it, screen by screen, so you don’t have to guess.</p><a class="go" href="#inside">Look inside ↓</a></div></div>
 <div class="st"><div class="in"><p>I didn’t start filing because I wanted to. I applied for a Tax Compliance Certificate, and it was refused. My S04s hadn’t been filed.</p><p>I had my figures. I had my receipts. Then I put a figure in the wrong box, and I paid tax I didn’t owe.</p><p><em>Don’t Pay Tax You Don’t Owe</em> is what I learned: how to keep your records in the order the portal asks, then a drawing of each screen and where each figure goes.</p></div></div>
-<div class="in"><p class="k">TURN THE PAGES</p><section class="m"><h2>“Where does my income go?”</h2><img src="/assets/look-portal-1.webp" width="1063" height="841" loading="lazy" decoding="async" alt="A drawing of the Summary of Income screen with Marcia’s figures and numbered boxes"><p>Marcia’s figures are already in the boxes. The numbers show you which ones matter.</p></section><section class="m"><h2>“Why are there four drafts? Did I do something wrong?”</h2><img src="/assets/look-portal-2.webp" width="1186" height="839" loading="lazy" decoding="async" alt="A drawing of the Submissions page with an explanation of the four drafts"><p>No, and don’t delete them. The book explains what you’re looking at.</p></section><section class="m"><h2>“Why is it showing minus 1.9 million?”</h2><img src="/assets/look-portal-3.webp" width="1186" height="558" loading="lazy" decoding="async" alt="The bottom of the P24 record with a note about the minus figure"><p>Don’t panic. See why it happens, and what to check before you click OK.</p></section><section class="m"><h2>“Am I ready to click Submit?”</h2><img src="/assets/look-portal-4.webp" width="1186" height="1005" loading="lazy" decoding="async" alt="The Before you click Submit checklist"><p>Tick each line first. If you can’t tick one, save your draft and fix it.</p></section><p class="won">It isn’t tax advice, and it doesn’t cover paying your tax. Portal screens can change, so go by what’s on your own screen.</p></div>
-<div class="buy"><div class="in"><img src="/assets/dont-pay-tax-you-dont-owe-cover.webp" alt="Don’t Pay Tax You Don’t Owe book cover"><h2>Keep it beside you while you file</h2><p>Paperback · 99 pages · US$29.99</p><a class="b" href="https://link.amazon/B0dnFRXbV" target="_blank" rel="noopener sponsored">Get the book on Amazon</a><p class="sm">Shipped to you or your courier address. As an Amazon Associate I earn from qualifying purchases.</p><a class="fr" href="/assets/s04-before-you-hit-submit-checklist.pdf">Not ready? Try the free 12-question checklist</a></div></div>
+<div class="in"><p class="k" id="inside">TURN THE PAGES</p><div class="track" tabindex="0" role="group" aria-label="Pages from the book"><section class="m c5"><h2>“Where does my income go?”</h2><div class="bp pic"><img src="/assets/look-portal-1.webp" width="1063" height="841" decoding="async" alt="A drawing of the Summary of Income screen with Marcia’s figures and numbered boxes"></div><div class="af"><p>Marcia’s figures are already in the boxes. The numbers show you which ones matter.</p></div></section><section class="m c3"><h2>“Why are there four drafts? Did I do something wrong?”</h2><div class="bp pic"><img src="/assets/look-portal-2.webp" width="1186" height="839" decoding="async" alt="A drawing of the Submissions page with an explanation of the four drafts"></div><div class="af"><p>No, and don’t delete them. The book explains what you’re looking at.</p></div></section><section class="m c4"><h2>“Why is it showing minus 1.9 million?”</h2><div class="bp pic"><img src="/assets/look-portal-3.webp" width="1186" height="558" decoding="async" alt="The bottom of the P24 record with a note about the minus figure"></div><div class="af"><p>Don’t panic. See why it happens, and what to check before you click OK.</p></div></section><section class="m c2"><h2>“Am I ready to click Submit?”</h2><div class="bp pic"><img src="/assets/look-portal-4.webp" width="1186" height="1005" decoding="async" alt="The Before you click Submit checklist"></div><div class="af"><p>Tick each line first. If you can’t tick one, save your draft and fix it.</p></div></section></div><div class="turner"><p aria-live="polite"></p><button type="button" class="bk">← Back</button><button type="button" class="nx">Next →</button></div><p class="won">It isn’t tax advice, and it doesn’t cover paying your tax. Portal screens can change, so go by what’s on your own screen.</p></div>
+<div class="buy"><div class="in"><img src="/assets/dont-pay-tax-you-dont-owe-cover.webp" alt="Don’t Pay Tax You Don’t Owe book cover"><div><h2>Keep it beside you while you file</h2><p>Paperback · 99 pages · US$29.99</p></div><div class="act"><a class="b" href="https://link.amazon/B0dnFRXbV" target="_blank" rel="noopener sponsored">Get the book on Amazon</a><p class="sm">Shipped to you or your courier address. As an Amazon Associate I earn from qualifying purchases.</p><a class="fr" href="/assets/s04-before-you-hit-submit-checklist.pdf">Not ready? Try the free 12-question checklist</a></div></div></div>
 </main>
 
 <footer class="ln-footer">
@@ -388,5 +467,19 @@ h1,h2,h3{font-family:"Lora",Georgia,serif!important;font-weight:500!important;co
 </footer>
 <script>(function(){var b=document.querySelector('.ln-menu'),n=document.getElementById('ln-mnav');if(b&&n)b.addEventListener('click',function(){var o=n.hasAttribute('hidden');if(o)n.removeAttribute('hidden');else n.setAttribute('hidden','');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';});})();</script>
 <script src="/assets/site-shell.js?v=1" defer></script>
+<script>{
+const main=document.getElementById('main'),track=main.querySelector('.track'),box=main.querySelector('.turner'),pg=[...track.children];
+const say=box.querySelector('p'),bk=box.querySelector('.bk'),nx=box.querySelector('.nx'),wide=matchMedia('(min-width:900px)'),calm=matchMedia('(prefers-reduced-motion:reduce)');let i=0;
+pg.forEach(p=>p.classList.add('pg'));main.classList.add('js-turn');
+const mark=n=>{i=n;pg.forEach((p,k)=>p.classList.toggle('on',k===i));
+say.textContent='Page '+(i+1)+' of '+pg.length;bk.disabled=i===0;nx.textContent=i===pg.length-1?'Get the book ↓':'Next →'};
+const slide=how=>track.scrollTo({left:i*track.clientWidth,behavior:how});
+const go=n=>{mark(n);if(wide.matches)slide(calm.matches?'auto':'smooth');else pg[i].scrollIntoView({block:'start'})};
+bk.onclick=()=>go(i-1);
+nx.onclick=()=>i<pg.length-1?go(i+1):main.querySelector('.buy').scrollIntoView({block:'start'});
+let wait;track.addEventListener('scroll',()=>{clearTimeout(wait);wait=setTimeout(()=>{if(wide.matches)mark(Math.round(track.scrollLeft/track.clientWidth))},120)});
+addEventListener('resize',()=>{if(wide.matches)slide('auto')});
+mark(0);
+}</script>
 </body>
 </html>
