@@ -108,6 +108,10 @@ strong{font-weight:500}
 .svc li a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;padding:12px 24px;color:#0F2537;font-weight:400;font-size:17px;text-decoration:none}
 .svc li a::after{content:"→";flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:#11494B;color:#fff}
 .svc li a:hover{background:#FBF7EE}
+@media(min-width:861px){.svc .page-in{display:block}
+.svc ul{margin-top:32px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;background:none;border:0}
+.svc li,.hp .svc li+li{background:#fff;border:1px solid #DDCDAE}
+.svc li a{height:100%;flex-direction:column;align-items:flex-start;gap:28px;padding:24px 20px 20px;line-height:1.4}}
 /* 3 Review */
 .rv{text-align:center;max-width:44rem;margin:0 auto}.rv blockquote{font-family:var(--head);font-weight:400;font-size:21px;line-height:1.55;color:#0F2537;text-wrap:balance}.rv figcaption{margin-top:14px;font-size:15px}
 /* 4 Books */
