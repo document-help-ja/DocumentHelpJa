@@ -82,3 +82,34 @@ html{scroll-padding-top:70px!important}
 #main .tx dl{margin:0 0 14px;flex:1;display:grid;grid-template-columns:92px 1fr}#main .tx dt,#main .tx dd{margin:0;padding:9px 0;border-bottom:1px solid #E3E0D8;line-height:1.4}#main .tx dt{font-weight:500}#main .tx dd{padding-left:8px}
 }
 /* end tax text */
+
+/* phone halves: the page and its button fit one screen */
+@media(max-width:899px){
+#main .ho,#main [data-h="0"]{display:none!important}
+#main .pg{scroll-margin-top:0!important}
+#main.js-turn .in .m{margin-top:0;padding:16px 14px 14px!important}#main .in>.k{margin-bottom:12px}
+#main.js-turn .in .m h2{font-size:22px!important;line-height:1.27;min-height:0!important}
+#main.js-turn .in .m .bp{margin:12px 6px 6px 0;padding:12px 14px 14px}
+#main .m .bp .bh{padding-bottom:8px;margin-bottom:12px;font-size:12px}#main .m .bp .bh :is(i,span){font-size:12px!important}
+#main .m .bp .bf{display:none}
+#main .m .bp .bt{font-size:21px;line-height:1.28;margin-bottom:10px}
+#main .m .af{margin-top:12px}#main .m .af p{font-size:15.5px;line-height:1.42}
+#main.js-turn .turner{grid-template-columns:1fr auto 1.35fr;align-items:center;gap:10px;margin:12px 0 32px}
+#main .turner .bk{order:0}#main .turner p{grid-column:auto;order:1;font-size:14px;white-space:nowrap}#main .turner .nx{order:2}
+#main .turner button{min-height:50px;padding:0 6px}
+}
+@media(max-width:899px){
+#main .m .bp>.kq:not(.kc) .tb p:not(.h){padding:9px 0!important;font-size:16px}#main .m .bp>.kq .tb .h span{padding:7px 10px}
+#main .m .bp>.kq:not(.kc) .why{margin:14px 0 4px!important;font-size:17px}
+#main .m .bp>.kq:not(.kc) .in1{margin-bottom:14px!important}
+#main .m .bp>.kc p.in1{margin-bottom:22px}#main .m .bp>.kc .qn{font-size:26px;margin-bottom:26px}#main .m .bp>.kc .an1{font-size:20px;margin-bottom:0}
+#main .m .bp>.kc .rdy{padding:20px 18px}#main .m .bp>.kc .rdy p:not(.lb){font-size:21px;line-height:1.55}
+#main .m .bp .wk li{flex:none;font-size:17px;padding:12px 0}
+#main .m .jb .cp{margin:4px 0 8px}#main .m .jb .rw{padding:5px 0}
+#main .in .aq{padding:20px 22px!important}#main .in .aq blockquote p.bg{font-size:17.5px;line-height:1.6}#main .in .aq blockquote p:not(.bg){font-size:25px;margin-top:20px}
+#main .m .bp>.kc p.in1{margin-bottom:14px}#main .m .bp>.kc .qn{font-size:22px;margin-bottom:16px}#main .m .bp>.kc .an1{font-size:18px;margin-bottom:16px}#main .m .bp>.kc .rdy{padding:14px 16px}#main .m .bp>.kc .rdy p:not(.lb){font-size:18px;line-height:1.5}#main .m .bp>.kc .lb{margin-bottom:2px;font-size:14px}
+#main .m .bp .big{font-size:23px;margin:0 0 12px}#main .m .bp .t{font-size:16.5px!important;margin:0 0 12px!important}#main .m .bp .tip{padding:12px 14px;margin:0 0 10px!important}#main .m .bp .tip p:not(.lb),#main .m .bp .tw p:not(.lb,.fg){font-size:16.5px;line-height:1.45}#main .m .bp .tw{margin-bottom:12px}
+#main .m .bp .nr,#main .m .bp .rd2{padding:12px 16px;margin-bottom:10px;font-size:17px;line-height:1.5}
+#main .m .bp>img{max-height:270px;width:auto;max-width:100%;margin:4px auto 0}
+}
+/* end phone halves */
