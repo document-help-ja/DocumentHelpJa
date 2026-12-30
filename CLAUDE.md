@@ -26,6 +26,12 @@ Model page: `library.html`. She said it no longer "looks like a PDF". Match it.
 - Headings tell people what to do ("Explore the books", "Get the free guides", "Read the blogs"), not a question. Mark blogs "Read" and videos "YouTube".
 - Keep words few. Show Laura a picture first and publish only on her clear yes.
 
+## Blogs page and the way back (built 30 Dec 2026)
+- `blogs.html` holds the list of blogs, by topic, in one column on every screen. The Library holds the books and free guides only, with a button to the blogs.
+- Menu on every page: Services, Library, Blogs, About, Contact.
+- Every blog has "Back to all blogs" (`.ln-back`) right under the menu and again after `</main>`, linking to `/blogs#<topic id>` (`blogs-h2b`, `blogs-tax`, `papers`, `blogs-driving`) so its topic opens. No breadcrumb on blogs.
+- A new blog: add it to its topic in `blogs.html`, change that topic's count, add both back links, then `sitemap.xml` and `llms.txt`.
+
 ## Blog pattern (approved 8 Dec 2026). Model page: `jamaica-rgd-certificates-guide.html`
 Blogs inform; they don't teach people to do the process themselves. Order:
 1. Hero: "Read · Topic" label, title, one-line intro, photo.

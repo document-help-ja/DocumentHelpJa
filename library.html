@@ -53,25 +53,15 @@ h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
 .rows a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:10px 0;color:#0F2537;font-weight:400;line-height:1.4;text-decoration:none}
 .rows a::after{content:"→";color:#11494B;flex:none}.rows a:hover{color:#11494B;text-decoration:underline;text-underline-offset:4px}
 .lb .am{margin-top:26px;font-size:14px}
-/* Blogs, folded by topic */
-.lb .blogs{background:#D9E4DC}.tps{margin-top:32px;display:grid;gap:14px}
-.tp{background:#fff;border:1px solid #C3D2C8}
-.tp summary{display:flex;align-items:center;gap:20px;min-height:80px;padding:16px 28px;cursor:pointer;list-style:none}.tp summary::-webkit-details-marker{display:none}
-.tp summary:hover{background:#F6F9F7}.tp .n{flex:1}.tp .n b{display:block;font-family:var(--head);font-weight:400;font-size:20px;line-height:1.3;color:#0F2537}.tp .n i{display:block;margin-top:2px;font-style:normal;font-size:15px}
-.tp .c{font-size:15px;color:#0F2537;white-space:nowrap}
-.tp summary::after{content:"+";flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:#11494B;color:#fff;font-size:22px;font-weight:300;line-height:1}.tp[open] summary::after{content:"–"}
-.tp .rows{padding:4px 28px 16px;border-top:1px solid #C3D2C8;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}.tp .rows li+li{border-top:0}.tp .rows li{border-bottom:1px solid #E3EAE5}
-.tp .rows a{height:100%}
+.lb .blogs{background:#D9E4DC}
 .lb .ask{text-align:center}.lb .ask a.b{margin-top:22px;padding:8px 26px;font-size:16px}
 @media(max-width:860px){html{scroll-padding-top:110px}
 .lb .top{padding:36px 0 32px}.lb h1{font-size:30px!important}.lb h2{font-size:26px}.lb .books{padding:40px 0 56px}.lb .blogs{padding:56px 0}
 .tpc+.tpc{margin-top:56px}.duo{grid-template-columns:minmax(0,1fr);gap:20px}.bk{padding:30px 20px;grid-template-columns:128px minmax(0,1fr);gap:22px}.lb .bk h3{font-size:18.5px}.lb .bk a.b{padding:8px 16px}
-.fg{margin-top:20px;padding:26px 20px 14px;grid-template-columns:minmax(0,1fr);gap:8px}.fg .n2,.fg .n3{grid-template-columns:minmax(0,1fr)}.lb .fg .rows li+li{border-top:1px solid #E3E8EE}
-.tp summary{padding:16px 18px;gap:14px}.tp .n i{font-size:14px;line-height:1.45}.tp .c{font-size:14px}
-.tp .rows{grid-template-columns:minmax(0,1fr);padding:2px 18px 10px}.tp .rows li:last-child{border:0}}
+.fg{margin-top:20px;padding:26px 20px 14px;grid-template-columns:minmax(0,1fr);gap:8px}.fg .n2,.fg .n3{grid-template-columns:minmax(0,1fr)}.lb .fg .rows li+li{border-top:1px solid #E3E8EE}}
 .lb .top p.sub{margin-top:16px}.lb .top p+p{margin-top:8px}
 </style>
-<link rel="stylesheet" href="/assets/site-shell.css?v=20261228a">
+<link rel="stylesheet" href="/assets/site-shell.css?v=20261230a">
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -82,6 +72,7 @@ h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
     <nav class="ln-nav ln-tabs" aria-label="Main">
       <a class="ln-l" href="/#start">Services</a>
       <a class="ln-l" href="/library" aria-current="page">Library</a>
+      <a class="ln-l" href="/blogs">Blogs</a>
       <a class="ln-l" href="/about">About</a>
       <a class="ln-l" href="/contact.html">Contact</a>
     </nav>
@@ -122,16 +113,11 @@ h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
   <p class="am">Paperbacks on Amazon, shipped to you or your courier address. As an Amazon Associate I earn from qualifying purchases.</p>
 </div></section>
 
-<!-- 3. Blogs, folded into four topics -->
+<!-- 3. The way to the blogs -->
 <section class="blogs" id="documents"><div class="page-in" id="guides">
   <h2>Read the blogs</h2>
-  <p class="sub">Free to read. Tap a topic to open it.</p>
-  <div class="tps">
-    <details class="tp" id="blogs-h2b"><summary><span class="n"><b>H&#8209;2B season</b><i>Scams, your CV, interviews, ties and what to pack</i></span><span class="c">8 blogs</span></summary><ul class="rows"><li><a href="/jamaica-h2b-work-visa-guide">How to spot an H‑2B job scam</a></li><li><a href="/h2b-questions-before-you-say-yes">H‑2B work: 12 questions to ask before you sign or pay</a></li><li><a href="/h2b-cv-from-odd-jobs">From odd jobs to a one-page CV for H‑2B work</a></li><li><a href="/us-visa-social-media-ds160">Your socials get there before you do</a></li><li><a href="/h2b-interview-practice">H‑2B interview? Practise it first</a></li><li><a href="/h2b-visa-ties-to-jamaica">Ties to Jamaica: show them on paper for your visa</a></li><li><a href="/us-visa-refusal-apply-again">Refused a US visa? What it means and how to prepare</a></li><li><a href="/h2b-packing-list">H‑2B packing list: what to bring, and what to leave</a></li></ul></details>
-    <details class="tp" id="blogs-tax"><summary><span class="n"><b>Tax time</b><i>Your S04, falling behind, and NIS</i></span><span class="c">4 blogs</span></summary><ul class="rows"><li><a href="/self-employed-s04-tax-guide">Working for yourself? Start here</a></li><li><a href="/self-employed-tax-traps-jamaica">Behind on your S04? Where to start</a></li><li><a href="/self-employed-nis-minimum-jamaica">Why might NIS still be payable?</a></li><li><a href="/jamaica-nis-guide">Are your NIS contributions on record?</a></li></ul></details>
-    <details class="tp" id="papers"><summary><span class="n"><b>Documents and travel</b><i>Passport, certificates, TRN, US visa, C5 and citizenship</i></span><span class="c">7 blogs</span></summary><ul class="rows"><li><a href="/jamaica-passport-guide">Getting a Jamaican passport</a></li><li><a href="/jamaica-rgd-certificates-guide">Birth, marriage and death certificates</a></li><li><a href="/trn-without-photo-id">Get a TRN without photo ID</a></li><li><a href="/us-visa-be-ready">Apply for a US visitor visa</a></li><li><a href="/jamaica-c5-travel-form">The C5 form and your barrels</a></li><li><a href="/jamaican-citizenship-by-descent">Citizenship through a Jamaican parent</a></li><li><a href="/jamaican-citizenship-while-home">Start your citizenship while you’re home</a></li></ul></details>
-    <details class="tp" id="blogs-driving"><summary><span class="n"><b>Driving</b><i>Learner’s permit, tickets and demerit points</i></span><span class="c">2 blogs</span></summary><ul class="rows"><li><a href="/jamaica-learners-permit-guide">Get your learner’s permit</a></li><li><a href="/jamaica-traffic-tickets-demerit-points">Tickets, demerit points and your licence</a></li></ul></details>
-  </div>
+  <p class="sub">Free to read, sorted by topic: H&#8209;2B season, tax time, documents and travel, and driving.</p>
+  <p style="margin-top:22px"><a class="b" href="/blogs">Go to the blogs</a></p>
 </div></section>
 
 <!-- 4. Message -->
@@ -166,6 +152,7 @@ h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
           <li><a href="/">Home</a></li>
           <li><a href="/#start">Services</a></li>
           <li><a href="/library">Library</a></li>
+          <li><a href="/blogs">Blogs</a></li>
         </ul>
       </div>
       <div>
@@ -181,7 +168,7 @@ h1,h2,h3,h4,p,ul{margin:0;padding:0}ul{list-style:none}
     <p class="ln-legal"><span>© 2026 Laura Clarke Administrative Services</span><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></p>
   </div>
 </footer>
-<script>(function(){function p(){var h=location.hash.slice(1),d=h&&document.getElementById(h);if(d&&d.classList.contains('tp')){d.open=true;d.scrollIntoView();}}p();addEventListener('load',p);addEventListener('hashchange',p);})();</script>
+<script>(function(){function p(){var h=location.hash.slice(1);if(['blogs-h2b','blogs-tax','papers','blogs-driving'].indexOf(h)>-1)location.replace('/blogs#'+h);}p();addEventListener('hashchange',p);})();</script>
 <script src="/assets/site-shell.js?v=1" defer></script>
 </body>
 </html>
